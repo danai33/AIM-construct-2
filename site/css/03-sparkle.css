@@ -1,0 +1,35 @@
+/* SPARKLED GRAPHITE
+   The finish of a powder-coated aluminium profile: dark graphite with fine metallic
+   flake. Two layers of flake; the brighter one is only visible inside a band of
+   light that travels slowly across the surface, so flakes catch the light and go
+   dark again without ever moving. Use on frame-like elements only. */
+:root{
+  --flake-a:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='f' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.15' numOctaves='2' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .68 0 0 0 0 .71 0 0 0 0 .71 16 0 0 0 -10.900'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23f)'/%3E%3C/svg%3E");
+  --flake-b:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='f' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.4' numOctaves='2' seed='23' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .93 0 0 0 0 .95 0 0 0 0 .95 0 18 0 0 -12.100'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23f)'/%3E%3C/svg%3E");
+}
+.sparkle{position:relative;isolation:isolate;background:linear-gradient(155deg,#262B2A 0%,#171A19 46%,#1F2423 100%)}
+.sparkle::before,.sparkle::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;border-radius:inherit}
+.sparkle::before{background-image:var(--flake-a);background-size:220px 220px;opacity:.7}
+.sparkle::after{
+  background-image:var(--flake-b),linear-gradient(color-mix(in srgb,var(--silver) 16%,transparent),color-mix(in srgb,var(--silver) 16%,transparent));
+  background-size:180px 180px,auto;
+  -webkit-mask-image:linear-gradient(105deg,transparent 30%,#000 47%,#000 53%,transparent 70%);
+  mask-image:linear-gradient(105deg,transparent 30%,#000 47%,#000 53%,transparent 70%);
+  -webkit-mask-size:300% 100%;mask-size:300% 100%;
+  -webkit-mask-position:120% 0;mask-position:120% 0;
+  -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
+  animation:sparkle-pass 9s var(--sparkle-delay,0s) linear infinite;
+}
+@keyframes sparkle-pass{0%{-webkit-mask-position:120% 0;mask-position:120% 0}55%,100%{-webkit-mask-position:-20% 0;mask-position:-20% 0}}
+
+/* A thin separator made of the same material. */
+.sparkle-rule{height:var(--bar)}
+
+@media (prefers-reduced-motion:reduce){
+  /* Static variant: the light band rests in the middle of the surface. */
+  .sparkle::after{animation:none;-webkit-mask-position:50% 0;mask-position:50% 0}
+}
+@media (prefers-contrast:more){
+  .sparkle::before,.sparkle::after{display:none}
+  .sparkle{background:#000}
+}

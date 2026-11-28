@@ -1,0 +1,200 @@
+{
+  "needs_review": true,
+  "updated": "2026-11-28",
+  "privacy": {
+    "ro": {
+      "title": "Politica de confidențialitate",
+      "description": "Ce date personale colectează site-ul AIM Construct, de ce, cât timp le păstrează și cum poți cere ștergerea lor.",
+      "updated_label": "Ultima actualizare: {updated}. Ciornă în curs de verificare juridică.",
+      "sections": [
+        { "h": "Cine răspunde de datele tale", "p": [
+          "Operatorul datelor este {legal_name}, IDNO {idno}, cu sediul în {address}. Ne poți contacta la {phone} sau la {email}."
+        ] },
+        { "h": "Ce date colectăm și de ce", "p": [
+          "Colectăm doar datele pe care ni le dai tu, prin formularele de pe site:",
+          [
+            "Formularul de contact: numele, numărul de telefon și mesajul, dacă îl scrii. Le folosim ca să te sunăm și să răspundem solicitării tale.",
+            "Formularul de recenzie: numele, nota și textul recenziei. Le publicăm pe site după verificare, doar dacă ți-ai dat acordul."
+          ],
+          "Nu cerem adresă de email, adresă de domiciliu, date de plată sau alte informații care nu sunt necesare pentru a te contacta.",
+          "Ca să limităm mesajele automate, serverul păstrează pentru scurt timp o amprentă criptată a adresei IP de la care s-a trimis formularul. Din ea nu poate fi reconstituită adresa și nu este folosită în alt scop."
+        ] },
+        { "h": "Temeiul prelucrării", "p": [
+          "Prelucrăm datele din formularul de contact pe baza acordului tău și pentru a face demersuri la cererea ta înainte de încheierea unui contract. Recenziile sunt publicate pe baza acordului tău. Îți poți retrage acordul oricând, fără să afecteze ce s-a făcut legal până atunci."
+        ] },
+        { "h": "Cât timp păstrăm datele", "p": [
+          "Solicitările de contact sunt păstrate cel mult 12 luni de la ultima discuție, apoi sunt șterse. Recenziile rămân publicate până ceri eliminarea lor. Amprentele folosite împotriva spamului se șterg automat după cel mult 24 de ore."
+        ] },
+        { "h": "Cine mai are acces", "p": [
+          "Nu vindem și nu transmitem datele tale în scopuri de marketing. Folosim următorii furnizori, care prelucrează date în numele nostru:",
+          [
+            "Supabase: baza de date în care sunt salvate solicitările și recenziile.",
+            "Cloudflare: găzduirea site-ului și verificarea anti-spam Turnstile, care analizează semnale tehnice ale browserului pentru a deosebi oamenii de programele automate."
+          ],
+          "Acești furnizori pot stoca date pe servere din afara Republicii Moldova. Site-ul nu folosește instrumente de publicitate și nu creează profiluri ale vizitatorilor."
+        ] },
+        { "h": "Drepturile tale", "p": [
+          "Ai dreptul să afli ce date avem despre tine, să ceri corectarea sau ștergerea lor, să ceri restricționarea prelucrării, să te opui prelucrării și să îți retragi acordul. Dacă ai sub 16 ani, te rugăm să nu ne trimiți date personale fără acordul unui părinte.",
+          "Dacă consideri că datele tale sunt prelucrate incorect, poți depune o plângere la Centrul Național pentru Protecția Datelor cu Caracter Personal al Republicii Moldova."
+        ] },
+        { "id": "stergere", "h": "Cum ceri ștergerea datelor", "p": [
+          "Sună sau scrie-ne la {phone} ori la {email} și spune-ne numele și numărul de telefon folosite în formular. Ștergem solicitarea sau recenzia în cel mult 30 de zile și îți confirmăm."
+        ] },
+        { "h": "Modificări", "p": [
+          "Dacă schimbăm această politică, publicăm aici versiunea nouă și actualizăm data de sus."
+        ] }
+      ]
+    },
+    "ru": {
+      "title": "Политика конфиденциальности",
+      "description": "Какие персональные данные собирает сайт AIM Construct, зачем, сколько они хранятся и как запросить их удаление.",
+      "updated_label": "Последнее обновление: {updated}. Черновик, проходит юридическую проверку.",
+      "sections": [
+        { "h": "Кто отвечает за ваши данные", "p": [
+          "Оператор данных: {legal_name}, IDNO {idno}, адрес: {address}. С нами можно связаться по телефону {phone} или по адресу {email}."
+        ] },
+        { "h": "Какие данные мы собираем и зачем", "p": [
+          "Мы собираем только те данные, которые вы сами оставляете в формах на сайте:",
+          [
+            "Форма заявки: имя, номер телефона и сообщение, если вы его написали. Они нужны, чтобы перезвонить вам и ответить на заявку.",
+            "Форма отзыва: имя, оценка и текст отзыва. Мы публикуем их на сайте после проверки и только с вашего согласия."
+          ],
+          "Мы не запрашиваем адрес электронной почты, домашний адрес, платёжные данные и другую информацию, которая не нужна для связи с вами.",
+          "Чтобы ограничить автоматические сообщения, сервер на короткое время сохраняет зашифрованный отпечаток IP-адреса, с которого отправлена форма. Восстановить по нему адрес нельзя, и для других целей он не используется."
+        ] },
+        { "h": "Основание обработки", "p": [
+          "Данные из формы заявки обрабатываются на основании вашего согласия и для выполнения действий по вашему запросу до заключения договора. Отзывы публикуются на основании вашего согласия. Согласие можно отозвать в любой момент; это не влияет на законность обработки до отзыва."
+        ] },
+        { "h": "Сколько хранятся данные", "p": [
+          "Заявки хранятся не дольше 12 месяцев после последнего обсуждения, затем удаляются. Отзывы остаются опубликованными, пока вы не попросите их убрать. Отпечатки для защиты от спама удаляются автоматически не позднее чем через 24 часа."
+        ] },
+        { "h": "У кого ещё есть доступ", "p": [
+          "Мы не продаём и не передаём ваши данные для маркетинга. Мы пользуемся услугами следующих поставщиков, которые обрабатывают данные по нашему поручению:",
+          [
+            "Supabase: база данных, в которой сохраняются заявки и отзывы.",
+            "Cloudflare: хостинг сайта и проверка от спама Turnstile, которая анализирует технические сигналы браузера, чтобы отличить человека от программы."
+          ],
+          "Эти поставщики могут хранить данные на серверах за пределами Республики Молдова. Сайт не использует рекламные инструменты и не составляет профили посетителей."
+        ] },
+        { "h": "Ваши права", "p": [
+          "Вы вправе узнать, какие данные о вас у нас есть, потребовать их исправления или удаления, ограничения обработки, возразить против обработки и отозвать согласие. Если вам меньше 16 лет, пожалуйста, не отправляйте нам персональные данные без согласия родителя.",
+          "Если вы считаете, что ваши данные обрабатываются неправильно, вы можете подать жалобу в Национальный центр по защите персональных данных Республики Молдова."
+        ] },
+        { "id": "stergere", "h": "Как запросить удаление данных", "p": [
+          "Позвоните или напишите нам: {phone} или {email}, и назовите имя и номер телефона, указанные в форме. Мы удалим заявку или отзыв не позднее чем через 30 дней и подтвердим это."
+        ] },
+        { "h": "Изменения", "p": [
+          "Если мы изменим эту политику, новая версия будет опубликована здесь, а дата вверху страницы обновится."
+        ] }
+      ]
+    }
+  },
+  "terms": {
+    "ro": {
+      "title": "Termeni de utilizare",
+      "description": "Condițiile în care poate fi folosit site-ul AIM Construct.",
+      "updated_label": "Ultima actualizare: {updated}. Ciornă în curs de verificare juridică.",
+      "sections": [
+        { "h": "Despre site", "p": [
+          "Acest site aparține companiei {legal_name}, IDNO {idno}, cu sediul în {address}, și prezintă serviciile {brand}. Folosind site-ul, accepți termenii de mai jos."
+        ] },
+        { "h": "Informațiile de pe site", "p": [
+          "Descrierile serviciilor au rol informativ. Ele nu sunt o ofertă de preț și nu înlocuiesc evaluarea la fața locului. Ce lucrări se fac, cu ce materiale, în ce termen și la ce preț se stabilește separat, împreună cu tine, înainte de începerea lucrării.",
+          "Site-ul nu vinde produse sau servicii online și nu procesează plăți."
+        ] },
+        { "h": "Solicitări de contact", "p": [
+          "Trimiterea formularului nu creează un contract. Este o cerere prin care ne rogi să te sunăm pentru o consultație."
+        ] },
+        { "h": "Recenzii", "p": [
+          "Recenziile trebuie să descrie o experiență reală cu {brand}. Ne rezervăm dreptul de a nu publica recenzii care conțin limbaj ofensator, date personale ale altor persoane, reclamă sau care nu au legătură cu serviciile noastre. Nu modificăm textul recenziilor publicate și nu publicăm recenzii scrise de noi."
+        ] },
+        { "h": "Drepturi de autor", "p": [
+          "Textele, fotografiile și elementele grafice de pe site aparțin {brand} sau sunt folosite cu acordul autorilor. Nu pot fi copiate sau republicate fără acordul nostru scris."
+        ] },
+        { "h": "Răspundere", "p": [
+          "Încercăm să păstrăm informațiile corecte și site-ul disponibil, dar nu putem garanta lipsa oricărei erori sau întreruperi. Linkurile către alte site-uri, cum ar fi WhatsApp și Instagram, sunt supuse regulilor acelor servicii."
+        ] },
+        { "h": "Legea aplicabilă", "p": [
+          "Acești termeni sunt guvernați de legislația Republicii Moldova. Pentru orice întrebare, ne găsești la {phone}."
+        ] }
+      ]
+    },
+    "ru": {
+      "title": "Условия использования",
+      "description": "Условия, на которых можно пользоваться сайтом AIM Construct.",
+      "updated_label": "Последнее обновление: {updated}. Черновик, проходит юридическую проверку.",
+      "sections": [
+        { "h": "О сайте", "p": [
+          "Этот сайт принадлежит компании {legal_name}, IDNO {idno}, адрес: {address}, и рассказывает об услугах {brand}. Пользуясь сайтом, вы принимаете изложенные ниже условия."
+        ] },
+        { "h": "Информация на сайте", "p": [
+          "Описания услуг носят информационный характер. Они не являются ценовым предложением и не заменяют осмотр на месте. Состав работ, материалы, сроки и стоимость согласуются отдельно, вместе с вами, до начала работ.",
+          "Сайт не продаёт товары и услуги онлайн и не принимает платежи."
+        ] },
+        { "h": "Заявки", "p": [
+          "Отправка формы не создаёт договора. Это просьба перезвонить вам для консультации."
+        ] },
+        { "h": "Отзывы", "p": [
+          "Отзыв должен описывать реальный опыт работы с {brand}. Мы оставляем за собой право не публиковать отзывы с оскорблениями, персональными данными других людей, рекламой или не относящиеся к нашим услугам. Мы не изменяем текст опубликованных отзывов и не публикуем отзывы, написанные нами."
+        ] },
+        { "h": "Авторские права", "p": [
+          "Тексты, фотографии и графика на сайте принадлежат {brand} или используются с согласия авторов. Их нельзя копировать и публиковать повторно без нашего письменного согласия."
+        ] },
+        { "h": "Ответственность", "p": [
+          "Мы стараемся, чтобы информация была точной, а сайт доступным, но не можем гарантировать отсутствие ошибок и перерывов в работе. Ссылки на другие сайты, например WhatsApp и Instagram, подчиняются правилам этих сервисов."
+        ] },
+        { "h": "Применимое право", "p": [
+          "Эти условия регулируются законодательством Республики Молдова. По любым вопросам звоните: {phone}."
+        ] }
+      ]
+    }
+  },
+  "cookies": {
+    "ro": {
+      "title": "Politica de cookies",
+      "description": "Ce se stochează în browserul tău când folosești site-ul AIM Construct.",
+      "updated_label": "Ultima actualizare: {updated}. Ciornă în curs de verificare juridică.",
+      "sections": [
+        { "h": "Pe scurt", "p": [
+          "Site-ul nu folosește cookie-uri de publicitate sau de urmărire și nu creează profiluri ale vizitatorilor. De aceea nu afișăm un banner de consimțământ."
+        ] },
+        { "h": "Ce se stochează în browser", "p": [
+          [
+            "Limba aleasă (română sau rusă), ca să nu fie nevoie să o alegi din nou la următoarea vizită. Se păstrează doar în browserul tău.",
+            "Un marcaj că animația de deschidere a fost deja afișată în sesiunea curentă. Dispare când închizi fila.",
+            "Când trimiți un formular, serviciul anti-spam Cloudflare Turnstile poate seta un cookie tehnic, strict necesar pentru a verifica dacă cererea vine de la un om."
+          ]
+        ] },
+        { "h": "Cum le ștergi", "p": [
+          "Poți șterge oricând datele stocate din setările browserului. Site-ul funcționează în continuare, doar că limba va fi aleasă din nou după limba browserului."
+        ] },
+        { "h": "Statistici de trafic", "p": [
+          "Dacă activăm statistici de trafic, vom folosi un serviciu care nu setează cookie-uri și nu identifică vizitatorii, iar această pagină va fi actualizată."
+        ] }
+      ]
+    },
+    "ru": {
+      "title": "Политика cookies",
+      "description": "Что сохраняется в вашем браузере, когда вы пользуетесь сайтом AIM Construct.",
+      "updated_label": "Последнее обновление: {updated}. Черновик, проходит юридическую проверку.",
+      "sections": [
+        { "h": "Коротко", "p": [
+          "Сайт не использует рекламные и отслеживающие cookies и не составляет профили посетителей. Поэтому мы не показываем баннер согласия."
+        ] },
+        { "h": "Что сохраняется в браузере", "p": [
+          [
+            "Выбранный язык (румынский или русский), чтобы не выбирать его заново при следующем посещении. Хранится только в вашем браузере.",
+            "Отметка о том, что вступительная анимация уже показана в текущем сеансе. Исчезает при закрытии вкладки.",
+            "При отправке формы сервис защиты от спама Cloudflare Turnstile может установить технический cookie, строго необходимый для проверки того, что запрос отправил человек."
+          ]
+        ] },
+        { "h": "Как это удалить", "p": [
+          "Сохранённые данные можно в любой момент удалить в настройках браузера. Сайт продолжит работать, только язык будет снова выбран по языку браузера."
+        ] },
+        { "h": "Статистика посещений", "p": [
+          "Если мы включим статистику посещений, то будем использовать сервис, который не устанавливает cookies и не идентифицирует посетителей, а эта страница будет обновлена."
+        ] }
+      ]
+    }
+  }
+}

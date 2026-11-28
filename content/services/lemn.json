@@ -1,0 +1,364 @@
+{
+  "category": {
+    "id": "lemn",
+    "slug": { "ro": "tamplarie-si-lucrari-din-lemn", "ru": "stolyarnye-raboty-i-izdeliya-iz-dereva" },
+    "name": { "ro": "Tâmplărie și lucrări din lemn", "ru": "Столярные работы и изделия из дерева" },
+    "intro": {
+      "ro": "Facem, montăm și reparăm obiecte din lemn, mobilier și uși, după dimensiunile și cerințele fiecărui client. Lemnul și finisajul se aleg împreună cu clientul, înainte de începerea lucrului.",
+      "ru": "Изготавливаем, собираем и ремонтируем изделия из дерева, мебель и двери по размерам и пожеланиям заказчика. Древесину и отделку подбираем вместе с заказчиком до начала работ."
+    }
+  },
+  "services": [
+    {
+      "id": "confectionare-obiecte-din-lemn",
+      "slug": { "ro": "confectionare-obiecte-din-lemn", "ru": "izgotovlenie-izdeliy-iz-dereva" },
+      "name": { "ro": "Confecționare obiecte din lemn", "ru": "Изготовление изделий из дерева" },
+      "keywords": {
+        "ro": ["rafturi din lemn", "polițe lemn", "bancă din lemn", "ladă din lemn", "balustradă lemn", "jardinieră", "tâmplar", "lemn la comandă"],
+        "ru": ["деревянные полки", "стеллаж из дерева", "скамейка из дерева", "деревянный ящик", "деревянные перила", "столяр", "садовые изделия из дерева", "изделия из массива"]
+      },
+      "summary": {
+        "ro": "Rafturi, bănci, lăzi, balustrade și piese de grădină din lemn, făcute după dimensiunile cerute și locul unde vor sta.",
+        "ru": "Полки, скамейки, ящики, перила и садовые изделия из дерева по вашим размерам и под конкретное место."
+      },
+      "intro": {
+        "ro": "Confecționăm obiecte mai mici din lemn, pentru casă și curte: rafturi, polițe, bănci, lăzi, balustrade, jardiniere. Fiecare piesă se face după dimensiunile cerute și după locul în care va fi folosită. Lemnul se alege împreună cu clientul.",
+        "ru": "Делаем небольшие изделия из дерева для дома и двора: полки, стеллажи, скамейки, ящики, перила, цветочные кашпо. Каждое изделие изготавливается по заданным размерам и с учётом места, где оно будет стоять. Древесину подбираем вместе с заказчиком."
+      },
+      "what": {
+        "ro": "Lucrarea pornește de la o schiță simplă cu dimensiuni și de la felul în care va fi folosit obiectul: în interior, afară, sub greutate sau doar decorativ. Lemnul se debitează, se rindeluiește și se îmbină cu cepuri, șuruburi sau adeziv, în funcție de piesă. Suprafețele se șlefuiesc, iar muchiile se rotunjesc ca să nu agațe. La final se aplică ulei, lac sau vopsea, iar piesele de exterior primesc un tratament de protecție la umezeală și soare. Obiectele care se fixează, cum sunt rafturile și balustradele, se montează la fața locului.",
+        "ru": "Работа начинается с простого эскиза с размерами и с понимания, как изделие будет использоваться: в помещении, на улице, под нагрузкой или как декор. Древесину распиливают, строгают и соединяют на шканты, саморезы или клей, смотря по изделию. Поверхности шлифуют, кромки скругляют, чтобы не было заноз и зацепов. В конце наносят масло, лак или краску, а уличные изделия обрабатывают защитным составом от влаги и солнца. То, что крепится к стене или полу, например полки и перила, устанавливаем на месте."
+      },
+      "included": {
+        "ro": ["Discuție despre formă, dimensiuni și folosire", "Schiță cu dimensiuni, agreată înainte de lucru", "Debitarea și prelucrarea lemnului", "Îmbinarea și asamblarea piesei", "Șlefuire și finisaj", "Montare la fața locului pentru piesele care se fixează"],
+        "ru": ["Обсуждение формы, размеров и назначения", "Эскиз с размерами, согласованный до начала работ", "Распил и обработка древесины", "Соединение деталей и сборка", "Шлифовка и отделка", "Установка на месте для изделий, которые крепятся"]
+      },
+      "materials": {
+        "ro": ["Lemn masiv, ales împreună cu clientul", "Adeziv pentru lemn, cepuri și șuruburi", "Ulei, lac sau vopsea pentru lemn", "Tratament de protecție pentru lemnul de exterior", "Dibluri și console pentru fixarea în perete"],
+        "ru": ["Массив дерева, подобранный вместе с заказчиком", "Столярный клей, шканты и саморезы", "Масло, лак или краска по дереву", "Защитный состав для уличной древесины", "Дюбели и кронштейны для крепления к стене"]
+      },
+      "steps": {
+        "ro": [
+          { "title": "Discuție și schiță", "text": "Stabilim ce obiect este nevoie, unde va sta și ce dimensiuni are. Se face o schiță pe care clientul o confirmă." },
+          { "title": "Alegerea lemnului", "text": "Lemnul și finisajul se aleg împreună cu clientul, ținând cont dacă piesa stă în casă sau afară." },
+          { "title": "Debitare și prelucrare", "text": "Piesele se taie la dimensiune, se rindeluiesc și se pregătesc îmbinările." },
+          { "title": "Asamblare", "text": "Elementele se îmbină și se strâng până când construcția este rigidă și dreaptă." },
+          { "title": "Șlefuire și finisaj", "text": "Suprafețele se șlefuiesc, apoi se aplică uleiul, lacul sau vopseaua aleasă." },
+          { "title": "Predare sau montare", "text": "Obiectul se predă gata de folosit. Rafturile, balustradele și alte piese fixe se montează la locul lor." }
+        ],
+        "ru": [
+          { "title": "Обсуждение и эскиз", "text": "Выясняем, какое изделие нужно, где оно будет стоять и какие у него размеры. Делаем эскиз, который заказчик подтверждает." },
+          { "title": "Выбор древесины", "text": "Древесину и отделку выбираем вместе с заказчиком, с учётом того, будет ли изделие в доме или на улице." },
+          { "title": "Распил и обработка", "text": "Детали отпиливают в размер, строгают и готовят места соединений." },
+          { "title": "Сборка", "text": "Детали соединяют и стягивают, пока конструкция не станет жёсткой и ровной." },
+          { "title": "Шлифовка и отделка", "text": "Поверхности шлифуют, затем наносят выбранное масло, лак или краску." },
+          { "title": "Передача или установка", "text": "Изделие передаём готовым к использованию. Полки, перила и другие стационарные изделия устанавливаем на место." }
+        ]
+      },
+      "benefits": {
+        "ro": ["Piesa are exact dimensiunile locului pentru care a fost gândită.", "Îmbinările sunt strânse, iar obiectul nu se clatină la folosire.", "Suprafața este netedă, fără așchii și muchii tăioase.", "Lemnul de afară este protejat de apă și soare prin finisaj."],
+        "ru": ["Изделие точно подходит по размерам к своему месту.", "Соединения плотные, изделие не шатается при использовании.", "Поверхность гладкая, без заноз и острых кромок.", "Уличная древесина защищена отделкой от воды и солнца."]
+      }
+    },
+    {
+      "id": "mobilier-la-comanda",
+      "slug": { "ro": "mobilier-la-comanda", "ru": "mebel-na-zakaz" },
+      "name": { "ro": "Mobilier la comandă", "ru": "Мебель на заказ" },
+      "keywords": {
+        "ro": ["mobilă la comandă", "mobilă pe măsură", "dulap la comandă", "bucătărie la comandă", "dressing", "dulap încastrat", "bibliotecă din lemn"],
+        "ru": ["мебель по размерам", "шкаф на заказ", "кухня на заказ", "гардеробная", "встроенный шкаф", "корпусная мебель", "мебель из массива"]
+      },
+      "summary": {
+        "ro": "Dulapuri, bucătării, biblioteci și alte piese de mobilier construite pe măsura încăperii și a felului în care le folosiți.",
+        "ru": "Шкафы, кухни, стеллажи и другая мебель, изготовленная под размеры помещения и под то, как вы ею пользуетесь."
+      },
+      "intro": {
+        "ro": "Mobilierul la comandă se construiește pentru o încăpere anume, nu se adaptează unul gata făcut. Se ține cont de nișe, pereți strâmbi, prize, calorifere și de ce urmează să fie depozitat. Materialul și finisajul se aleg împreună cu clientul.",
+        "ru": "Мебель на заказ делается под конкретное помещение, а не подгоняется из готовой. Учитываются ниши, неровные стены, розетки, батареи и то, что будет в ней храниться. Материал и отделку выбираем вместе с заказчиком."
+      },
+      "what": {
+        "ro": "Se măsoară încăperea în mai multe puncte, pentru că pereții și podeaua sunt rareori perfect drepte. Pe baza măsurătorilor se face un proiect cu împărțirea interioară: rafturi, sertare, bare, uși. După confirmare, piesele se croiesc, se cantuiesc sau se finisează și se pregătesc pentru asamblare. Mobilierul se montează la client, se aliniază la pereți și podea, iar ușile și sertarele se reglează. Piesele înalte se ancorează în perete.",
+        "ru": "Помещение замеряют в нескольких точках, потому что стены и пол редко бывают идеально ровными. По замерам составляют проект с внутренним наполнением: полки, ящики, штанги, двери. После согласования детали раскраивают, кромкуют или отделывают и готовят к сборке. Мебель собирают у заказчика, выставляют по стенам и полу, регулируют двери и ящики. Высокие предметы крепят к стене."
+      },
+      "included": {
+        "ro": ["Măsurarea încăperii la fața locului", "Proiect cu dimensiuni și împărțire interioară", "Alegerea materialului, a finisajului și a feroneriei", "Croirea și pregătirea pieselor", "Montarea mobilierului în încăpere", "Reglarea ușilor și a sertarelor"],
+        "ru": ["Замер помещения на месте", "Проект с размерами и внутренним наполнением", "Подбор материала, отделки и фурнитуры", "Раскрой и подготовка деталей", "Сборка мебели в помещении", "Регулировка дверей и ящиков"]
+      },
+      "materials": {
+        "ro": ["Lemn masiv sau plăci pe bază de lemn, alese împreună cu clientul", "Balamale, glisiere pentru sertare și mânere", "Cant pentru muchiile plăcilor", "Elemente de asamblare și adeziv pentru lemn", "Lac, ulei sau vopsea pentru suprafețele din lemn"],
+        "ru": ["Массив дерева или древесные плиты, выбранные вместе с заказчиком", "Петли, направляющие для ящиков и ручки", "Кромка для торцов плит", "Крепёж для сборки и столярный клей", "Лак, масло или краска для деревянных поверхностей"]
+      },
+      "steps": {
+        "ro": [
+          { "title": "Măsurare", "text": "Se măsoară locul și se notează prizele, țevile, plintele și denivelările pereților." },
+          { "title": "Proiect", "text": "Se desenează mobilierul cu dimensiuni și compartimentare. Clientul vede ce primește înainte de a începe lucrul." },
+          { "title": "Alegerea materialelor", "text": "Se stabilesc materialul, culoarea, finisajul și tipul de feronerie." },
+          { "title": "Execuția pieselor", "text": "Piesele se taie la dimensiune, se finisează pe muchii și se găuresc pentru îmbinări și feronerie." },
+          { "title": "Montaj la client", "text": "Corpurile se asamblează, se așază la nivel și se fixează între ele și de perete." },
+          { "title": "Reglaje finale", "text": "Se montează ușile, sertarele și mânerele, apoi se reglează rosturile și închiderea." }
+        ],
+        "ru": [
+          { "title": "Замер", "text": "Замеряют место и отмечают розетки, трубы, плинтусы и неровности стен." },
+          { "title": "Проект", "text": "Мебель вычерчивают с размерами и наполнением. Заказчик видит, что получит, до начала работ." },
+          { "title": "Выбор материалов", "text": "Определяют материал, цвет, отделку и тип фурнитуры." },
+          { "title": "Изготовление деталей", "text": "Детали отпиливают в размер, обрабатывают торцы и сверлят под крепёж и фурнитуру." },
+          { "title": "Сборка у заказчика", "text": "Корпуса собирают, выставляют по уровню и скрепляют между собой и со стеной." },
+          { "title": "Финальная регулировка", "text": "Навешивают двери, ставят ящики и ручки, затем регулируют зазоры и закрывание." }
+        ]
+      },
+      "benefits": {
+        "ro": ["Mobilierul ocupă tot spațiul disponibil, fără goluri la pereți sau la tavan.", "Compartimentarea este făcută pentru lucrurile pe care le păstrați acolo.", "Ușile și sertarele se închid drept, cu rosturi egale.", "Piesele înalte sunt ancorate și nu se pot răsturna."],
+        "ru": ["Мебель занимает всё отведённое место, без щелей у стен и потолка.", "Внутреннее наполнение сделано под те вещи, которые вы там храните.", "Двери и ящики закрываются ровно, с одинаковыми зазорами.", "Высокие предметы закреплены и не могут опрокинуться."]
+      }
+    },
+    {
+      "id": "reparare-mobilier",
+      "slug": { "ro": "reparare-mobilier", "ru": "remont-mebeli" },
+      "name": { "ro": "Reparare mobilier", "ru": "Ремонт мебели" },
+      "keywords": {
+        "ro": ["reparație mobilă", "scaun rupt", "balamale dulap", "sertar blocat", "ușă de dulap căzută", "restaurare mobilă", "mobilă șubredă"],
+        "ru": ["починка мебели", "ремонт шкафа", "ремонт стульев", "замена петель", "ремонт ящиков", "реставрация мебели", "расшатался стул", "отвалилась дверца"]
+      },
+      "summary": {
+        "ro": "Reparăm scaune, mese, dulapuri și paturi: îmbinări slăbite, balamale și glisiere defecte, piese rupte, suprafețe zgâriate.",
+        "ru": "Чиним стулья, столы, шкафы и кровати: расшатанные соединения, сломанные петли и направляющие, трещины, царапины."
+      },
+      "intro": {
+        "ro": "Multe piese de mobilier pot fi readuse în stare bună fără a fi înlocuite. Reparăm îmbinări care s-au desfăcut, uși care atârnă, sertare care nu mai culisează și elemente rupte sau crăpate. Înainte de lucru spunem ce se poate repara și ce nu merită.",
+        "ru": "Многую мебель можно вернуть в рабочее состояние, не меняя её на новую. Ремонтируем разошедшиеся соединения, провисшие дверцы, ящики, которые не выдвигаются, сломанные и треснувшие детали. До начала работ говорим, что можно починить, а что чинить нет смысла."
+      },
+      "what": {
+        "ro": "Mai întâi se caută cauza, nu doar urmarea: un scaun care se clatină are de obicei îmbinări dezlipite, iar o ușă care atârnă are balamale smulse din placă. Îmbinările slăbite se desfac, se curăță de adezivul vechi, se lipesc din nou și se strâng în cleme. Găurile de șurub lărgite se refac, iar feroneria uzată se înlocuiește cu una de același tip. Piesele rupte se repară sau se fac din nou după model. Zgârieturile și ciobiturile se chituiesc și se retușează în culoarea mobilei.",
+        "ru": "Сначала ищут причину, а не только следствие: у шатающегося стула обычно расклеились соединения, а у провисшей дверцы петли вырваны из плиты. Ослабшие соединения разбирают, очищают от старого клея, склеивают заново и стягивают струбцинами. Разбитые отверстия под саморезы восстанавливают, изношенную фурнитуру меняют на такую же по типу. Сломанные детали ремонтируют или изготавливают заново по образцу. Царапины и сколы шпаклюют и подкрашивают в цвет мебели."
+      },
+      "included": {
+        "ro": ["Verificarea piesei și stabilirea cauzei defectului", "Relipirea și strângerea îmbinărilor slăbite", "Înlocuirea balamalelor, glisierelor și a altor piese de feronerie", "Repararea sau refacerea elementelor rupte", "Retușarea zgârieturilor și a ciobiturilor", "Reglarea ușilor și a sertarelor după reparație"],
+        "ru": ["Осмотр мебели и определение причины поломки", "Переклейка и стяжка расшатанных соединений", "Замена петель, направляющих и другой фурнитуры", "Ремонт или изготовление сломанных деталей", "Заделка царапин и сколов", "Регулировка дверей и ящиков после ремонта"]
+      },
+      "materials": {
+        "ro": ["Adeziv pentru lemn", "Cepuri, șuruburi și colțare de întărire", "Balamale, glisiere și mânere de schimb", "Chit pentru lemn și ceară de retuș", "Lac, baiț sau vopsea pentru retușuri"],
+        "ru": ["Столярный клей", "Шканты, саморезы и усиливающие уголки", "Петли, направляющие и ручки на замену", "Шпаклёвка по дереву и ретушный воск", "Лак, морилка или краска для подкраски"]
+      },
+      "steps": {
+        "ro": [
+          { "title": "Verificare", "text": "Se examinează piesa și se stabilește ce s-a stricat și din ce cauză." },
+          { "title": "Demontare parțială", "text": "Se desfac doar elementele afectate, ca să se ajungă la îmbinări și la feronerie." },
+          { "title": "Reparația propriu-zisă", "text": "Îmbinările se curăță și se lipesc din nou, piesele rupte se repară sau se înlocuiesc, feroneria defectă se schimbă." },
+          { "title": "Reasamblare și reglare", "text": "Mobila se strânge la loc, iar ușile și sertarele se reglează." },
+          { "title": "Retuș", "text": "Urmele reparației, zgârieturile și ciobiturile se chituiesc și se acoperă în culoarea suprafeței." }
+        ],
+        "ru": [
+          { "title": "Осмотр", "text": "Мебель осматривают и определяют, что сломалось и по какой причине." },
+          { "title": "Частичная разборка", "text": "Разбирают только повреждённые узлы, чтобы добраться до соединений и фурнитуры." },
+          { "title": "Ремонт", "text": "Соединения зачищают и склеивают заново, сломанные детали чинят или заменяют, неисправную фурнитуру меняют." },
+          { "title": "Сборка и регулировка", "text": "Мебель собирают обратно, двери и ящики регулируют." },
+          { "title": "Подкраска", "text": "Следы ремонта, царапины и сколы шпаклюют и закрывают в цвет поверхности." }
+        ]
+      },
+      "benefits": {
+        "ro": ["Mobila se poate folosi din nou în siguranță, fără să se clatine.", "Ușile stau drept, iar sertarele culisează fără să se agațe.", "Reparația ține, pentru că este tratată cauza, nu doar urmarea.", "Păstrați o piesă care se potrivește deja în casă."],
+        "ru": ["Мебелью снова можно безопасно пользоваться, она не шатается.", "Дверцы висят ровно, ящики выдвигаются без заеданий.", "Ремонт держится, потому что устранена причина, а не только следствие.", "Вы сохраняете вещь, которая уже подходит к вашему дому."]
+      }
+    },
+    {
+      "id": "montare-mobilier",
+      "slug": { "ro": "montare-mobilier", "ru": "sborka-mebeli" },
+      "name": { "ro": "Montare mobilier", "ru": "Сборка мебели" },
+      "keywords": {
+        "ro": ["asamblare mobilă", "montaj dulap", "montare bucătărie", "mobilă din cutie", "montator mobilă", "asamblare pat", "fixare corpuri suspendate"],
+        "ru": ["сборщик мебели", "собрать шкаф", "монтаж кухни", "навеска шкафов", "мебель из коробки", "собрать кровать", "установка мебели"]
+      },
+      "summary": {
+        "ro": "Asamblăm și fixăm mobilierul pe care îl aveți deja, inclusiv cel livrat în cutii: dulapuri, paturi, bucătării, corpuri suspendate.",
+        "ru": "Собираем и крепим мебель, которая у вас уже есть, в том числе из коробок: шкафы, кровати, кухни, навесные шкафы."
+      },
+      "intro": {
+        "ro": "Montăm mobilierul cumpărat de client, fie că vine în cutii, cu instrucțiuni, fie că a fost demontat la o mutare. Piesele se asamblează în ordinea corectă, se așază la nivel și se fixează în perete acolo unde este nevoie.",
+        "ru": "Собираем мебель, которую купил заказчик: и новую в коробках с инструкцией, и разобранную при переезде. Детали собираются в правильном порядке, мебель выставляется по уровню и крепится к стене там, где это нужно."
+      },
+      "what": {
+        "ro": "Înainte de asamblare se despachetează și se verifică dacă toate piesele și accesoriile sunt în colet, ca lipsurile să fie observate de la început. Corpurile se asamblează după instrucțiunile producătorului, fără a forța îmbinările. Mobila se așază pe poziție și se aduce la nivel din picioarele reglabile sau cu distanțiere. Corpurile suspendate și piesele înalte se prind în perete cu dibluri potrivite tipului de perete. La final se montează ușile, sertarele și mânerele și se reglează balamalele.",
+        "ru": "Перед сборкой мебель распаковывают и проверяют, все ли детали и фурнитура на месте, чтобы недостачу заметить сразу. Корпуса собирают по инструкции производителя, не забивая соединения силой. Мебель ставят на место и выравнивают регулируемыми ножками или подкладками. Навесные шкафы и высокие предметы крепят к стене дюбелями, подходящими к типу стены. В конце навешивают двери, ставят ящики и ручки, регулируют петли."
+      },
+      "included": {
+        "ro": ["Despachetarea și verificarea pieselor", "Asamblarea corpurilor după instrucțiuni", "Așezarea pe poziție și aducerea la nivel", "Fixarea în perete a corpurilor suspendate și a pieselor înalte", "Montarea și reglarea ușilor, sertarelor și mânerelor", "Strângerea ambalajelor la un loc"],
+        "ru": ["Распаковка и проверка комплектности", "Сборка корпусов по инструкции", "Установка на место и выравнивание по уровню", "Крепление к стене навесных шкафов и высоких предметов", "Установка и регулировка дверей, ящиков и ручек", "Сбор упаковки в одно место"]
+      },
+      "materials": {
+        "ro": ["Feroneria și elementele de asamblare din pachetul mobilei", "Dibluri și șuruburi potrivite tipului de perete", "Șine sau agățători pentru corpurile suspendate", "Colțare de ancorare pentru piesele înalte", "Distanțiere pentru așezarea la nivel"],
+        "ru": ["Фурнитура и крепёж из комплекта мебели", "Дюбели и саморезы под тип стены", "Монтажные планки или навесы для навесных шкафов", "Уголки для крепления высоких предметов к стене", "Подкладки для выравнивания по уровню"]
+      },
+      "steps": {
+        "ro": [
+          { "title": "Despachetare și verificare", "text": "Se scot piesele din cutii și se compară cu lista din instrucțiuni. Lipsurile sau piesele deteriorate se anunță clientului pe loc." },
+          { "title": "Asamblarea corpurilor", "text": "Corpurile se montează în ordinea indicată de producător, cu toate îmbinările strânse." },
+          { "title": "Poziționare și nivel", "text": "Mobila se pune la locul ei și se reglează până stă drept, fără să se sprijine doar pe un colț." },
+          { "title": "Fixare în perete", "text": "Se verifică tipul de perete, apoi se prind corpurile suspendate și se ancorează piesele înalte." },
+          { "title": "Uși, sertare și reglaje", "text": "Se montează fronturile și mânerele, apoi se reglează balamalele și glisierele." }
+        ],
+        "ru": [
+          { "title": "Распаковка и проверка", "text": "Детали достают из коробок и сверяют со списком из инструкции. О недостаче или повреждённых деталях сразу сообщаем заказчику." },
+          { "title": "Сборка корпусов", "text": "Корпуса собирают в порядке, указанном производителем, все соединения затягивают." },
+          { "title": "Установка и уровень", "text": "Мебель ставят на место и регулируют, пока она не встанет ровно и не перестанет опираться на один угол." },
+          { "title": "Крепление к стене", "text": "Проверяют тип стены, затем вешают навесные шкафы и крепят высокие предметы." },
+          { "title": "Двери, ящики и регулировка", "text": "Устанавливают фасады и ручки, затем регулируют петли и направляющие." }
+        ]
+      },
+      "benefits": {
+        "ro": ["Mobila stă drept și nu se clatină pe podea.", "Corpurile suspendate sunt prinse cu fixări potrivite peretelui.", "Ușile se închid aliniat, iar sertarele merg ușor.", "Piesele nu sunt deteriorate de îmbinări forțate sau montate greșit."],
+        "ru": ["Мебель стоит ровно и не качается на полу.", "Навесные шкафы держатся на крепеже, подходящем к стене.", "Двери закрываются ровно, ящики ходят легко.", "Детали не повреждены из-за неправильной или силовой сборки."]
+      }
+    },
+    {
+      "id": "confectionare-usi-din-lemn",
+      "slug": { "ro": "confectionare-usi-din-lemn", "ru": "izgotovlenie-derevyannyh-dverey" },
+      "name": { "ro": "Confecționare uși din lemn", "ru": "Изготовление деревянных дверей" },
+      "keywords": {
+        "ro": ["uși lemn la comandă", "ușă din lemn masiv", "ușă de interior", "ușă pe măsură", "toc din lemn", "ușă de intrare din lemn", "uși atipice"],
+        "ru": ["двери из массива", "двери на заказ", "межкомнатные двери", "входная деревянная дверь", "дверная коробка", "двери по размерам", "нестандартные двери"]
+      },
+      "summary": {
+        "ro": "Uși din lemn făcute pe dimensiunile golului, cu toc și pervazuri, inclusiv pentru goluri care nu au mărimi standard.",
+        "ru": "Деревянные двери по размерам проёма, с коробкой и наличниками, в том числе для нестандартных проёмов."
+      },
+      "intro": {
+        "ro": "Confecționăm uși din lemn pentru goluri la care o ușă din comerț nu se potrivește sau pentru case unde se dorește un anumit model. Ușa se face împreună cu tocul ei, pe măsura golului. Lemnul, modelul și finisajul se aleg împreună cu clientul.",
+        "ru": "Изготавливаем деревянные двери для проёмов, к которым не подходит готовая дверь, и для домов, где нужна определённая модель. Дверь делается вместе с коробкой, по размерам проёма. Древесину, модель и отделку выбираем вместе с заказчиком."
+      },
+      "what": {
+        "ro": "Golul se măsoară pe lățime, înălțime și grosimea peretelui, și se stabilesc sensul de deschidere și modelul: ușă plină, cu tăblii sau cu geam. Foaia de ușă se construiește dintr-o ramă cu tăblii sau din elemente lipite, din lemn uscat, ca să nu se deformeze după montare. Tocul se face pe grosimea peretelui, iar locașurile pentru balamale și broască se frezează înainte de finisaj. Ușa se șlefuiește și se finisează pe toate fețele, inclusiv pe canturi. La montaj tocul se fixează la nivel în gol, rostul se umple, se pun pervazurile și se reglează foaia.",
+        "ru": "Проём замеряют по ширине, высоте и толщине стены, определяют сторону открывания и модель: глухая дверь, филёнчатая или со стеклом. Полотно собирают из обвязки с филёнками или из клеёных элементов, из просушенной древесины, чтобы дверь не повело после установки. Коробку делают под толщину стены, а посадочные места под петли и замок фрезеруют до отделки. Дверь шлифуют и покрывают со всех сторон, включая торцы. При монтаже коробку выставляют по уровню и закрепляют в проёме, шов заполняют, ставят наличники и регулируют полотно."
+      },
+      "included": {
+        "ro": ["Măsurarea golului și stabilirea sensului de deschidere", "Alegerea modelului, a lemnului și a finisajului", "Confecționarea foii de ușă și a tocului", "Pregătirea locașurilor pentru balamale și broască", "Șlefuire și finisaj pe toate fețele", "Montarea ușii în gol, cu pervazuri și reglaj"],
+        "ru": ["Замер проёма и определение стороны открывания", "Выбор модели, древесины и отделки", "Изготовление полотна и коробки", "Врезка под петли и замок", "Шлифовка и отделка со всех сторон", "Установка двери в проём с наличниками и регулировкой"]
+      },
+      "materials": {
+        "ro": ["Lemn masiv uscat, ales împreună cu clientul", "Balamale, broască și mâner", "Garnitură de etanșare pe toc", "Lac, ulei sau vopsea pentru lemn", "Șuruburi de fixare și spumă poliuretanică de montaj"],
+        "ru": ["Сухой массив дерева, выбранный вместе с заказчиком", "Петли, замок и ручка", "Уплотнитель на коробку", "Лак, масло или краска по дереву", "Крепёжные шурупы и монтажная пена"]
+      },
+      "steps": {
+        "ro": [
+          { "title": "Măsurarea golului", "text": "Se măsoară golul în mai multe puncte și se verifică dacă pereții și pragul sunt drepți." },
+          { "title": "Model și materiale", "text": "Se aleg modelul ușii, lemnul, finisajul și feroneria și se stabilește sensul de deschidere." },
+          { "title": "Confecționarea ușii și a tocului", "text": "Se execută foaia și tocul, apoi se frezează locașurile pentru balamale și broască." },
+          { "title": "Finisaj", "text": "Ușa și tocul se șlefuiesc și se acoperă cu lac, ulei sau vopsea, inclusiv pe canturi." },
+          { "title": "Montarea tocului", "text": "Tocul se așază la nivel și la fir cu plumb, se fixează în perete, iar rostul se umple cu spumă de montaj." },
+          { "title": "Foaie, pervazuri și reglaj", "text": "Se agață foaia, se montează broasca, mânerul și pervazurile, apoi se reglează închiderea." }
+        ],
+        "ru": [
+          { "title": "Замер проёма", "text": "Проём замеряют в нескольких точках и проверяют, ровные ли стены и порог." },
+          { "title": "Модель и материалы", "text": "Выбирают модель двери, древесину, отделку и фурнитуру, определяют сторону открывания." },
+          { "title": "Изготовление двери и коробки", "text": "Изготавливают полотно и коробку, затем фрезеруют места под петли и замок." },
+          { "title": "Отделка", "text": "Дверь и коробку шлифуют и покрывают лаком, маслом или краской, включая торцы." },
+          { "title": "Установка коробки", "text": "Коробку выставляют по уровню и отвесу, крепят к стене, шов заполняют монтажной пеной." },
+          { "title": "Полотно, наличники и регулировка", "text": "Навешивают полотно, ставят замок, ручку и наличники, затем регулируют притвор." }
+        ]
+      },
+      "benefits": {
+        "ro": ["Ușa se potrivește în gol fără adaosuri și fără lărgirea peretelui.", "Foaia se închide ușor, cu rost egal pe tot conturul.", "Lemnul finisat pe toate fețele este mai puțin expus la umezeală.", "Modelul și culoarea se potrivesc cu restul casei."],
+        "ru": ["Дверь встаёт в проём без доборных вставок и без расширения стены.", "Полотно закрывается легко, с ровным зазором по всему контуру.", "Древесина, покрытая со всех сторон, меньше подвержена воздействию влаги.", "Модель и цвет подходят к остальному дому."]
+      }
+    },
+    {
+      "id": "reparatii-obiecte-din-lemn",
+      "slug": { "ro": "reparatii-obiecte-din-lemn", "ru": "remont-derevyannyh-izdeliy" },
+      "name": { "ro": "Reparații obiecte din lemn", "ru": "Ремонт деревянных изделий" },
+      "keywords": {
+        "ro": ["reparație balustradă", "trepte din lemn", "poartă din lemn", "gard din lemn", "glaf din lemn", "obloane", "lemn putrezit", "pergolă"],
+        "ru": ["ремонт перил", "деревянные ступени", "деревянная калитка", "деревянный забор", "деревянный подоконник", "ставни", "гнилая древесина", "ремонт беседки"]
+      },
+      "summary": {
+        "ro": "Reparăm balustrade, trepte, glafuri, obloane, porți, garduri și alte elemente din lemn care nu sunt mobilier.",
+        "ru": "Ремонтируем перила, ступени, подоконники, ставни, калитки, заборы и другие деревянные изделия, кроме мебели."
+      },
+      "intro": {
+        "ro": "Această lucrare privește obiectele din lemn din casă și din curte care nu sunt mobilier: balustrade, trepte, glafuri, obloane, porți, garduri, pergole. Se înlocuiește doar partea deteriorată, iar restul se păstrează și se consolidează.",
+        "ru": "Эта работа касается деревянных изделий в доме и во дворе, которые не относятся к мебели: перил, ступеней, подоконников, ставен, калиток, заборов, пергол. Заменяется только повреждённая часть, остальное сохраняется и укрепляется."
+      },
+      "what": {
+        "ro": "La obiectele de exterior defectul vine de cele mai multe ori de la apă: lemn putrezit la bază, îmbinări desfăcute, finisaj cojit. La cele de interior apar mai des crăpături, trepte care scârțâie și balustrade slăbite. Lemnul afectat se îndepărtează până la partea sănătoasă și se înlocuiește cu o piesă nouă, potrivită ca formă și secțiune. Prinderile slăbite se refac, iar crăpăturile se umplu. Zona reparată se șlefuiește și se finisează ca să se apropie de restul obiectului, iar la exterior se aplică din nou protecția.",
+        "ru": "У уличных изделий причиной чаще всего бывает вода: сгнившая древесина у основания, разошедшиеся соединения, облезшее покрытие. В помещении чаще встречаются трещины, скрипящие ступени и расшатанные перила. Повреждённую древесину удаляют до здорового слоя и заменяют новой деталью, подходящей по форме и сечению. Ослабшие крепления восстанавливают, трещины заделывают. Отремонтированный участок шлифуют и отделывают так, чтобы он был ближе к остальному изделию, а на улице заново наносят защиту."
+      },
+      "included": {
+        "ro": ["Verificarea obiectului și a întinderii deteriorării", "Îndepărtarea lemnului putrezit sau rupt", "Confecționarea și montarea pieselor de înlocuire", "Refacerea prinderilor și a îmbinărilor slăbite", "Chituirea crăpăturilor și șlefuirea zonei", "Refacerea finisajului pe zona reparată"],
+        "ru": ["Осмотр изделия и оценка объёма повреждений", "Удаление сгнившей или сломанной древесины", "Изготовление и установка заменяющих деталей", "Восстановление креплений и расшатанных соединений", "Заделка трещин и шлифовка участка", "Восстановление покрытия на отремонтированном участке"]
+      },
+      "materials": {
+        "ro": ["Lemn pentru piesele de înlocuire, ales împreună cu clientul", "Adeziv pentru lemn rezistent la umezeală", "Șuruburi, holșuruburi și elemente metalice de prindere", "Chit pentru lemn", "Tratament de protecție și lac, ulei sau vopsea"],
+        "ru": ["Древесина для заменяющих деталей, выбранная вместе с заказчиком", "Влагостойкий столярный клей", "Саморезы, шурупы и металлический крепёж", "Шпаклёвка по дереву", "Защитный состав и лак, масло или краска"]
+      },
+      "steps": {
+        "ro": [
+          { "title": "Verificare", "text": "Se caută toate zonele slăbite, nu doar cea vizibilă, și se stabilește ce se păstrează și ce se înlocuiește." },
+          { "title": "Îndepărtarea părții deteriorate", "text": "Lemnul putrezit sau rupt se taie până la lemn sănătos." },
+          { "title": "Piese de înlocuire", "text": "Se fac piese noi după forma celor vechi și se îmbină cu restul obiectului." },
+          { "title": "Consolidare", "text": "Se strâng sau se refac prinderile, iar crăpăturile se umplu." },
+          { "title": "Șlefuire și finisaj", "text": "Zona se șlefuiește și se acoperă cu protecție și finisaj în nuanța obiectului." }
+        ],
+        "ru": [
+          { "title": "Осмотр", "text": "Ищут все ослабленные участки, а не только заметный, и решают, что сохранить и что заменить." },
+          { "title": "Удаление повреждённой части", "text": "Сгнившую или сломанную древесину вырезают до здорового дерева." },
+          { "title": "Заменяющие детали", "text": "Новые детали делают по форме старых и соединяют с остальным изделием." },
+          { "title": "Укрепление", "text": "Крепления подтягивают или делают заново, трещины заделывают." },
+          { "title": "Шлифовка и отделка", "text": "Участок шлифуют и покрывают защитным составом и отделкой в тон изделия." }
+        ]
+      },
+      "benefits": {
+        "ro": ["Balustradele și treptele reparate sunt din nou sigure la sprijin și la pas.", "Putrezirea este oprită, pentru că lemnul afectat a fost scos.", "Se păstrează obiectul existent și aspectul lui.", "Zona reparată este protejată din nou de apă."],
+        "ru": ["На отремонтированные перила и ступени снова можно безопасно опираться и наступать.", "Гниение остановлено, потому что поражённая древесина удалена.", "Сохраняется само изделие и его внешний вид.", "Отремонтированный участок снова защищён от воды."]
+      }
+    },
+    {
+      "id": "lucrari-personalizate-din-lemn",
+      "slug": { "ro": "lucrari-personalizate-din-lemn", "ru": "stolyarnye-raboty-po-individualnomu-proektu" },
+      "name": { "ro": "Lucrări personalizate din lemn", "ru": "Столярные работы по индивидуальному проекту" },
+      "keywords": {
+        "ro": ["lucrare unicat din lemn", "după schiță", "decor din lemn", "placare cu lemn", "panouri decorative", "mascare calorifer", "proiect din lemn"],
+        "ru": ["нестандартные изделия из дерева", "по эскизу", "декор из дерева", "деревянные панели", "обшивка деревом", "экран на батарею", "столяр на заказ"]
+      },
+      "summary": {
+        "ro": "Lucrări unicat din lemn, gândite împreună cu clientul, pentru situații care nu se încadrează la mobilier, uși sau obiecte obișnuite.",
+        "ru": "Единичные работы из дерева, продуманные вместе с заказчиком, для задач, которые не относятся к мебели, дверям и обычным изделиям."
+      },
+      "intro": {
+        "ro": "Unele idei nu au un nume în lista de servicii: o placare de perete, o mască pentru calorifer, un element decorativ, o construcție pentru un colț dificil. Pentru astfel de cazuri lucrarea se proiectează de la zero, împreună cu clientul. Se pornește de la ce trebuie să facă piesa și de la locul ei.",
+        "ru": "У некоторых идей нет названия в списке услуг: обшивка стены, экран на батарею, декоративный элемент, конструкция для сложного угла. В таких случаях работа проектируется с нуля, вместе с заказчиком. Отправная точка: что изделие должно делать и где оно будет находиться."
+      },
+      "what": {
+        "ro": "Clientul vine cu o idee, o fotografie sau doar cu o problemă de rezolvat. La fața locului se discută ce este realizabil în lemn, cum se prinde lucrarea și ce limite impune spațiul. Se fac schițe, iar forma se ajustează până când clientul o confirmă. Abia apoi se aleg lemnul și finisajul și începe execuția. Dacă lucrarea are o îmbinare sau o formă neobișnuită, aceasta se probează pe o mostră înainte de a fi făcută piesa finală.",
+        "ru": "Заказчик приходит с идеей, фотографией или просто с задачей, которую нужно решить. На месте обсуждают, что реально сделать из дерева, как изделие будет крепиться и какие ограничения даёт помещение. Делают эскизы, форму дорабатывают, пока заказчик её не утвердит. Только после этого выбирают древесину и отделку и приступают к изготовлению. Если в работе есть необычное соединение или форма, их сначала пробуют на образце, а потом делают чистовую деталь."
+      },
+      "included": {
+        "ro": ["Discuție la fața locului despre idee și spațiu", "Schițe și variante, ajustate până la confirmare", "Alegerea lemnului și a finisajului împreună cu clientul", "Execuția pieselor după schița confirmată", "Finisaj", "Montarea lucrării la locul ei"],
+        "ru": ["Обсуждение идеи и помещения на месте", "Эскизы и варианты с доработкой до утверждения", "Выбор древесины и отделки вместе с заказчиком", "Изготовление деталей по утверждённому эскизу", "Отделка", "Установка изделия на место"]
+      },
+      "materials": {
+        "ro": ["Lemn masiv sau furniruit, ales împreună cu clientul", "Adeziv și elemente de îmbinare pentru lemn", "Sisteme de prindere ascunse sau aparente, după proiect", "Ulei, lac, baiț sau vopsea pentru lemn"],
+        "ru": ["Массив или шпонированный материал, выбранный вместе с заказчиком", "Клей и соединительные элементы для дерева", "Скрытый или видимый крепёж, по проекту", "Масло, лак, морилка или краска по дереву"]
+      },
+      "steps": {
+        "ro": [
+          { "title": "Ideea clientului", "text": "Ascultăm ce se dorește și vedem locul. Spunem deschis ce se poate face în lemn și ce nu." },
+          { "title": "Schițe", "text": "Se desenează una sau mai multe variante, cu dimensiuni și mod de prindere." },
+          { "title": "Confirmare și materiale", "text": "Clientul confirmă varianta finală, apoi se aleg lemnul și finisajul." },
+          { "title": "Execuție", "text": "Piesele se realizează după schiță. Detaliile neobișnuite se probează mai întâi pe o mostră." },
+          { "title": "Finisaj", "text": "Lucrarea se șlefuiește și primește finisajul ales." },
+          { "title": "Montare", "text": "Lucrarea se așază și se fixează la locul ei, cu ajustările necesare la fața locului." }
+        ],
+        "ru": [
+          { "title": "Идея заказчика", "text": "Выслушиваем, что нужно, и смотрим место. Прямо говорим, что можно сделать из дерева, а что нет." },
+          { "title": "Эскизы", "text": "Рисуем один или несколько вариантов с размерами и способом крепления." },
+          { "title": "Утверждение и материалы", "text": "Заказчик утверждает окончательный вариант, после чего выбираются древесина и отделка." },
+          { "title": "Изготовление", "text": "Детали изготавливают по эскизу. Необычные узлы сначала пробуют на образце." },
+          { "title": "Отделка", "text": "Изделие шлифуют и покрывают выбранным составом." },
+          { "title": "Установка", "text": "Изделие ставят и закрепляют на месте, с подгонкой по месту, если она нужна." }
+        ]
+      },
+      "benefits": {
+        "ro": ["Lucrarea este făcută pentru un singur loc și se potrivește exact acolo.", "Forma este confirmată pe schiță înainte de a se tăia lemnul.", "Problemele de prindere și de spațiu sunt rezolvate din proiect, nu la montaj.", "Piesa arată așa cum a fost stabilit împreună cu clientul."],
+        "ru": ["Изделие сделано под одно конкретное место и точно в него вписывается.", "Форма утверждается на эскизе до того, как начнут пилить дерево.", "Вопросы крепления и нехватки места решаются в проекте, а не при монтаже.", "Изделие выглядит так, как было согласовано с заказчиком."]
+      }
+    }
+  ]
+}

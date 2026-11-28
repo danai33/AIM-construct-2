@@ -1,0 +1,54 @@
+/* Motion. Everything here is progressive: without JS, or with reduced motion,
+   the page is simply in its final state. */
+
+/* ---------- opening animation (home, once per session) ----------
+   0.0s  the logo lines are drawn one after another
+   1.2s  the word CONSTRUCT and its rules appear
+   1.9s  the two sashes slide apart and the page is there            */
+.intro{position:fixed;inset:0;z-index:100;display:none;pointer-events:none}
+.js .intro{display:block}
+.intro-seen .intro{display:none}
+.intro-sash{position:absolute;top:0;bottom:0;width:50.5%;animation:sash-l .8s 2s cubic-bezier(.7,0,.2,1) both}
+.intro-sash-l{left:0;border-right:1px solid var(--line-strong)}
+.intro-sash-r{right:0;animation-name:sash-r}
+.intro-sash.sparkle::after{animation:sparkle-pass 2.2s linear both}
+@keyframes sash-l{to{transform:translateX(-101%)}}
+@keyframes sash-r{to{transform:translateX(101%)}}
+.intro-logo{position:absolute;inset:0;display:grid;place-items:center;padding:2rem;animation:intro-out .45s 1.85s ease-in both}
+.intro-logo .logo-full{width:min(70vw,24rem)}
+@keyframes intro-out{to{opacity:0;transform:scale(1.04)}}
+.intro .logo-line{stroke-dasharray:1;stroke-dashoffset:1;animation:draw .7s calc(.15s + var(--i) * .1s) cubic-bezier(.6,0,.2,1) forwards}
+.intro .logo-rule{stroke-dasharray:1;stroke-dashoffset:1;animation:draw .5s 1.15s ease-out forwards}
+.intro .logo-word text{opacity:0;animation:fade .5s 1.15s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+/* While the intro plays, hold the hero back, then let it settle as the sashes open. */
+.js:not(.intro-seen) .page-home .hero-copy>*{animation:rise .7s var(--ease) both;animation-delay:calc(2.25s + var(--n,0) * .08s)}
+.js:not(.intro-seen) .page-home .hero-copy>:nth-child(2){--n:1}
+.js:not(.intro-seen) .page-home .hero-copy>:nth-child(3){--n:2}
+.js:not(.intro-seen) .page-home .hero-copy>:nth-child(4){--n:3}
+.js:not(.intro-seen) .page-home .glazing{animation:glaze .9s 2.15s var(--ease) both}
+@keyframes glaze{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+
+/* ---------- scroll reveal: the photo opens like a sliding sash ---------- */
+.js [data-reveal] .sash-photo{clip-path:inset(0 100% 0 0);transition:clip-path 1s var(--ease)}
+.js [data-reveal].sash-2 .sash-photo{clip-path:inset(0 0 0 100%)}
+.js [data-reveal] .sash-body>*{opacity:0;transform:translateY(18px);transition:opacity .6s var(--ease),transform .6s var(--ease);transition-delay:calc(.2s + var(--n,0) * .07s)}
+.js [data-reveal] .sash-body>:nth-child(2){--n:1}
+.js [data-reveal] .sash-body>:nth-child(3){--n:2}
+.js [data-reveal] .sash-body>:nth-child(4){--n:3}
+/* On phones the sash opens downwards and travels less, so it never fights the scroll. */
+@media (max-width:899px){
+  .js [data-reveal] .sash-photo,.js [data-reveal].sash-2 .sash-photo{clip-path:inset(0 0 100% 0);transition-duration:.7s}
+  .js [data-reveal] .sash-body>*{transform:translateY(10px);transition-duration:.45s}
+}
+/* Revealed state. Kept after every hidden-state rule so it always wins. */
+.js [data-reveal].is-in.sash .sash-photo{clip-path:inset(0)}
+.js [data-reveal].is-in.sash .sash-body>*{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .intro{display:none!important}
+  *,*::before,*::after{animation-duration:.001s!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.001s!important;transition-delay:0s!important}
+  .js [data-reveal].sash .sash-photo{clip-path:none!important}
+  .js [data-reveal].sash .sash-body>*{opacity:1!important;transform:none!important}
+}

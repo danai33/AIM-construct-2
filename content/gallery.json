@@ -1,0 +1,74 @@
+{
+  "needs_review": true,
+  "categories": [
+    { "id": "ferestre", "name": { "ro": "Ferestre", "ru": "Окна" } },
+    { "id": "usi", "name": { "ro": "Uși", "ru": "Двери" } },
+    { "id": "vitraje", "name": { "ro": "Vitraje mari", "ru": "Панорамное остекление" } }
+  ],
+  "projects": [
+    {
+      "id": "pavilion-vitrat",
+      "image": "pavilion-vitrat",
+      "width": 1223,
+      "height": 917,
+      "category": "vitraje",
+      "title": { "ro": "Pavilion cu vitraj pe colț", "ru": "Павильон с угловым остеклением" },
+      "description": {
+        "ro": "Vitraj din podea până în tavan, cu colț din sticlă și uși culisante, în tâmplărie neagră.",
+        "ru": "Остекление от пола до потолка со стеклянным углом и раздвижными дверями в чёрном профиле."
+      },
+      "alt": {
+        "ro": "Pavilion cu acoperiș plat și pereți din sticlă pe două laturi, cu rame negre, în timpul lucrărilor",
+        "ru": "Павильон с плоской крышей и стеклянными стенами с двух сторон в чёрных рамах, во время работ"
+      }
+    },
+    {
+      "id": "fereastra-colt",
+      "image": "fereastra-colt",
+      "width": 927,
+      "height": 1280,
+      "category": "ferestre",
+      "title": { "ro": "Fereastră de colț verde", "ru": "Зелёное угловое окно" },
+      "description": {
+        "ro": "Fereastră pe colțul casei, cu stâlp îmbrăcat în aceeași culoare și pervaz exterior din piatră.",
+        "ru": "Окно на углу дома со стойкой, обшитой в тот же цвет, и наружным подоконником из камня."
+      },
+      "alt": {
+        "ro": "Fereastră de colț cu rame verzi într-un zid de cărămidă deschisă la culoare, cu pervaz din piatră gri",
+        "ru": "Угловое окно с зелёными рамами в стене из светлого кирпича, с подоконником из серого камня"
+      }
+    },
+    {
+      "id": "fatada-bovindou",
+      "image": "fatada-bovindou",
+      "width": 948,
+      "height": 1085,
+      "category": "ferestre",
+      "title": { "ro": "Fațadă cu bovindou", "ru": "Фасад с эркером" },
+      "description": {
+        "ro": "Ferestre antracit cu șprosuri pe o fațadă din cărămidă, inclusiv bovindoul de la etaj.",
+        "ru": "Окна цвета антрацит со шпросами на кирпичном фасаде, включая эркер на верхнем этаже."
+      },
+      "alt": {
+        "ro": "Fațadă din cărămidă roșie cu ferestre cu rame închise la culoare și bovindou la etaj",
+        "ru": "Фасад из красного кирпича с окнами в тёмных рамах и эркером на верхнем этаже"
+      }
+    },
+    {
+      "id": "usa-fereastra",
+      "image": "usa-fereastra",
+      "width": 944,
+      "height": 1280,
+      "category": "usi",
+      "title": { "ro": "Ușă și fereastră lată", "ru": "Дверь и широкое окно" },
+      "description": {
+        "ro": "Ușă de acces cu geam și fereastră în două canate, în același verde, montate într-un singur gol.",
+        "ru": "Входная дверь со стеклом и двухстворчатое окно в том же зелёном цвете, установленные в одном проёме."
+      },
+      "alt": {
+        "ro": "Ușă verde cu geam lângă o fereastră lată cu rame verzi, într-un perete din cărămidă deschisă la culoare",
+        "ru": "Зелёная дверь со стеклом рядом с широким окном в зелёных рамах в стене из светлого кирпича"
+      }
+    }
+  ]
+}

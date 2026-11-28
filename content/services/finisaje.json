@@ -1,0 +1,438 @@
+{
+  "category": {
+    "id": "finisaje",
+    "slug": { "ro": "finisaje-si-lucrari-suplimentare", "ru": "otdelka-i-dopolnitelnye-raboty" },
+    "name": { "ro": "Finisaje și lucrări suplimentare", "ru": "Отделка и дополнительные работы" },
+    "intro": {
+      "ro": "După montarea ferestrelor și a ușilor rămân de făcut tencuiala, izolarea, etanșarea rosturilor și glafurile. Facem aceste lucrări la interior și la exterior, ca golul să fie închis corect și să arate îngrijit.",
+      "ru": "После установки окон и дверей остаются штукатурка, утепление, герметизация швов и откосы. Выполняем эти работы внутри и снаружи, чтобы проём был правильно закрыт и выглядел аккуратно."
+    }
+  },
+  "services": [
+    {
+      "id": "lucrari-de-tencuiala",
+      "slug": { "ro": "lucrari-de-tencuiala", "ru": "shtukaturnye-raboty" },
+      "name": { "ro": "Tencuială", "ru": "Штукатурные работы" },
+      "keywords": {
+        "ro": ["tencuire pereți", "tencuit glafuri", "ștucatură", "mortar de tencuială", "tencuială de ciment", "tencuială de ipsos", "drișcuire"],
+        "ru": ["штукатурка", "штукатурка откосов", "оштукатуривание стен", "выравнивание стен", "штукатурка проёмов", "цементная штукатурка", "гипсовая штукатурка"]
+      },
+      "summary": {
+        "ro": "Tencuim glafurile și pereții din jurul ferestrelor și ușilor, la interior și la exterior.",
+        "ru": "Штукатурим откосы и стены вокруг окон и дверей, внутри и снаружи."
+      },
+      "intro": {
+        "ro": "După montarea unei ferestre sau a unei uși, zidăria din jurul golului rămâne de obicei descoperită și neuniformă. Tencuiala reface suprafața, acoperă spuma de montaj și dă un plan drept, pe care se poate gletui și vopsi.",
+        "ru": "После установки окна или двери кладка вокруг проёма обычно остаётся открытой и неровной. Штукатурка восстанавливает поверхность, закрывает монтажную пену и даёт ровную плоскость под шпаклёвку и покраску."
+      },
+      "what": {
+        "ro": "Curățăm suprafața de praf, de tencuiala veche care nu mai ține și de surplusul de spumă. Amorsăm stratul suport, fixăm profile de colț și aplicăm mortarul în unul sau mai multe straturi, după cât de adânci sunt denivelările. La interior se folosește tencuială pe bază de ipsos sau de ciment și var, iar la exterior tencuială de ciment, care suportă umezeala și înghețul. La final suprafața se drișcuiește și rămâne pregătită pentru glet sau pentru stratul decorativ.",
+        "ru": "Очищаем основание от пыли, старой слабой штукатурки и излишков пены. Грунтуем поверхность, ставим угловые профили и наносим раствор в один или несколько слоёв, в зависимости от глубины неровностей. Внутри применяют гипсовую или цементно-известковую штукатурку, снаружи цементную, которая переносит влагу и мороз. В конце поверхность затирают, и она готова под шпаклёвку или декоративный слой."
+      },
+      "included": {
+        "ro": ["Curățarea și pregătirea suprafeței", "Amorsarea stratului suport", "Fixarea profilelor de colț", "Aplicarea și nivelarea tencuielii", "Drișcuirea suprafeței", "Strângerea molozului după lucrare"],
+        "ru": ["Очистка и подготовка основания", "Грунтование", "Установка угловых профилей", "Нанесение и выравнивание штукатурки", "Затирка поверхности", "Уборка строительного мусора"]
+      },
+      "materials": {
+        "ro": ["tencuială pe bază de ciment sau de ipsos", "amorsă pentru stratul suport", "profile de colț", "plasă de armare din fibră de sticlă"],
+        "ru": ["цементная или гипсовая штукатурная смесь", "грунтовка для основания", "угловые профили", "армирующая стеклосетка"]
+      },
+      "steps": {
+        "ro": [
+          { "title": "Verificarea suprafeței", "text": "Ne uităm la starea zidăriei și a tencuielii vechi și stabilim ce tip de tencuială se potrivește." },
+          { "title": "Pregătirea", "text": "Îndepărtăm tencuiala slabă, tăiem surplusul de spumă și protejăm tocul și sticla cu folie și bandă." },
+          { "title": "Amorsarea și profilele", "text": "Amorsăm suprafața și fixăm profilele de colț, care dau muchii drepte și servesc drept reper pentru nivelare." },
+          { "title": "Aplicarea tencuielii", "text": "Aplicăm mortarul și îl tragem la dreptar. Unde stratul este gros sau suportul este fisurat, înglobăm plasă de armare." },
+          { "title": "Drișcuirea", "text": "După ce mortarul s-a întărit suficient, netezim suprafața și verificăm muchiile și planeitatea." }
+        ],
+        "ru": [
+          { "title": "Осмотр основания", "text": "Смотрим состояние кладки и старой штукатурки и определяем, какая смесь подойдёт." },
+          { "title": "Подготовка", "text": "Снимаем слабую штукатурку, срезаем излишки пены, закрываем раму и стекло плёнкой и малярной лентой." },
+          { "title": "Грунтовка и профили", "text": "Грунтуем поверхность и ставим угловые профили. Они дают ровные углы и служат маяками при выравнивании." },
+          { "title": "Нанесение штукатурки", "text": "Набрасываем раствор и стягиваем его правилом. Где слой толстый или основание с трещинами, утапливаем армирующую сетку." },
+          { "title": "Затирка", "text": "Когда раствор достаточно схватится, затираем поверхность и проверяем углы и плоскость." }
+        ]
+      },
+      "benefits": {
+        "ro": [
+          "Spuma de montaj este acoperită și nu mai stă expusă la lumină.",
+          "Muchiile golului sunt drepte, iar suprafețele sunt plane.",
+          "Stratul de glet și vopseaua aderă bine pe o bază uniformă.",
+          "Zidăria din jurul ferestrei nu mai rămâne descoperită."
+        ],
+        "ru": [
+          "Монтажная пена закрыта и не остаётся на свету.",
+          "Углы проёма ровные, плоскости без перепадов.",
+          "Шпаклёвка и краска хорошо держатся на однородном основании.",
+          "Кладка вокруг окна больше не остаётся открытой."
+        ]
+      }
+    },
+    {
+      "id": "finisare-pereti-dupa-montarea-ferestrelor",
+      "slug": { "ro": "finisare-pereti-dupa-montarea-ferestrelor", "ru": "otdelka-sten-posle-ustanovki-okon" },
+      "name": { "ro": "Finisarea pereților după montarea ferestrelor", "ru": "Отделка стен после установки окон" },
+      "keywords": {
+        "ro": ["reparații perete după termopan", "refacere tencuială", "astupare crăpături", "gletuire perete", "vopsire perete", "reparații după schimbarea geamurilor", "zugrăvit"],
+        "ru": ["ремонт стен после замены окон", "заделка сколов", "заделка трещин", "восстановление штукатурки", "шпаклёвка стен", "покраска стены у окна", "после монтажа пластиковых окон"]
+      },
+      "summary": {
+        "ro": "Reparăm peretele deteriorat la montaj: ciobituri, fisuri și urme rămase în jurul ferestrei noi.",
+        "ru": "Восстанавливаем стену, повреждённую при монтаже: сколы, трещины и следы вокруг нового окна."
+      },
+      "intro": {
+        "ro": "La scoaterea ferestrei vechi și la fixarea celei noi, tencuiala din jurul golului se ciobește, iar vopseaua sau tapetul se deteriorează. Reparăm zona afectată, astfel încât peretele să arate din nou întreg.",
+        "ru": "Когда снимают старое окно и крепят новое, штукатурка вокруг проёма откалывается, страдают краска и обои. Мы ремонтируем повреждённый участок, чтобы стена снова выглядела целой."
+      },
+      "what": {
+        "ro": "Lucrarea privește peretele din jurul golului, nu glaful propriu-zis: fâșia de lângă toc, zona de sub pervaz și locurile unde au fost prinderile vechi. Îndepărtăm tencuiala desprinsă, umplem ciobiturile și găurile cu mortar de reparație și armăm fisurile cu bandă. Apoi gletuim, șlefuim și amorsăm suprafața. La final vopsim zona reparată sau o lăsăm pregătită pentru tapet, după cum este finisat restul peretelui.",
+        "ru": "Речь идёт о стене вокруг проёма, а не о самих откосах: полоса рядом с рамой, участок под подоконником и места старых креплений. Снимаем отслоившуюся штукатурку, заполняем сколы и отверстия ремонтным раствором, трещины проклеиваем армирующей лентой. Затем шпаклюем, шлифуем и грунтуем поверхность. В конце красим отремонтированный участок или оставляем его под обои, смотря чем отделана остальная стена."
+      },
+      "included": {
+        "ro": ["Protejarea ferestrei și a pardoselii cu folie", "Îndepărtarea tencuielii desprinse", "Umplerea ciobiturilor și a găurilor", "Armarea fisurilor", "Gletuirea și șlefuirea", "Amorsarea și vopsirea zonei reparate"],
+        "ru": ["Защита окна и пола плёнкой", "Удаление отслоившейся штукатурки", "Заделка сколов и отверстий", "Армирование трещин", "Шпаклёвка и шлифовка", "Грунтование и покраска отремонтированного участка"]
+      },
+      "materials": {
+        "ro": ["mortar de reparație", "glet de încărcare și glet de finisaj", "bandă de armare pentru fisuri", "amorsă", "vopsea lavabilă"],
+        "ru": ["ремонтный раствор", "стартовая и финишная шпаклёвка", "армирующая лента для трещин", "грунтовка", "водоэмульсионная краска"]
+      },
+      "steps": {
+        "ro": [
+          { "title": "Evaluarea deteriorărilor", "text": "Verificăm cât de departe de toc s-a desprins tencuiala și ce finisaj are peretele." },
+          { "title": "Protejarea încăperii", "text": "Acoperim fereastra, pervazul și pardoseala, pentru că șlefuirea produce praf fin." },
+          { "title": "Curățarea zonei", "text": "Dăm jos tot ce sună a gol sau se desprinde și lărgim ușor fisurile, ca materialul de reparație să intre în ele." },
+          { "title": "Umplerea și armarea", "text": "Umplem golurile cu mortar de reparație și aplicăm bandă de armare peste fisuri și peste îmbinările dintre materiale diferite." },
+          { "title": "Gletuirea și șlefuirea", "text": "Aplicăm glet în straturi subțiri și șlefuim până când trecerea spre peretele vechi nu se mai simte la mână." },
+          { "title": "Vopsirea", "text": "Amorsăm și vopsim zona reparată. Nuanța nouă poate diferi ușor de cea veche, de aceea uneori se revopsește tot peretele." }
+        ],
+        "ru": [
+          { "title": "Оценка повреждений", "text": "Проверяем, как далеко от рамы отошла штукатурка и чем отделана стена." },
+          { "title": "Защита помещения", "text": "Закрываем окно, подоконник и пол, потому что при шлифовке много мелкой пыли." },
+          { "title": "Расчистка", "text": "Сбиваем всё, что бухтит или отслаивается, и слегка расшиваем трещины, чтобы ремонтный состав вошёл внутрь." },
+          { "title": "Заделка и армирование", "text": "Заполняем выбоины ремонтным раствором, на трещины и стыки разных материалов клеим армирующую ленту." },
+          { "title": "Шпаклёвка и шлифовка", "text": "Наносим шпаклёвку тонкими слоями и шлифуем, пока переход к старой стене не перестанет ощущаться рукой." },
+          { "title": "Покраска", "text": "Грунтуем и красим отремонтированный участок. Новый оттенок может немного отличаться от старого, поэтому иногда перекрашивают всю стену."  }
+        ]
+      },
+      "benefits": {
+        "ro": [
+          "Urmele montajului nu se mai văd pe perete.",
+          "Tencuiala slăbită nu mai cade cu timpul de lângă toc.",
+          "Fisurile armate cu bandă au mai puține șanse să reapară.",
+          "Suprafața reparată este netedă și se poate vopsi sau tapeta odată cu restul peretelui."
+        ],
+        "ru": [
+          "Следов монтажа на стене не видно.",
+          "Слабая штукатурка больше не осыпается возле рамы.",
+          "Проклеенные лентой трещины с меньшей вероятностью появятся снова.",
+          "Отремонтированный участок гладкий, его можно красить или оклеивать обоями вместе с остальной стеной."
+        ]
+      }
+    },
+    {
+      "id": "finisare-glafuri",
+      "slug": { "ro": "finisare-glafuri", "ru": "otdelka-otkosov" },
+      "name": { "ro": "Finisarea glafurilor", "ru": "Отделка откосов" },
+      "keywords": {
+        "ro": ["glafuri termopan", "glafuri PVC", "glafuri din gips-carton", "glafuri tencuite", "otcosuri", "șpaleți", "glafuri la uși"],
+        "ru": ["откосы на окна", "пластиковые откосы", "откосы из гипсокартона", "штукатурные откосы", "откосы из сэндвич-панелей", "откосы на двери", "установка откосов"]
+      },
+      "summary": {
+        "ro": "Finisăm glafurile ferestrelor și ușilor: tencuite și vopsite, din gips-carton sau din panouri PVC.",
+        "ru": "Делаем откосы окон и дверей: штукатурные под покраску, из гипсокартона или из панелей ПВХ."
+      },
+      "intro": {
+        "ro": "Glafurile sunt suprafețele laterale și cea de sus ale golului, între toc și fața peretelui. După montaj ele rămân cu zidăria și spuma la vedere. Le finisăm în varianta potrivită pentru perete și pentru felul în care este folosită încăperea.",
+        "ru": "Откосы это боковые и верхняя поверхности проёма между рамой и плоскостью стены. После монтажа на них видны кладка и пена. Отделываем их тем способом, который подходит к стене и к назначению помещения."
+      },
+      "what": {
+        "ro": "Există trei variante uzuale. Glaful tencuit și vopsit se face direct pe zidărie și se potrivește la aproape orice perete. Glaful din gips-carton se montează uscat, permite un strat de izolație în spate și se finisează cu glet și vopsea. Glaful din panouri PVC se montează repede, nu se vopsește și se șterge ușor. În toate cazurile tăiem surplusul de spumă, dăm glafului o ușoară deschidere spre încăpere și închidem îmbinarea cu tocul.",
+        "ru": "Обычно выбирают один из трёх вариантов. Штукатурный откос под покраску делают прямо по кладке, он подходит почти к любой стене. Откос из гипсокартона монтируют сухим способом, за него можно заложить слой утеплителя, сверху идут шпаклёвка и краска. Откос из панелей ПВХ ставится быстро, не требует покраски и легко моется. В любом случае срезаем излишки пены, делаем откос с небольшим разворотом в сторону комнаты и закрываем примыкание к раме."
+      },
+      "included": {
+        "ro": ["Măsurarea glafurilor și alegerea variantei", "Tăierea surplusului de spumă și curățarea", "Izolarea spațiului din spatele placării, unde este cazul", "Tencuirea sau montarea panourilor", "Montarea colțarelor și a profilelor de capăt", "Închiderea îmbinării cu tocul și cu pervazul"],
+        "ru": ["Замер откосов и выбор варианта", "Срезка излишков пены и очистка", "Утепление пространства за обшивкой, где это нужно", "Оштукатуривание или монтаж панелей", "Установка уголков и стартовых профилей", "Заделка примыкания к раме и подоконнику"]
+      },
+      "materials": {
+        "ro": ["panouri PVC sau panouri sandwich", "plăci de gips-carton rezistente la umezeală", "tencuială și glet", "profile de pornire și colțare", "etanșant acrilic care se poate vopsi"],
+        "ru": ["панели ПВХ или сэндвич-панели", "влагостойкий гипсокартон", "штукатурка и шпаклёвка", "стартовые профили и уголки", "акриловый герметик под покраску"]
+      },
+      "steps": {
+        "ro": [
+          { "title": "Măsurarea și alegerea variantei", "text": "Măsurăm adâncimea și starea glafurilor și stabilim împreună cu dumneavoastră dacă vor fi tencuite, din gips-carton sau din PVC." },
+          { "title": "Pregătirea golului", "text": "Tăiem spuma la nivelul tocului, îndepărtăm tencuiala care nu ține și amorsăm suprafața." },
+          { "title": "Fixarea profilelor de pornire", "text": "Montăm profilul de lângă toc, în care intră panoul sau la care se oprește tencuiala. Astfel îmbinarea rămâne dreaptă." },
+          { "title": "Tencuirea sau montarea panourilor", "text": "Tencuim glaful la unghiul stabilit sau fixăm panourile tăiate la măsură. Spațiul din spatele panourilor se umple cu material izolant." },
+          { "title": "Colțuri și îmbinări", "text": "Montăm colțarele spre perete și închidem cu etanșant îmbinările cu tocul și cu pervazul." },
+          { "title": "Finisajul final", "text": "Glafurile tencuite sau din gips-carton se gletuiesc, se șlefuiesc și se vopsesc. Cele din PVC se curăță de folia de protecție." }
+        ],
+        "ru": [
+          { "title": "Замер и выбор варианта", "text": "Измеряем глубину и состояние откосов и вместе с вами решаем, какими они будут: штукатурными, из гипсокартона или из ПВХ." },
+          { "title": "Подготовка проёма", "text": "Срезаем пену вровень с рамой, убираем слабую штукатурку и грунтуем поверхность." },
+          { "title": "Стартовые профили", "text": "Крепим профиль у рамы. В него заходит панель или к нему подводится штукатурка, поэтому примыкание получается ровным." },
+          { "title": "Штукатурка или монтаж панелей", "text": "Штукатурим откос под заданным углом или крепим панели, вырезанные по размеру. Пространство за панелями заполняем утеплителем." },
+          { "title": "Углы и примыкания", "text": "Ставим уголки со стороны стены и закрываем герметиком стыки с рамой и подоконником." },
+          { "title": "Финишная отделка", "text": "Штукатурные и гипсокартонные откосы шпаклюем, шлифуем и красим. С панелей ПВХ снимаем защитную плёнку." }
+        ]
+      },
+      "benefits": {
+        "ro": [
+          "Golul ferestrei arată terminat, fără zidărie și spumă la vedere.",
+          "Glafurile deschise spre încăpere lasă mai multă lumină să intre.",
+          "Îmbinarea cu tocul este închisă și nu adună praf.",
+          "Suprafețele se pot șterge sau revopsi ușor."
+        ],
+        "ru": [
+          "Оконный проём выглядит законченным, без открытой кладки и пены.",
+          "Откосы с разворотом в комнату пропускают больше света.",
+          "Примыкание к раме закрыто и не собирает пыль.",
+          "Поверхности легко протирать или перекрашивать."
+        ]
+      }
+    },
+    {
+      "id": "izolare-spatii-din-jurul-ferestrelor",
+      "slug": { "ro": "izolare-spatii-din-jurul-ferestrelor", "ru": "uteplenie-okonnykh-proyomov" },
+      "name": { "ro": "Izolarea spațiilor din jurul ferestrelor", "ru": "Утепление оконных проёмов" },
+      "keywords": {
+        "ro": ["izolare termică ferestre", "spumă de montaj", "curent la fereastră", "punte termică", "izolare termopan", "izolare sub pervaz", "condens la glafuri"],
+        "ru": ["утепление окон", "монтажный шов", "запенить окно", "дует из окна", "мостик холода", "утепление под подоконником", "промерзают откосы"]
+      },
+      "summary": {
+        "ro": "Izolăm termic golul dintre toc și perete, zona de sub pervaz și glafurile reci.",
+        "ru": "Утепляем зазор между рамой и стеной, зону под подоконником и холодные откосы."
+      },
+      "intro": {
+        "ro": "Între tocul ferestrei și zidărie rămâne întotdeauna un spațiu de montaj. Dacă acesta este umplut incomplet sau spuma s-a degradat, pe acolo se pierde căldura și apar curent și condens. Refacem izolația pe tot conturul ferestrei.",
+        "ru": "Между оконной рамой и кладкой всегда остаётся монтажный зазор. Если он заполнен не полностью или пена разрушилась, через него уходит тепло, появляются сквозняк и конденсат. Восстанавливаем утепление по всему периметру окна."
+      },
+      "what": {
+        "ro": "Desfacem finisajul vechi acolo unde este nevoie și verificăm starea spumei pe laturi, sus și sub pervaz. Scoatem spuma fărâmicioasă sau udă și umplem din nou golul cu spumă poliuretanică, pe toată adâncimea tocului. Golurile mari din zidărie se completează mai întâi cu vată minerală sau cu bucăți de polistiren. Unde glaful este rece, se poate aplica pe el un strat subțire de izolație, care întrerupe puntea termică dintre toc și perete. Protejarea rostului împotriva apei și a aerului se face separat, prin etanșare.",
+        "ru": "Вскрываем старую отделку там, где это нужно, и проверяем состояние пены по бокам, сверху и под подоконником. Убираем крошащуюся или мокрую пену и заново заполняем зазор полиуретановой пеной на всю глубину рамы. Большие пустоты в кладке сначала закладываем минеральной ватой или кусками пенополистирола. Если откос холодный, на него можно наклеить тонкий слой утеплителя, который разрывает мостик холода между рамой и стеной. Защита шва от воды и воздуха делается отдельно, герметизацией."
+      },
+      "included": {
+        "ro": ["Verificarea conturului ferestrei și găsirea zonelor reci", "Îndepărtarea spumei degradate", "Umplerea golului de montaj cu spumă poliuretanică", "Izolarea zonei de sub pervaz", "Izolarea glafurilor cu plăci subțiri, unde este cazul", "Tăierea surplusului de spumă după întărire"],
+        "ru": ["Проверка периметра окна и поиск холодных мест", "Удаление разрушенной пены", "Заполнение монтажного зазора полиуретановой пеной", "Утепление зоны под подоконником", "Утепление откосов тонкими плитами, где это нужно", "Срезка излишков пены после отверждения"]
+      },
+      "materials": {
+        "ro": ["spumă poliuretanică de montaj", "vată minerală", "plăci subțiri de polistiren extrudat", "adeziv pentru plăci izolante"],
+        "ru": ["монтажная полиуретановая пена", "минеральная вата", "тонкие плиты экструдированного пенополистирола", "клей для утеплителя"]
+      },
+      "steps": {
+        "ro": [
+          { "title": "Verificarea", "text": "Căutăm locurile pe unde trage curentul și unde apare condensul și desfacem finisajul în acele zone." },
+          { "title": "Curățarea golului", "text": "Scoatem spuma veche care se fărâmă, resturile de mortar și praful din spațiul dintre toc și zid." },
+          { "title": "Umplerea cu spumă", "text": "Umezim ușor suprafețele și introducem spuma treptat, pe toată adâncimea, fără să forțăm tocul." },
+          { "title": "Zona de sub pervaz", "text": "Verificăm și completăm izolația sub pervaz și sub profilul de jos al ferestrei, unde rămân cel mai des goluri." },
+          { "title": "Izolarea glafurilor", "text": "Dacă este loc, lipim plăci izolante subțiri pe glafuri, strâns lângă toc." },
+          { "title": "Pregătirea pentru închidere", "text": "După întărire tăiem surplusul de spumă. Rostul rămâne pregătit pentru etanșare și pentru finisarea glafurilor." }
+        ],
+        "ru": [
+          { "title": "Проверка", "text": "Ищем места, откуда дует и где выступает конденсат, и вскрываем там отделку." },
+          { "title": "Очистка зазора", "text": "Убираем старую крошащуюся пену, остатки раствора и пыль из пространства между рамой и стеной." },
+          { "title": "Заполнение пеной", "text": "Слегка увлажняем поверхности и запениваем зазор постепенно, на всю глубину, чтобы не выдавить раму." },
+          { "title": "Зона под подоконником", "text": "Проверяем и дополняем утепление под подоконником и под нижним профилем окна, где пустоты остаются чаще всего." },
+          { "title": "Утепление откосов", "text": "Если позволяет место, клеим на откосы тонкие плиты утеплителя вплотную к раме." },
+          { "title": "Подготовка к закрытию", "text": "После отверждения срезаем излишки пены. Шов готов к герметизации и отделке откосов." }
+        ]
+      },
+      "benefits": {
+        "ro": [
+          "Nu mai trage curent pe lângă toc și de sub pervaz.",
+          "Glafurile sunt mai calde, deci apare mai puțin condens pe ele.",
+          "Căldura nu se mai pierde prin golul de montaj.",
+          "Zgomotul din stradă pătrunde mai greu pe lângă fereastră."
+        ],
+        "ru": [
+          "Из-под подоконника и вдоль рамы больше не дует.",
+          "Откосы становятся теплее, и конденсата на них меньше.",
+          "Тепло не уходит через монтажный зазор.",
+          "Уличный шум хуже проходит по периметру окна."
+        ]
+      }
+    },
+    {
+      "id": "etansare-rosturi-ferestre-si-usi",
+      "slug": { "ro": "etansare-rosturi-ferestre-si-usi", "ru": "germetizatsiya-shvov-okon-i-dverey" },
+      "name": { "ro": "Etanșarea rosturilor", "ru": "Герметизация швов" },
+      "keywords": {
+        "ro": ["silicon ferestre", "siliconare", "etanșare termopan", "bandă de etanșare", "etanșant", "intră apa pe lângă geam", "rosturi ferestre"],
+        "ru": ["герметик для окон", "заделка швов", "силикон", "герметизация окон", "паропроницаемая лента", "ПСУЛ", "течёт окно"]
+      },
+      "summary": {
+        "ro": "Etanșăm rosturile dintre toc, perete și pervaz cu etanșanți și benzi, împotriva apei și a aerului.",
+        "ru": "Герметизируем швы между рамой, стеной и подоконником герметиками и лентами от воды и продувания."
+      },
+      "intro": {
+        "ro": "Spuma de montaj izolează termic, dar nu rezistă singură la ploaie, soare și vapori. Rostul trebuie închis spre exterior împotriva apei și spre interior împotriva aburului din încăpere. Facem această etanșare la ferestre și uși noi sau refacem etanșarea veche, crăpată.",
+        "ru": "Монтажная пена держит тепло, но сама не выдерживает дождь, солнце и пар. Шов нужно закрыть снаружи от воды, а изнутри от влажного воздуха из комнаты. Выполняем герметизацию на новых окнах и дверях или меняем старый растрескавшийся герметик."
+      },
+      "what": {
+        "ro": "Curățăm rostul de etanșantul vechi, de praf și de grăsimi, pentru că materialul nou aderă doar pe o suprafață curată și uscată. Spre exterior folosim materiale care opresc apa, dar lasă vaporii să iasă: bandă precomprimată, bandă permeabilă la vapori sau etanșant rezistent la intemperii. Spre interior punem bandă barieră de vapori sau etanșant acrilic, care se poate vopsi. În rosturile adânci introducem mai întâi un cordon de fund de rost, ca etanșantul să aibă grosimea corectă și să poată lucra odată cu rostul. Tot acum se închid îmbinările pervazului și ale picurătorului exterior cu tocul.",
+        "ru": "Очищаем шов от старого герметика, пыли и жира, потому что новый материал держится только на чистой сухой поверхности. Снаружи ставим материалы, которые не пропускают воду, но выпускают пар: предварительно сжатую ленту (ПСУЛ), паропроницаемую ленту или атмосферостойкий герметик. Изнутри клеим пароизоляционную ленту или наносим акриловый герметик, который можно красить. В глубокие швы сначала закладываем уплотнительный шнур, чтобы слой герметика был правильной толщины и мог работать вместе со швом. Заодно закрываем примыкания подоконника и наружного отлива к раме."
+      },
+      "included": {
+        "ro": ["Îndepărtarea etanșantului vechi", "Curățarea și degresarea rostului", "Montarea cordonului de fund de rost", "Aplicarea benzilor de etanșare", "Aplicarea și netezirea etanșantului", "Etanșarea îmbinărilor pervazului și ale picurătorului"],
+        "ru": ["Удаление старого герметика", "Очистка и обезжиривание шва", "Укладка уплотнительного шнура", "Наклейка герметизирующих лент", "Нанесение и разглаживание герметика", "Герметизация примыканий подоконника и отлива"]
+      },
+      "materials": {
+        "ro": ["etanșant acrilic pentru interior", "etanșant siliconic sau hibrid pentru exterior", "bandă precomprimată", "bandă barieră de vapori și bandă permeabilă la vapori", "cordon de fund de rost"],
+        "ru": ["акриловый герметик для внутренних швов", "силиконовый или гибридный герметик для наружных швов", "предварительно сжатая уплотнительная лента", "пароизоляционная и паропроницаемая ленты", "уплотнительный шнур для швов"]
+      },
+      "steps": {
+        "ro": [
+          { "title": "Verificarea rosturilor", "text": "Parcurgem conturul ferestrei la interior și la exterior și notăm unde etanșantul lipsește, este crăpat sau s-a desprins." },
+          { "title": "Curățarea", "text": "Tăiem și scoatem etanșantul vechi, apoi curățăm și degresăm marginile rostului." },
+          { "title": "Delimitarea rostului", "text": "Lipim bandă de mascare pe margini și introducem cordonul de fund de rost acolo unde rostul este adânc." },
+          { "title": "Aplicarea benzilor și a etanșantului", "text": "Montăm benzile pe contur și aplicăm etanșantul continuu, fără întreruperi la colțuri." },
+          { "title": "Netezirea", "text": "Netezim etanșantul cât este proaspăt, ca să umple rostul și să adere pe ambele margini, apoi scoatem banda de mascare." },
+          { "title": "Controlul final", "text": "Verificăm continuitatea etanșării, mai ales la colțurile de jos și la capetele picurătorului." }
+        ],
+        "ru": [
+          { "title": "Осмотр швов", "text": "Проходим по периметру окна изнутри и снаружи и отмечаем, где герметика нет, где он потрескался или отошёл." },
+          { "title": "Очистка", "text": "Срезаем и удаляем старый герметик, затем чистим и обезжириваем кромки шва." },
+          { "title": "Подготовка шва", "text": "Оклеиваем кромки малярной лентой и закладываем уплотнительный шнур там, где шов глубокий." },
+          { "title": "Ленты и герметик", "text": "Клеим ленты по периметру и наносим герметик сплошной полосой, без разрывов в углах." },
+          { "title": "Разглаживание", "text": "Разглаживаем свежий герметик, чтобы он заполнил шов и прилип к обеим кромкам, затем снимаем малярную ленту." },
+          { "title": "Итоговая проверка", "text": "Проверяем непрерывность шва, особенно в нижних углах и по торцам отлива." }
+        ]
+      },
+      "benefits": {
+        "ro": [
+          "Apa de ploaie nu mai pătrunde în rost și sub pervaz.",
+          "Spuma de montaj rămâne uscată și își păstrează proprietățile.",
+          "Aerul rece nu mai trece pe lângă toc.",
+          "Rosturile arată uniform și nu se înnegresc de la umezeală."
+        ],
+        "ru": [
+          "Дождевая вода не попадает в шов и под подоконник.",
+          "Монтажная пена остаётся сухой и сохраняет свои свойства.",
+          "Холодный воздух не проходит вдоль рамы.",
+          "Швы выглядят ровно и не темнеют от сырости."
+        ]
+      }
+    },
+    {
+      "id": "finisaje-interioare",
+      "slug": { "ro": "finisaje-interioare", "ru": "vnutrennyaya-otdelka" },
+      "name": { "ro": "Finisaje interioare", "ru": "Внутренняя отделка" },
+      "keywords": {
+        "ro": ["glafuri interioare", "montare pervaz", "gletuire", "vopsit glafuri", "ancadramente uși", "finisare gol de ușă", "zugrăveli"],
+        "ru": ["внутренние откосы", "установка подоконника", "шпаклёвка", "покраска откосов", "наличники", "отделка проёма изнутри", "отделка дверного проёма"]
+      },
+      "summary": {
+        "ro": "Terminăm partea din casă a montajului: pervaz, glafuri, glet, vopsea și ancadramente la uși.",
+        "ru": "Завершаем монтаж со стороны комнаты: подоконник, откосы, шпаклёвка, покраска и наличники на дверях."
+      },
+      "intro": {
+        "ro": "Finisajele interioare cuprind tot ce se vede din încăpere în jurul unei ferestre sau al unei uși noi. Le facem într-o singură lucrare, ca să nu chemați pe rând tencuitorul, zugravul și tâmplarul.",
+        "ru": "Внутренняя отделка охватывает всё, что видно из комнаты вокруг нового окна или двери. Делаем это одной работой, чтобы вам не пришлось по очереди вызывать штукатура, маляра и столяра."
+      },
+      "what": {
+        "ro": "Ordinea lucrărilor contează: mai întâi se montează pervazul interior, apoi se fac glafurile, iar la urmă gletul și vopseaua. La ferestre închidem și îmbinările dintre pervaz, glaf și toc. La uși finisăm glafurile golului, montăm ancadramentele și potrivim racordul cu pardoseala la prag. Dacă peretele a fost atins la montaj, îl reparăm în aceeași lucrare. Lucrăm cu încăperea protejată cu folie, pentru că gletuirea și șlefuirea fac praf.",
+        "ru": "Порядок работ важен: сначала ставят подоконник, затем делают откосы, и только потом шпаклюют и красят. На окнах закрываем и стыки между подоконником, откосом и рамой. На дверях отделываем откосы проёма, ставим наличники и подгоняем примыкание к полу у порога. Если при монтаже задета стена, ремонтируем её в рамках той же работы. Помещение закрываем плёнкой, потому что шпаклёвка и шлифовка дают пыль."
+      },
+      "included": {
+        "ro": ["Protejarea încăperii și a mobilei cu folie", "Montarea pervazului interior", "Finisarea glafurilor", "Gletuirea, șlefuirea și vopsirea", "Montarea ancadramentelor la uși", "Curățenia după lucrare"],
+        "ru": ["Защита помещения и мебели плёнкой", "Установка подоконника", "Отделка откосов", "Шпаклёвка, шлифовка и покраска", "Установка наличников на двери", "Уборка после работ"]
+      },
+      "materials": {
+        "ro": ["pervaz interior din PVC sau din lemn", "glet și vopsea lavabilă", "plăci de gips-carton sau panouri PVC pentru glafuri", "ancadramente și profile de colț", "etanșant acrilic"],
+        "ru": ["подоконник из ПВХ или дерева", "шпаклёвка и водоэмульсионная краска", "гипсокартон или панели ПВХ для откосов", "наличники и угловые профили", "акриловый герметик"]
+      },
+      "steps": {
+        "ro": [
+          { "title": "Stabilirea lucrărilor", "text": "Vedem ce a rămas de făcut după montaj și alegem împreună tipul de pervaz, de glaf și culoarea." },
+          { "title": "Protejarea încăperii", "text": "Acoperim pardoseala, mobila și tâmplăria nouă cu folie și carton." },
+          { "title": "Montarea pervazului", "text": "Așezăm pervazul la nivel, cu o ușoară pantă spre încăpere, și umplem spațiul de sub el." },
+          { "title": "Glafurile", "text": "Finisăm glafurile în varianta aleasă și le racordăm la pervaz și la toc." },
+          { "title": "Gletul și vopseaua", "text": "Gletuim, șlefuim, amorsăm și vopsim suprafețele. La uși montăm ancadramentele după vopsire." },
+          { "title": "Curățenia", "text": "Scoatem foliile, curățăm tâmplăria și sticla și strângem resturile." }
+        ],
+        "ru": [
+          { "title": "Согласование работ", "text": "Смотрим, что осталось сделать после монтажа, и вместе выбираем тип подоконника, откосов и цвет." },
+          { "title": "Защита помещения", "text": "Закрываем пол, мебель и новые окна или двери плёнкой и картоном." },
+          { "title": "Установка подоконника", "text": "Ставим подоконник по уровню, с небольшим уклоном в комнату, и заполняем пространство под ним." },
+          { "title": "Откосы", "text": "Отделываем откосы выбранным способом и стыкуем их с подоконником и рамой." },
+          { "title": "Шпаклёвка и покраска", "text": "Шпаклюем, шлифуем, грунтуем и красим поверхности. На дверях наличники ставим после покраски." },
+          { "title": "Уборка", "text": "Снимаем плёнку, чистим профиль и стекло, выносим мусор." }
+        ]
+      },
+      "benefits": {
+        "ro": [
+          "Încăperea se poate folosi imediat după terminarea lucrării, fără alte reparații.",
+          "Pervazul, glafurile și peretele se îmbină curat, fără rosturi deschise.",
+          "Toate suprafețele din jurul ferestrei au același finisaj.",
+          "Lucrările se fac în ordinea corectă, deci nimic nu trebuie desfăcut și refăcut."
+        ],
+        "ru": [
+          "Комнатой можно пользоваться сразу после окончания работ, без дополнительного ремонта.",
+          "Подоконник, откосы и стена стыкуются чисто, без открытых щелей.",
+          "Все поверхности вокруг окна отделаны одинаково.",
+          "Работы идут в правильном порядке, поэтому ничего не приходится разбирать и переделывать."
+        ]
+      }
+    },
+    {
+      "id": "finisaje-exterioare",
+      "slug": { "ro": "finisaje-exterioare", "ru": "naruzhnaya-otdelka" },
+      "name": { "ro": "Finisaje exterioare", "ru": "Наружная отделка" },
+      "keywords": {
+        "ro": ["glafuri exterioare", "pervaz exterior", "picurător", "tencuială de fațadă", "tencuială decorativă", "vopsea de fațadă", "racord la termosistem"],
+        "ru": ["наружные откосы", "установка отлива", "фасадная штукатурка", "отделка окон снаружи", "фасадная краска", "уличные откосы", "примыкание к утеплению фасада"]
+      },
+      "summary": {
+        "ro": "Finisăm golul pe partea de fațadă: glafuri exterioare, picurător și racordul cu tencuiala fațadei.",
+        "ru": "Отделываем проём со стороны фасада: наружные откосы, отлив и примыкание к фасадной штукатурке."
+      },
+      "intro": {
+        "ro": "Pe partea din afară, golul ferestrei stă în ploaie, soare și îngheț. Finisajul exterior are rolul de a conduce apa departe de perete și de a proteja rostul de montaj. Îl executăm cu materiale pentru exterior și îl potrivim cu fațada existentă.",
+        "ru": "Снаружи оконный проём стоит под дождём, солнцем и морозом. Задача наружной отделки отвести воду от стены и защитить монтажный шов. Выполняем её материалами для наружных работ и подгоняем под существующий фасад."
+      },
+      "what": {
+        "ro": "Montăm picurătorul exterior cu pantă spre afară și cu capetele ridicate, ca apa să nu se scurgă în glafuri. Glafurile exterioare se tencuiesc cu mortar de ciment armat cu plasă, iar muchiile se întăresc cu profile de colț. La casele cu termosistem, glafurile se placă mai întâi cu material izolant, care se racordează la izolația fațadei. Peste stratul armat vine tencuiala decorativă sau vopseaua de fațadă, în textura și culoarea peretelui. Lucrările exterioare se fac pe vreme uscată și fără îngheț.",
+        "ru": "Ставим наружный отлив с уклоном от окна и с отогнутыми вверх торцами, чтобы вода не затекала в откосы. Наружные откосы штукатурим цементным раствором с армирующей сеткой, углы усиливаем угловыми профилями. На домах с утеплённым фасадом откосы сначала обшивают утеплителем, который стыкуется с утеплением стены. Поверх армированного слоя идёт декоративная штукатурка или фасадная краска в фактуре и цвете стены. Наружные работы выполняют в сухую погоду и без мороза."
+      },
+      "included": {
+        "ro": ["Curățarea glafurilor exterioare și tăierea surplusului de spumă", "Montarea picurătorului exterior", "Izolarea glafurilor, la fațadele cu termosistem", "Tencuirea armată a glafurilor", "Aplicarea tencuielii decorative sau a vopselei de fațadă", "Etanșarea îmbinărilor cu tocul"],
+        "ru": ["Очистка наружных откосов и срезка излишков пены", "Установка наружного отлива", "Утепление откосов на утеплённых фасадах", "Армированная штукатурка откосов", "Нанесение декоративной штукатурки или фасадной краски", "Герметизация примыканий к раме"]
+      },
+      "materials": {
+        "ro": ["tencuială de ciment pentru exterior", "plasă de armare și profile de colț cu plasă", "picurător din tablă vopsită sau din aluminiu", "tencuială decorativă sau vopsea de fațadă", "etanșant rezistent la intemperii"],
+        "ru": ["цементная штукатурка для наружных работ", "армирующая сетка и угловые профили с сеткой", "отлив из окрашенной стали или алюминия", "декоративная штукатурка или фасадная краска", "атмосферостойкий герметик"]
+      },
+      "steps": {
+        "ro": [
+          { "title": "Verificarea fațadei", "text": "Ne uităm la tipul fațadei, la starea glafurilor și la felul în care se ajunge la fereastră din exterior." },
+          { "title": "Pregătirea", "text": "Curățăm glafurile, tăiem spuma în exces și protejăm tâmplăria cu folie." },
+          { "title": "Montarea picurătorului", "text": "Fixăm picurătorul sub fereastră, cu pantă spre exterior, și etanșăm îmbinarea lui cu tocul." },
+          { "title": "Izolarea și armarea glafurilor", "text": "Unde este cazul lipim materialul izolant, apoi aplicăm stratul de mortar cu plasă și profilele de colț." },
+          { "title": "Stratul de finisaj", "text": "După uscarea stratului armat aplicăm amorsa și tencuiala decorativă sau vopseaua de fațadă." },
+          { "title": "Etanșarea finală", "text": "Închidem cu etanșant îmbinarea dintre glaf și toc și verificăm scurgerea apei pe picurător." }
+        ],
+        "ru": [
+          { "title": "Осмотр фасада", "text": "Смотрим тип фасада, состояние откосов и то, как добраться до окна снаружи." },
+          { "title": "Подготовка", "text": "Очищаем откосы, срезаем лишнюю пену и закрываем окно плёнкой." },
+          { "title": "Установка отлива", "text": "Крепим отлив под окном с уклоном наружу и герметизируем его примыкание к раме." },
+          { "title": "Утепление и армирование откосов", "text": "Где нужно, клеим утеплитель, затем наносим слой раствора с сеткой и ставим угловые профили." },
+          { "title": "Финишный слой", "text": "Когда армированный слой высохнет, грунтуем и наносим декоративную штукатурку или фасадную краску." },
+          { "title": "Финальная герметизация", "text": "Закрываем герметиком стык откоса с рамой и проверяем, как вода стекает по отливу." }
+        ]
+      },
+      "benefits": {
+        "ro": [
+          "Apa de ploaie se scurge de pe picurător în afara peretelui.",
+          "Spuma de montaj este acoperită și ferită de soare.",
+          "Glafurile exterioare nu se fisurează ușor la colțuri, fiind armate.",
+          "Fereastra nouă se încadrează în fațadă, fără zone neterminate."
+        ],
+        "ru": [
+          "Дождевая вода стекает по отливу мимо стены.",
+          "Монтажная пена закрыта и защищена от солнца.",
+          "Армированные наружные откосы меньше трескаются в углах.",
+          "Новое окно вписано в фасад, без незаконченных участков."
+        ]
+      }
+    }
+  ]
+}
