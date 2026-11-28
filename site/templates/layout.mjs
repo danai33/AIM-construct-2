@@ -133,7 +133,7 @@ ${page.intro ? intro(site) : ''}
 ${page.body}
 </main>
 
-<footer class="site-footer field">
+<footer class="site-footer">
   <div class="sparkle sparkle-rule" aria-hidden="true"></div>
   <div class="wrap footer-grid">
     <div class="footer-brand">

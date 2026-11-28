@@ -244,7 +244,7 @@ export function catalogPage(ctx) {
   const u = urls(site);
   const other = lang === 'ro' ? 'ru' : 'ro';
   const cats = catalog.categories.filter((c) => c.items.length);
-  const body = `<div class="page-head field">
+  const body = `<div class="page-head">
   <div class="wrap">
     ${breadcrumbs(ctx, [[t.home, u.home(lang)], [t.catalog_title]])}
     <h1 class="display display-xl">${e(t.catalog_title)}</h1>
@@ -293,7 +293,7 @@ export function servicePage(ctx, s) {
         t.service_noimg
       )}</span></div>`;
   const body = `<article class="service">
-  <header class="page-head service-head field">
+  <header class="page-head service-head">
     <div class="wrap service-head-grid">
       <div>
         ${breadcrumbs(ctx, crumbs)}
@@ -358,7 +358,7 @@ export function galleryPage(ctx) {
   const u = urls(site);
   const other = lang === 'ro' ? 'ru' : 'ro';
   const used = gallery.categories.filter((c) => gallery.projects.some((p) => p.category === c.id));
-  const body = `<div class="page-head field">
+  const body = `<div class="page-head">
   <div class="wrap">
     ${breadcrumbs(ctx, [[t.home, u.home(lang)], [t.gallery_title]])}
     <h1 class="display display-xl">${e(t.gallery_title)}</h1>
@@ -425,7 +425,7 @@ export function legalPage(ctx, key) {
     phone: `<a href="tel:${e(site.contact.phone_e164)}">${e(site.contact.phone_display)}</a>`,
     updated: e(legal.updated),
   };
-  const body = `<div class="page-head field">
+  const body = `<div class="page-head">
   <div class="wrap">
     ${breadcrumbs(ctx, [[t.home, u.home(lang)], [doc.title]])}
     <h1 class="display display-xl">${e(doc.title)}</h1>
@@ -455,7 +455,7 @@ export function notFoundPage(ctx) {
   const t = ui[lang];
   const u = urls(site);
   const o = lang === 'ro' ? 'ru' : 'ro';
-  const body = `<div class="page-head notfound field">
+  const body = `<div class="page-head notfound">
   <div class="wrap">
     <h1 class="display display-xl">${e(t.notfound_title)}</h1>
     <p class="lead">${e(t.notfound_text)}</p>
