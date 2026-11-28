@@ -6,7 +6,11 @@ img{height:auto}
 h1,h2,h3,h4,p,ul,ol,figure,fieldset,dialog{margin:0;padding:0}
 ul,ol{list-style:none}
 fieldset{border:0;min-width:0}
-a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+/* Every link and button label underlines on hover; the line fades in. */
+a,.btn,.chip,.menu-search{color:inherit;text-decoration:underline 1px transparent;text-underline-offset:.24em;transition:text-decoration-color .25s,color .2s}
+a:hover,a:focus-visible,.btn:hover,.chip:hover,.menu-search:hover{text-decoration-color:currentColor}
+/* Links inside running text are underlined all the time, so they read as links. */
+.prose a,.field-check a,.lead a,.sash-more a,.search-all{text-decoration-color:color-mix(in srgb,currentColor 55%,transparent)}
 button,input,textarea,select{font:inherit;color:inherit}
 button{cursor:pointer;background:none;border:0;padding:0}
 h1,h2,h3{font-family:var(--font-display);font-weight:600;line-height:1.02;letter-spacing:-.005em;text-wrap:balance;overflow-wrap:break-word;hyphens:auto}

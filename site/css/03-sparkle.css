@@ -33,3 +33,25 @@
   .sparkle::before,.sparkle::after{display:none}
   .sparkle{background:#000}
 }
+
+/* A wider use of the same finish: a dense grain lit by a diagonal band of light,
+   behind whole sections. Text sits on top, so the grain stays low and the band soft. */
+:root{
+  --flake-dense:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='f' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.05' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .68 0 0 0 0 .71 0 0 0 0 .71 10 0 0 0 -5.800'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23f)'/%3E%3C/svg%3E");
+}
+.field{position:relative;isolation:isolate}
+.field::before,.field::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none}
+.field::before{
+  background:linear-gradient(118deg,transparent 18%,color-mix(in srgb,var(--silver) 9%,transparent) 46%,transparent 74%);
+}
+.field::after{
+  background-image:var(--flake-dense);background-size:260px 260px;opacity:.5;
+  -webkit-mask-image:linear-gradient(118deg,transparent 8%,#000 40%,#000 52%,transparent 86%);
+  mask-image:linear-gradient(118deg,transparent 8%,#000 40%,#000 52%,transparent 86%);
+  -webkit-mask-size:220% 100%;mask-size:220% 100%;
+  animation:field-drift 26s ease-in-out infinite alternate;
+}
+@keyframes field-drift{from{-webkit-mask-position:0% 0;mask-position:0% 0}to{-webkit-mask-position:100% 0;mask-position:100% 0}}
+@media (prefers-reduced-motion:reduce){.field::after{animation:none;-webkit-mask-position:50% 0;mask-position:50% 0}}
+@media (prefers-contrast:more){.field::before,.field::after{display:none}}
+@media (max-width:699px){.field::after{opacity:.34}}

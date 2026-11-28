@@ -28,7 +28,7 @@
     "services_all_in": "Toate serviciile din categorie",
     "catalog_button": "CATALOGUL SERVICIILOR",
     "catalog_title": "Catalogul serviciilor",
-    "catalog_intro": "Toate serviciile AIM Construct, pe categorii. Fiecare are pagina lui, cu ce presupune lucrarea și cum decurge.",
+    "catalog_intro": "Toate serviciile, pe categorii. Alege unul ca să vezi ce presupune lucrarea.",
     "catalog_meta": "Catalogul complet al serviciilor AIM Construct: montare, înlocuire și reparații de ferestre și uși, lucrări din lemn și finisaje.",
     "catalog_jump": "Categorii",
     "catalog_count": "{n} servicii",
@@ -109,7 +109,10 @@
     "home_title": "AIM Construct: montare, înlocuire și reparații ferestre și uși",
     "home_meta": "AIM Construct montează, înlocuiește și repară ferestre și uși din PVC, aluminiu și lemn. Pervazuri, glafuri, finisaje și lucrări din lemn.",
     "footer_nav": "Navigare în subsol",
-    "quick_label": "Contact rapid"
+    "quick_label": "Contact rapid",
+    "hist_label": "Istoric de navigare",
+    "hist_back": "Înapoi la pagina anterioară",
+    "hist_fwd": "Înainte la pagina următoare"
   },
   "ru": {
     "lang_name": "Русский",
@@ -140,7 +143,7 @@
     "services_all_in": "Все услуги категории",
     "catalog_button": "КАТАЛОГ УСЛУГ",
     "catalog_title": "Каталог услуг",
-    "catalog_intro": "Все услуги AIM Construct по категориям. У каждой своя страница: что входит в работу и как она проходит.",
+    "catalog_intro": "Все услуги по категориям. Выберите услугу, чтобы узнать, что входит в работу.",
     "catalog_meta": "Полный каталог услуг AIM Construct: монтаж, замена и ремонт окон и дверей, работы по дереву и отделка.",
     "catalog_jump": "Категории",
     "catalog_count": "Услуг: {n}",
@@ -221,6 +224,9 @@
     "home_title": "AIM Construct: монтаж, замена и ремонт окон и дверей",
     "home_meta": "AIM Construct устанавливает, меняет и ремонтирует окна и двери из ПВХ, алюминия и дерева. Подоконники, откосы, отделка и работы по дереву.",
     "footer_nav": "Навигация в нижней части сайта",
-    "quick_label": "Быстрая связь"
+    "quick_label": "Быстрая связь",
+    "hist_label": "История переходов",
+    "hist_back": "Назад, к предыдущей странице",
+    "hist_fwd": "Вперёд, к следующей странице"
   }
 }

@@ -6,7 +6,7 @@ import { readFile, writeFile, mkdir, rm, cp, readdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { urls, LANGS } from '../site/templates/helpers.mjs';
+import { urls, LANGS, logo } from '../site/templates/helpers.mjs';
 import { homePage, catalogPage, servicePage, galleryPage, legalPage, notFoundPage } from '../site/templates/pages.mjs';
 import { loadContent } from './source.mjs';
 
@@ -119,10 +119,11 @@ for (const lang of LANGS) {
 }
 await emit('/404.html', notFoundPage({ site, ui, lang: 'ro', env, gallery, legal, catalog, reviews, assetV }), { index: false });
 
-// Root: language chooser that redirects with a small script, and works without one.
+// Root: shows the logo and goes straight to the site. The script picks the remembered
+// language, else the browser's, else Romanian; without scripts a refresh goes to Romanian.
 await emit(
   '/index.html',
-  `<!doctype html><html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${site.brand}</title><meta name="robots" content="noindex, follow"><link rel="canonical" href="${env.siteUrl}/ro/"><link rel="alternate" hreflang="ro" href="${env.siteUrl}/ro/"><link rel="alternate" hreflang="ru" href="${env.siteUrl}/ru/"><link rel="alternate" hreflang="x-default" href="${env.siteUrl}/ro/"><link rel="stylesheet" href="/css/site.css?v=${assetV}"><script src="/js/redirect.js?v=${assetV}"></script></head><body><main class="wrap notfound page-head"><h1 class="display display-xl">${site.brand}</h1><p class="hero-actions"><a class="btn btn-primary btn-lg" href="/ro/" lang="ro">Română</a><a class="btn btn-ghost btn-lg" href="/ru/" lang="ru">Русский</a></p></main></body></html>`,
+  `<!doctype html><html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${site.brand}</title><meta name="robots" content="noindex, follow"><link rel="canonical" href="${env.siteUrl}/ro/"><link rel="alternate" hreflang="ro" href="${env.siteUrl}/ro/"><link rel="alternate" hreflang="ru" href="${env.siteUrl}/ru/"><link rel="alternate" hreflang="x-default" href="${env.siteUrl}/ro/"><link rel="stylesheet" href="/css/site.css?v=${assetV}"><script src="/js/redirect.js?v=${assetV}"></script><noscript><meta http-equiv="refresh" content="0; url=/ro/"></noscript></head><body><main class="root-logo"><a href="/ro/" aria-label="${site.brand}">${logo(site, { variant: 'full' })}</a></main></body></html>`,
   { index: false }
 );
 

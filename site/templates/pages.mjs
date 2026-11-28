@@ -18,10 +18,9 @@ function stars(ctx, n) {
     .join('')}</span>`;
 }
 
-const serviceLink = (ctx, s) =>
-  `<a class="service-link" href="${urls(ctx.site).service(ctx.lang, s)}"><span class="service-link-name">${e(
-    s.name[ctx.lang]
-  )}</span><span class="service-link-sum">${e(s.summary[ctx.lang])}</span></a>`;
+/** A category as a plain list of service names. */
+const nameList = (ctx, items) =>
+  `<ul class="names">${items.map((s) => `<li><a href="${urls(ctx.site).service(ctx.lang, s)}">${e(s.name[ctx.lang])}</a></li>`).join('')}</ul>`;
 
 /* ---------- home ---------- */
 
@@ -30,7 +29,7 @@ function hero(ctx) {
   const t = ui[lang];
   const u = urls(site);
   const h = site.hero;
-  return `<section class="hero" aria-labelledby="hero-title">
+  return `<section class="hero field" aria-labelledby="hero-title">
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <h1 id="hero-title" class="hero-title">${e(site.brand)}</h1>
@@ -91,7 +90,7 @@ function servicesSection(ctx) {
 function aboutSection(ctx) {
   const { site, lang } = ctx;
   const a = site.about;
-  return `<section class="section about" id="despre" aria-labelledby="about-title">
+  return `<section class="section about field" id="despre" aria-labelledby="about-title">
   <div class="wrap about-grid">
     <div>
       <h2 id="about-title" class="display">${e(a.title[lang])}</h2>
@@ -245,29 +244,19 @@ export function catalogPage(ctx) {
   const u = urls(site);
   const other = lang === 'ro' ? 'ru' : 'ro';
   const cats = catalog.categories.filter((c) => c.items.length);
-  const body = `<div class="page-head">
+  const body = `<div class="page-head field">
   <div class="wrap">
     ${breadcrumbs(ctx, [[t.home, u.home(lang)], [t.catalog_title]])}
     <h1 class="display display-xl">${e(t.catalog_title)}</h1>
     <p class="lead">${e(t.catalog_intro)}</p>
-    <nav class="jump" aria-label="${e(t.catalog_jump)}"><ul>${cats
-      .map((c) => `<li><a href="#${c.slug[lang]}">${e(c.name[lang])}</a></li>`)
-      .join('')}</ul></nav>
   </div>
 </div>
 <div class="wrap catalog">
 ${cats
   .map(
-    (c, i) => `<section class="cat" id="${c.slug[lang]}" aria-labelledby="cat-${c.id}">
-    <header class="cat-head">
-      <span class="cat-letter" aria-hidden="true">${'ABCDEFGH'[i]}</span>
-      <div>
-        <h2 id="cat-${c.id}">${e(c.name[lang])}</h2>
-        <p>${e(c.intro[lang])}</p>
-      </div>
-      <p class="cat-count">${e(fill(t.catalog_count, { n: c.items.length }))}</p>
-    </header>
-    <ul class="cat-list">${c.items.map((s) => `<li>${serviceLink(ctx, s)}</li>`).join('')}</ul>
+    (c) => `<section class="cat" id="${c.slug[lang]}" aria-labelledby="cat-${c.id}">
+    <h2 id="cat-${c.id}">${e(c.name[lang])}</h2>
+    ${nameList(ctx, c.items)}
   </section>`
   )
   .join('\n')}
@@ -302,7 +291,7 @@ export function servicePage(ctx, s) {
         t.service_noimg
       )}</span></div>`;
   const body = `<article class="service">
-  <header class="page-head service-head">
+  <header class="page-head service-head field">
     <div class="wrap service-head-grid">
       <div>
         ${breadcrumbs(ctx, crumbs)}
@@ -346,7 +335,7 @@ ${
     ? `<section class="section related" aria-labelledby="related-title">
   <div class="wrap">
     <h2 id="related-title" class="display">${e(t.service_related)}</h2>
-    <ul class="cat-list">${related.map((x) => `<li>${serviceLink(ctx, x)}</li>`).join('')}</ul>
+    <div class="related-names">${nameList(ctx, related)}</div>
   </div>
 </section>`
     : ''
@@ -383,7 +372,7 @@ export function galleryPage(ctx) {
   const u = urls(site);
   const other = lang === 'ro' ? 'ru' : 'ro';
   const used = gallery.categories.filter((c) => gallery.projects.some((p) => p.category === c.id));
-  const body = `<div class="page-head">
+  const body = `<div class="page-head field">
   <div class="wrap">
     ${breadcrumbs(ctx, [[t.home, u.home(lang)], [t.gallery_title]])}
     <h1 class="display display-xl">${e(t.gallery_title)}</h1>
@@ -450,7 +439,7 @@ export function legalPage(ctx, key) {
     phone: `<a href="tel:${e(site.contact.phone_e164)}">${e(site.contact.phone_display)}</a>`,
     updated: e(legal.updated),
   };
-  const body = `<div class="page-head">
+  const body = `<div class="page-head field">
   <div class="wrap">
     ${breadcrumbs(ctx, [[t.home, u.home(lang)], [doc.title]])}
     <h1 class="display display-xl">${e(doc.title)}</h1>
@@ -480,7 +469,7 @@ export function notFoundPage(ctx) {
   const t = ui[lang];
   const u = urls(site);
   const o = lang === 'ro' ? 'ru' : 'ro';
-  const body = `<div class="page-head notfound">
+  const body = `<div class="page-head notfound field">
   <div class="wrap">
     <h1 class="display display-xl">${e(t.notfound_title)}</h1>
     <p class="lead">${e(t.notfound_text)}</p>

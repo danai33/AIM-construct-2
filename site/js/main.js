@@ -42,6 +42,24 @@
     window.matchMedia('(min-width: 900px)').addEventListener('change', function (m) { if (m.matches && menu.open) menu.close(); });
   }
 
+  // Back / forward arrows. Shown only when scripts run, since they do nothing otherwise.
+  var hist = document.querySelector('[data-hist]');
+  if (hist) {
+    var back = hist.querySelector('[data-hist-back]'), fwd = hist.querySelector('[data-hist-fwd]');
+    var nav = window.navigation;
+    var sync = function () {
+      // Where the browser can tell us, dim an arrow that has nowhere to go.
+      back.disabled = nav && 'canGoBack' in nav ? !nav.canGoBack : history.length < 2;
+      fwd.disabled = nav && 'canGoForward' in nav ? !nav.canGoForward : false;
+    };
+    back.addEventListener('click', function () { history.back(); });
+    fwd.addEventListener('click', function () { history.forward(); });
+    if (nav && nav.addEventListener) nav.addEventListener('currententrychange', sync);
+    window.addEventListener('pageshow', sync);
+    hist.hidden = false;
+    sync();
+  }
+
   // Reveal on scroll.
   var targets = document.querySelectorAll('[data-reveal]');
   if ('IntersectionObserver' in window && targets.length) {

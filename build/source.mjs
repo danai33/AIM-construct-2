@@ -28,7 +28,7 @@ async function api(env, pathAndQuery) {
   return r.json();
 }
 
-async function loadRemote(env) {
+async function loadRemote(env, root) {
   const rows = await api(env, 'published_site?id=eq.1&select=snapshot,published_at');
   if (!rows.length) throw new Error('nothing has been published yet');
   const { snapshot, published_at } = rows[0];
@@ -36,9 +36,12 @@ async function loadRemote(env) {
   const { gallery_categories = [], ...site } = snapshot.site;
   // Only approved reviews are readable with the anon key.
   const rev = await api(env, 'reviews?status=eq.approved&select=name,rating,body,created_at&order=created_at.desc&limit=200');
+  // Strings added to the site after the last publication fall back to the repository's.
+  const seedUi = (await loadSeed(root)).ui;
+  const ui = Object.fromEntries(Object.keys(seedUi).map((l) => [l, { ...seedUi[l], ...(snapshot.ui[l] || {}) }]));
   return {
     site,
-    ui: snapshot.ui,
+    ui,
     legal: snapshot.legal,
     gallery: { categories: gallery_categories, projects: snapshot.gallery },
     categories: snapshot.categories,
@@ -50,7 +53,7 @@ async function loadRemote(env) {
 export async function loadContent(root, env, warn) {
   if (env.supabaseUrl && env.supabaseAnonKey) {
     try {
-      return await loadRemote(env);
+      return await loadRemote(env, root);
     } catch (err) {
       if (process.env.REQUIRE_REMOTE) throw err;
       warn(`Could not read published content from Supabase (${err.message}); built from ./content instead.`);

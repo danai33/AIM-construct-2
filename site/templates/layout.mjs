@@ -84,6 +84,10 @@ ${page.intro ? intro(site) : ''}
 <header class="site-header" data-header>
   <div class="wrap header-row">
     <a class="brand" href="${u.home(lang)}" aria-label="${e(site.brand)}">${logo(site)}</a>
+    <div class="hist" data-hist hidden role="group" aria-label="${e(t.hist_label)}">
+      <button class="icon-btn" type="button" data-hist-back aria-label="${e(t.hist_back)}" title="${e(t.hist_back)}">${icon.prev}</button>
+      <button class="icon-btn" type="button" data-hist-fwd aria-label="${e(t.hist_fwd)}" title="${e(t.hist_fwd)}">${icon.next}</button>
+    </div>
     <nav class="main-nav" aria-label="${e(t.nav_main)}"><ul>${navLinks}</ul></nav>
     <div class="header-tools">
       <button class="icon-btn" type="button" data-search-open aria-haspopup="dialog" aria-label="${e(t.search_open)}">${icon.search}</button>
@@ -129,7 +133,7 @@ ${page.intro ? intro(site) : ''}
 ${page.body}
 </main>
 
-<footer class="site-footer">
+<footer class="site-footer field">
   <div class="sparkle sparkle-rule" aria-hidden="true"></div>
   <div class="wrap footer-grid">
     <div class="footer-brand">
