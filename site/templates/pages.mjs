@@ -53,14 +53,14 @@ function servicesSection(ctx) {
   const { site, ui, lang, catalog } = ctx;
   const t = ui[lang];
   const u = urls(site);
+  // One panel: the three directions sit side by side, each under its own photo.
   const rows = site.main_services
-    .map((m, i) => {
-      const cat = catalog.byId[m.category];
+    .map((m) => {
       const featured = m.featured.map((id) => catalog.services[id]).filter((s) => s && s.active !== false);
       const cats = [m.category, ...(m.also || [])].map((id) => catalog.byId[id]);
-      return `<article class="sash sash-${i + 1}" data-reveal>
-      <div class="sash-photo">${photo(ctx, m.image, '(min-width: 900px) 42vw, 100vw')}</div>
-      <div class="sash-body">
+      return `<section class="dir">
+      <div class="sash-photo">${photo(ctx, m.image, '(min-width: 900px) 30vw, 100vw')}</div>
+      <div class="dir-body">
         <h3 class="sash-title">${e(m.title[lang])}</h3>
         <p>${e(m.text[lang])}</p>
         <ul class="sash-list">${featured
@@ -70,7 +70,7 @@ function servicesSection(ctx) {
           .map((c) => `<a href="${u.category(lang, c)}">${e(c.name[lang])}</a>`)
           .join('')}</p>
       </div>
-    </article>`;
+    </section>`;
     })
     .join('\n');
   return `<section class="section services" id="servicii" aria-labelledby="services-title">
@@ -79,7 +79,7 @@ function servicesSection(ctx) {
       <h2 id="services-title" class="display">${e(t.services_title)}</h2>
       <p class="lead">${e(t.services_intro)}</p>
     </header>
-    <div class="sashes">${rows}</div>
+    <div class="sash" data-reveal>${rows}</div>
     <div class="catalog-cta">
       <a class="btn btn-primary btn-xl" href="${u.catalog(lang)}">${e(t.catalog_button)}</a>
     </div>

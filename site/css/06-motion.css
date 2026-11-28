@@ -29,26 +29,24 @@
 .js:not(.intro-seen) .page-home .glazing{animation:glaze .9s 2.15s var(--ease) both}
 @keyframes glaze{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
 
-/* ---------- scroll reveal: the photo opens like a sliding sash ---------- */
-.js [data-reveal] .sash-photo{clip-path:inset(0 100% 0 0);transition:clip-path 1s var(--ease)}
-.js [data-reveal].sash-2 .sash-photo{clip-path:inset(0 0 0 100%)}
-.js [data-reveal] .sash-body>*{opacity:0;transform:translateY(18px);transition:opacity .6s var(--ease),transform .6s var(--ease);transition-delay:calc(.2s + var(--n,0) * .07s)}
-.js [data-reveal] .sash-body>:nth-child(2){--n:1}
-.js [data-reveal] .sash-body>:nth-child(3){--n:2}
-.js [data-reveal] .sash-body>:nth-child(4){--n:3}
-/* On phones the sash opens downwards and travels less, so it never fights the scroll. */
+/* ---------- scroll reveal: each photo opens downwards like a sash, one after another ---------- */
+.js [data-reveal] .sash-photo{clip-path:inset(0 0 100% 0);transition:clip-path .9s var(--ease);transition-delay:calc(var(--d,0) * .14s)}
+.js [data-reveal] .dir-body>*{opacity:0;transform:translateY(14px);transition:opacity .6s var(--ease),transform .6s var(--ease);transition-delay:calc(.25s + var(--d,0) * .14s)}
+.js [data-reveal] .dir:nth-child(2){--d:1}
+.js [data-reveal] .dir:nth-child(3){--d:2}
+/* On phones the panels are stacked, so they open together and travel less. */
 @media (max-width:899px){
-  .js [data-reveal] .sash-photo,.js [data-reveal].sash-2 .sash-photo{clip-path:inset(0 0 100% 0);transition-duration:.7s}
-  .js [data-reveal] .sash-body>*{transform:translateY(10px);transition-duration:.45s}
+  .js [data-reveal] .dir{--d:0}
+  .js [data-reveal] .sash-photo{transition-duration:.7s}
 }
 /* Revealed state. Kept after every hidden-state rule so it always wins. */
-.js [data-reveal].is-in.sash .sash-photo{clip-path:inset(0)}
-.js [data-reveal].is-in.sash .sash-body>*{opacity:1;transform:none}
+.js [data-reveal].is-in .sash-photo{clip-path:inset(0)}
+.js [data-reveal].is-in .dir-body>*{opacity:1;transform:none}
 
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .intro{display:none!important}
   *,*::before,*::after{animation-duration:.001s!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.001s!important;transition-delay:0s!important}
-  .js [data-reveal].sash .sash-photo{clip-path:none!important}
-  .js [data-reveal].sash .sash-body>*{opacity:1!important;transform:none!important}
+  .js [data-reveal] .sash-photo{clip-path:none!important}
+  .js [data-reveal] .dir-body>*{opacity:1!important;transform:none!important}
 }
