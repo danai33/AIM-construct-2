@@ -26,14 +26,15 @@ photos, unset environment variables).
 |---|---|
 | `content/site.json` | Brand, contact links, colours, hero, about, order of the home sections |
 | `content/ui.json` | Every interface string, in `ro` and `ru` |
-| `content/services/*.json` | One file per category: 40 services with full page content in both languages |
+| `content/services/*.json` | One file per category: 39 services with full page content in both languages |
 | `content/gallery.json` | Gallery projects (title, description, alt text, category) |
 | `content/legal.json` | Privacy, terms and cookie pages (drafts, need legal review) |
 | `site/templates/` | Page templates as plain JS functions returning HTML strings |
 | `site/css/` | Stylesheets, concatenated in file-name order into one `site.css` |
 | `site/js/` | Browser scripts: navigation, search, gallery, forms |
 | `site/assets/` | Self-hosted fonts (SIL OFL), photos, favicon |
-| `build/` | `build.mjs` (generator), `source.mjs` (where content comes from), `serve.mjs` (local preview) |
+| `build/` | `build.mjs` (generator), `source.mjs` (where content comes from), `seed.mjs` (seed migration), `serve.mjs` (local preview) |
+| `supabase/` | Migrations and Edge Functions, see `docs/supabase.md` |
 | `docs/` | Architecture notes and the content brief |
 
 ## Decisions worth knowing
@@ -63,5 +64,22 @@ in `.env.example`.
 
 ## Status
 
-Phase 3 (public site) is complete. Phase 4 (Supabase schema, row-level security,
-Edge Functions) and Phase 5 (admin panel) follow; see `docs/architecture.md`.
+- Phase 3, public site: done.
+- Phase 4, backend: schema, security policies, seed and form endpoints are in
+  `supabase/` and are applied by the Supabase GitHub integration. The remaining
+  dashboard steps are in `docs/supabase.md`.
+- Phase 5, admin panel: next.
+
+## Other builds
+
+```bash
+node build/seed.mjs
+```
+
+regenerates the seed migration from `content/` (only useful before the first deploy).
+
+```bash
+OUT_DIR=dist-preview PREVIEW_RELATIVE=1 node build/build.mjs
+```
+
+writes a copy with relative URLs that works from any folder, for previews.

@@ -1,0 +1,10 @@
+# Supabase project configuration for the GitHub integration and the CLI.
+project_id = "sfvgacxzxetpxkkkqwzg"
+
+# The form endpoints are called by anonymous visitors, so the platform JWT check is
+# off. Each function does its own checks: origin, Turnstile, honeypot, rate limit, validation.
+[functions.submit-contact]
+verify_jwt = false
+
+[functions.submit-review]
+verify_jwt = false

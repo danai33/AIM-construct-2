@@ -45,12 +45,13 @@ export function layout(ctx, page) {
     lang,
     phone: c.phone_display,
     catalog: u.catalog(lang),
-    searchIndex: `/search-${lang}.json?v=${ctx.assetV}`,
+    root: '/',
+    searchIndex: `search-${lang}.json?v=${ctx.assetV}`,
     t: jsStrings,
   };
 
   return `<!doctype html>
-<html lang="${lang}" class="no-js">
+<html lang="${lang}" class="no-js"${page.intro ? ' data-home' : ''}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">

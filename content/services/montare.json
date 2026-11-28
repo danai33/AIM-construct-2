@@ -1,21 +1,49 @@
 {
   "category": {
     "id": "montare",
-    "slug": { "ro": "montare-si-instalare", "ru": "montazh-i-ustanovka" },
-    "name": { "ro": "Montare și instalare", "ru": "Монтаж и установка" },
+    "slug": {
+      "ro": "montare-si-instalare",
+      "ru": "montazh-i-ustanovka"
+    },
+    "name": {
+      "ro": "Montare și instalare",
+      "ru": "Монтаж и установка"
+    },
     "intro": {
-      "ro": "Montarea ferestrelor, ușilor și a elementelor din jurul lor: geamuri, pervazuri, glafuri și plase anti-insecte. Fiecare lucrare pornește de la măsurarea golului și se încheie cu verificarea funcționării.",
-      "ru": "Монтаж окон, дверей и всего, что их дополняет: стёкол и стеклопакетов, подоконников, отливов и москитных сеток. Каждая работа начинается с замера проёма и заканчивается проверкой того, как всё открывается и закрывается."
+      "ro": "Montarea ferestrelor, ușilor și a elementelor din jurul lor: geamuri, pervazuri și plase anti-insecte. Fiecare lucrare pornește de la măsurarea golului și se încheie cu verificarea funcționării.",
+      "ru": "Монтаж окон, дверей и всего, что их дополняет: стёкол и стеклопакетов, подоконников и москитных сеток. Каждая работа начинается с замера проёма и заканчивается проверкой того, как всё открывается и закрывается."
     }
   },
   "services": [
     {
       "id": "montare-ferestre-pvc",
-      "slug": { "ro": "montare-ferestre-pvc", "ru": "montazh-okon-pvh" },
-      "name": { "ro": "Montare ferestre PVC", "ru": "Монтаж окон ПВХ" },
+      "slug": {
+        "ro": "montare-ferestre-pvc",
+        "ru": "montazh-okon-pvh"
+      },
+      "name": {
+        "ro": "Montare ferestre PVC",
+        "ru": "Монтаж окон ПВХ"
+      },
       "keywords": {
-        "ro": ["termopan", "termopane", "geam PVC", "instalare termopane", "ferestre din plastic", "montaj tâmplărie PVC", "schimbare ferestre"],
-        "ru": ["пластиковые окна", "установка пластиковых окон", "стеклопакет", "окна из пластика", "металлопластиковые окна", "замена окон", "термопан"]
+        "ro": [
+          "termopan",
+          "termopane",
+          "geam PVC",
+          "instalare termopane",
+          "ferestre din plastic",
+          "montaj tâmplărie PVC",
+          "schimbare ferestre"
+        ],
+        "ru": [
+          "пластиковые окна",
+          "установка пластиковых окон",
+          "стеклопакет",
+          "окна из пластика",
+          "металлопластиковые окна",
+          "замена окон",
+          "термопан"
+        ]
       },
       "summary": {
         "ro": "Montarea ferestrelor PVC în goluri noi sau în locul celor vechi, cu fixare, etanșarea rostului și reglarea cercevelelor.",
@@ -30,43 +58,135 @@
         "ru": "Работа начинается с замера проёма и, если нужно, с демонтажа старого окна. Створки снимают с рамы, раму ставят на опорные колодки, выставляют по уровню и отвесу и крепят к стене. Шов между рамой и стеной заполняют монтажной пеной и закрывают герметизирующими лентами. В конце створки навешивают обратно, регулируют фурнитуру и проверяют прижим по всему контуру."
       },
       "included": {
-        "ro": ["Măsurarea golului înainte de comandă", "Demontarea ferestrei vechi, dacă există", "Fixarea ramei în zidărie", "Umplerea și etanșarea rostului de montaj", "Reglarea cercevelelor și a feroneriei", "Strângerea resturilor rezultate din lucrare"],
-        "ru": ["Замер проёма перед заказом", "Демонтаж старого окна, если оно есть", "Крепление рамы к стене", "Заполнение и герметизация монтажного шва", "Регулировка створок и фурнитуры", "Уборка мусора после работы"]
+        "ro": [
+          "Măsurarea golului înainte de comandă",
+          "Demontarea ferestrei vechi, dacă există",
+          "Fixarea ramei în zidărie",
+          "Umplerea și etanșarea rostului de montaj",
+          "Reglarea cercevelelor și a feroneriei",
+          "Strângerea resturilor rezultate din lucrare"
+        ],
+        "ru": [
+          "Замер проёма перед заказом",
+          "Демонтаж старого окна, если оно есть",
+          "Крепление рамы к стене",
+          "Заполнение и герметизация монтажного шва",
+          "Регулировка створок и фурнитуры",
+          "Уборка мусора после работы"
+        ]
       },
       "materials": {
-        "ro": ["Spumă poliuretanică de montaj", "Benzi de etanșare pentru interior și exterior", "Dibluri de ramă sau plăcuțe de ancorare", "Cale de sprijin și pene de reglaj", "Profil de sub pervaz"],
-        "ru": ["Монтажная полиуретановая пена", "Герметизирующие ленты для внутренней и наружной стороны шва", "Рамные дюбели или анкерные пластины", "Опорные колодки и монтажные клинья", "Подставочный профиль"]
+        "ro": [
+          "Spumă poliuretanică de montaj",
+          "Benzi de etanșare pentru interior și exterior",
+          "Dibluri de ramă sau plăcuțe de ancorare",
+          "Cale de sprijin și pene de reglaj",
+          "Profil de sub pervaz"
+        ],
+        "ru": [
+          "Монтажная полиуретановая пена",
+          "Герметизирующие ленты для внутренней и наружной стороны шва",
+          "Рамные дюбели или анкерные пластины",
+          "Опорные колодки и монтажные клинья",
+          "Подставочный профиль"
+        ]
       },
       "steps": {
         "ro": [
-          { "title": "Măsurare", "text": "Se măsoară golul în mai multe puncte și se verifică starea marginilor. Pe baza măsurătorilor se stabilesc dimensiunile ferestrei." },
-          { "title": "Pregătirea golului", "text": "Fereastra veche se demontează, iar golul se curăță de moloz, praf și resturi de spumă." },
-          { "title": "Așezarea și alinierea ramei", "text": "Rama fără cercevele se pune pe cale de sprijin și se aliniază pe orizontală și pe verticală cu ajutorul penelor." },
-          { "title": "Fixare", "text": "Rama se prinde în zidărie cu dibluri sau plăcuțe de ancorare, fără a deforma profilul." },
-          { "title": "Etanșarea rostului", "text": "Rostul se umple cu spumă de montaj și se închide cu benzi de etanșare, ca spuma să rămână ferită de umezeală și soare." },
-          { "title": "Reglare și verificare", "text": "Cercevelele se montează la loc, se reglează balamalele și punctele de închidere și se probează toate pozițiile mânerului." }
+          {
+            "title": "Măsurare",
+            "text": "Se măsoară golul în mai multe puncte și se verifică starea marginilor. Pe baza măsurătorilor se stabilesc dimensiunile ferestrei."
+          },
+          {
+            "title": "Pregătirea golului",
+            "text": "Fereastra veche se demontează, iar golul se curăță de moloz, praf și resturi de spumă."
+          },
+          {
+            "title": "Așezarea și alinierea ramei",
+            "text": "Rama fără cercevele se pune pe cale de sprijin și se aliniază pe orizontală și pe verticală cu ajutorul penelor."
+          },
+          {
+            "title": "Fixare",
+            "text": "Rama se prinde în zidărie cu dibluri sau plăcuțe de ancorare, fără a deforma profilul."
+          },
+          {
+            "title": "Etanșarea rostului",
+            "text": "Rostul se umple cu spumă de montaj și se închide cu benzi de etanșare, ca spuma să rămână ferită de umezeală și soare."
+          },
+          {
+            "title": "Reglare și verificare",
+            "text": "Cercevelele se montează la loc, se reglează balamalele și punctele de închidere și se probează toate pozițiile mânerului."
+          }
         ],
         "ru": [
-          { "title": "Замер", "text": "Проём измеряют в нескольких точках и осматривают его края. По этим замерам определяют размеры окна." },
-          { "title": "Подготовка проёма", "text": "Старое окно демонтируют, проём очищают от строительного мусора, пыли и остатков пены." },
-          { "title": "Установка и выравнивание рамы", "text": "Раму без створок ставят на опорные колодки и выравнивают клиньями по горизонтали и вертикали." },
-          { "title": "Крепление", "text": "Раму фиксируют к стене дюбелями или анкерными пластинами так, чтобы профиль не повело." },
-          { "title": "Герметизация шва", "text": "Шов заполняют монтажной пеной и закрывают лентами, чтобы пена была защищена от влаги и солнца." },
-          { "title": "Регулировка и проверка", "text": "Створки навешивают, настраивают петли и запорные точки и проверяют все положения ручки." }
+          {
+            "title": "Замер",
+            "text": "Проём измеряют в нескольких точках и осматривают его края. По этим замерам определяют размеры окна."
+          },
+          {
+            "title": "Подготовка проёма",
+            "text": "Старое окно демонтируют, проём очищают от строительного мусора, пыли и остатков пены."
+          },
+          {
+            "title": "Установка и выравнивание рамы",
+            "text": "Раму без створок ставят на опорные колодки и выравнивают клиньями по горизонтали и вертикали."
+          },
+          {
+            "title": "Крепление",
+            "text": "Раму фиксируют к стене дюбелями или анкерными пластинами так, чтобы профиль не повело."
+          },
+          {
+            "title": "Герметизация шва",
+            "text": "Шов заполняют монтажной пеной и закрывают лентами, чтобы пена была защищена от влаги и солнца."
+          },
+          {
+            "title": "Регулировка и проверка",
+            "text": "Створки навешивают, настраивают петли и запорные точки и проверяют все положения ручки."
+          }
         ]
       },
       "benefits": {
-        "ro": ["Fereastra se închide ușor și etanș pe tot conturul.", "Nu trage curent pe la rostul dintre ramă și perete.", "Cercevelele nu se lasă și nu agață rama la deschidere.", "Spuma din rost rămâne protejată și nu se degradează în timp."],
-        "ru": ["Окно закрывается легко и плотно по всему контуру.", "Из шва между рамой и стеной не дует.", "Створки не провисают и не задевают раму при открывании.", "Пена в шве закрыта и со временем не разрушается."]
+        "ro": [
+          "Fereastra se închide ușor și etanș pe tot conturul.",
+          "Nu trage curent pe la rostul dintre ramă și perete.",
+          "Cercevelele nu se lasă și nu agață rama la deschidere.",
+          "Spuma din rost rămâne protejată și nu se degradează în timp."
+        ],
+        "ru": [
+          "Окно закрывается легко и плотно по всему контуру.",
+          "Из шва между рамой и стеной не дует.",
+          "Створки не провисают и не задевают раму при открывании.",
+          "Пена в шве закрыта и со временем не разрушается."
+        ]
       }
     },
     {
       "id": "montare-ferestre-din-aluminiu",
-      "slug": { "ro": "montare-ferestre-din-aluminiu", "ru": "montazh-alyuminievyh-okon" },
-      "name": { "ro": "Montare ferestre din aluminiu", "ru": "Монтаж алюминиевых окон" },
+      "slug": {
+        "ro": "montare-ferestre-din-aluminiu",
+        "ru": "montazh-alyuminievyh-okon"
+      },
+      "name": {
+        "ro": "Montare ferestre din aluminiu",
+        "ru": "Монтаж алюминиевых окон"
+      },
       "keywords": {
-        "ro": ["tâmplărie aluminiu", "geamuri aluminiu", "ferestre cu rupere termică", "ferestre panoramice", "vitraje aluminiu", "instalare ferestre aluminiu"],
-        "ru": ["окна из алюминия", "алюминиевый профиль", "тёплый алюминий", "панорамные окна", "алюминиевое остекление", "установка алюминиевых окон"]
+        "ro": [
+          "tâmplărie aluminiu",
+          "geamuri aluminiu",
+          "ferestre cu rupere termică",
+          "ferestre panoramice",
+          "vitraje aluminiu",
+          "instalare ferestre aluminiu"
+        ],
+        "ru": [
+          "окна из алюминия",
+          "алюминиевый профиль",
+          "тёплый алюминий",
+          "панорамные окна",
+          "алюминиевое остекление",
+          "установка алюминиевых окон"
+        ]
       },
       "summary": {
         "ro": "Montarea ferestrelor din aluminiu, inclusiv a celor de dimensiuni mari, cu aliniere precisă și vitrare la fața locului.",
@@ -81,43 +201,135 @@
         "ru": "Алюминиевую раму обычно ставят без стекла: стеклопакеты тяжёлые, их вставляют уже после крепления. Раму опирают на подкладки, выравнивают и крепят к стене через кронштейны или дюбели так, чтобы крепёж не соединял тёплую часть профиля с холодной. Стеклопакеты ставят на подкладки и закрывают штапиками. Профиль остаётся под защитной плёнкой до конца штукатурных работ, потому что свежий раствор оставляет на алюминии пятна."
       },
       "included": {
-        "ro": ["Măsurarea golului și verificarea planeității lui", "Fixarea ramei pe console sau dibluri", "Vitrarea la fața locului", "Etanșarea rostului pe interior și exterior", "Reglarea cercevelelor batante sau glisante"],
-        "ru": ["Замер проёма и проверка его геометрии", "Крепление рамы на кронштейны или дюбели", "Остекление на месте", "Герметизация шва изнутри и снаружи", "Регулировка распашных или раздвижных створок"]
+        "ro": [
+          "Măsurarea golului și verificarea planeității lui",
+          "Fixarea ramei pe console sau dibluri",
+          "Vitrarea la fața locului",
+          "Etanșarea rostului pe interior și exterior",
+          "Reglarea cercevelelor batante sau glisante"
+        ],
+        "ru": [
+          "Замер проёма и проверка его геометрии",
+          "Крепление рамы на кронштейны или дюбели",
+          "Остекление на месте",
+          "Герметизация шва изнутри и снаружи",
+          "Регулировка распашных или раздвижных створок"
+        ]
       },
       "materials": {
-        "ro": ["Console și dibluri de fixare", "Cale pentru așezarea geamului", "Spumă poliuretanică de montaj", "Benzi și membrane de etanșare", "Garnituri de vitrare"],
-        "ru": ["Кронштейны и крепёжные дюбели", "Подкладки под стеклопакет", "Монтажная полиуретановая пена", "Герметизирующие ленты и мембраны", "Уплотнители остекления"]
+        "ro": [
+          "Console și dibluri de fixare",
+          "Cale pentru așezarea geamului",
+          "Spumă poliuretanică de montaj",
+          "Benzi și membrane de etanșare",
+          "Garnituri de vitrare"
+        ],
+        "ru": [
+          "Кронштейны и крепёжные дюбели",
+          "Подкладки под стеклопакет",
+          "Монтажная полиуретановая пена",
+          "Герметизирующие ленты и мембраны",
+          "Уплотнители остекления"
+        ]
       },
       "steps": {
         "ro": [
-          { "title": "Verificarea golului", "text": "Se măsoară golul și diagonalele lui. Denivelările mari se corectează înainte de montaj, fiindcă rama de aluminiu nu se poate forța." },
-          { "title": "Poziționarea ramei", "text": "Rama se așază pe suporturi rigide și se aliniază la nivel, la fir cu plumb și în planul peretelui." },
-          { "title": "Fixarea mecanică", "text": "Rama se prinde în zidărie în punctele prevăzute de sistem, cu grijă la ruperea termică a profilului." },
-          { "title": "Vitrare", "text": "Pachetele de geam se așază pe cale, se centrează și se fixează cu baghete și garnituri." },
-          { "title": "Etanșare", "text": "Rostul de montaj se umple și se închide cu benzi sau membrane pe ambele părți." },
-          { "title": "Reglaj final", "text": "Se reglează cercevelele și se verifică rularea celor glisante. Folia de protecție se scoate după terminarea finisajelor." }
+          {
+            "title": "Verificarea golului",
+            "text": "Se măsoară golul și diagonalele lui. Denivelările mari se corectează înainte de montaj, fiindcă rama de aluminiu nu se poate forța."
+          },
+          {
+            "title": "Poziționarea ramei",
+            "text": "Rama se așază pe suporturi rigide și se aliniază la nivel, la fir cu plumb și în planul peretelui."
+          },
+          {
+            "title": "Fixarea mecanică",
+            "text": "Rama se prinde în zidărie în punctele prevăzute de sistem, cu grijă la ruperea termică a profilului."
+          },
+          {
+            "title": "Vitrare",
+            "text": "Pachetele de geam se așază pe cale, se centrează și se fixează cu baghete și garnituri."
+          },
+          {
+            "title": "Etanșare",
+            "text": "Rostul de montaj se umple și se închide cu benzi sau membrane pe ambele părți."
+          },
+          {
+            "title": "Reglaj final",
+            "text": "Se reglează cercevelele și se verifică rularea celor glisante. Folia de protecție se scoate după terminarea finisajelor."
+          }
         ],
         "ru": [
-          { "title": "Проверка проёма", "text": "Проём и его диагонали замеряют. Крупные неровности исправляют до монтажа, потому что алюминиевую раму нельзя подтягивать силой." },
-          { "title": "Установка рамы", "text": "Раму ставят на жёсткие опоры и выравнивают по уровню, отвесу и плоскости стены." },
-          { "title": "Механическое крепление", "text": "Раму крепят к стене в точках, предусмотренных системой, не нарушая терморазрыв профиля." },
-          { "title": "Остекление", "text": "Стеклопакеты ставят на подкладки, центруют и закрепляют штапиками и уплотнителями." },
-          { "title": "Герметизация", "text": "Монтажный шов заполняют и закрывают лентами или мембранами с обеих сторон." },
-          { "title": "Финальная регулировка", "text": "Створки регулируют, у раздвижных проверяют ход по направляющим. Защитную плёнку снимают после отделки." }
+          {
+            "title": "Проверка проёма",
+            "text": "Проём и его диагонали замеряют. Крупные неровности исправляют до монтажа, потому что алюминиевую раму нельзя подтягивать силой."
+          },
+          {
+            "title": "Установка рамы",
+            "text": "Раму ставят на жёсткие опоры и выравнивают по уровню, отвесу и плоскости стены."
+          },
+          {
+            "title": "Механическое крепление",
+            "text": "Раму крепят к стене в точках, предусмотренных системой, не нарушая терморазрыв профиля."
+          },
+          {
+            "title": "Остекление",
+            "text": "Стеклопакеты ставят на подкладки, центруют и закрепляют штапиками и уплотнителями."
+          },
+          {
+            "title": "Герметизация",
+            "text": "Монтажный шов заполняют и закрывают лентами или мембранами с обеих сторон."
+          },
+          {
+            "title": "Финальная регулировка",
+            "text": "Створки регулируют, у раздвижных проверяют ход по направляющим. Защитную плёнку снимают после отделки."
+          }
         ]
       },
       "benefits": {
-        "ro": ["Cercevelele mari se deschid și glisează fără efort.", "Rama rămâne dreaptă, iar geamul nu este tensionat.", "Profilul nu se pătează de la tencuială în timpul lucrărilor.", "Rostul de montaj nu lasă să treacă apa și curentul."],
-        "ru": ["Большие створки открываются и сдвигаются без усилия.", "Рама остаётся ровной, а стеклопакет не испытывает напряжений.", "Профиль не пачкается штукатуркой во время работ.", "Монтажный шов не пропускает воду и сквозняк."]
+        "ro": [
+          "Cercevelele mari se deschid și glisează fără efort.",
+          "Rama rămâne dreaptă, iar geamul nu este tensionat.",
+          "Profilul nu se pătează de la tencuială în timpul lucrărilor.",
+          "Rostul de montaj nu lasă să treacă apa și curentul."
+        ],
+        "ru": [
+          "Большие створки открываются и сдвигаются без усилия.",
+          "Рама остаётся ровной, а стеклопакет не испытывает напряжений.",
+          "Профиль не пачкается штукатуркой во время работ.",
+          "Монтажный шов не пропускает воду и сквозняк."
+        ]
       }
     },
     {
       "id": "instalare-geamuri",
-      "slug": { "ro": "instalare-geamuri", "ru": "ustanovka-stekol-i-steklopaketov" },
-      "name": { "ro": "Instalare geamuri", "ru": "Установка стёкол и стеклопакетов" },
+      "slug": {
+        "ro": "instalare-geamuri",
+        "ru": "ustanovka-stekol-i-steklopaketov"
+      },
+      "name": {
+        "ro": "Instalare geamuri",
+        "ru": "Установка стёкол и стеклопакетов"
+      },
       "keywords": {
-        "ro": ["sticlă termopan", "pachet de geam", "înlocuire sticlă", "geam spart", "sticlă pentru fereastră", "vitrare", "schimbare geam termopan"],
-        "ru": ["стеклопакет", "замена стеклопакета", "вставить стекло", "разбитое стекло", "остекление", "стекло в окно", "замена стекла в двери"]
+        "ro": [
+          "sticlă termopan",
+          "pachet de geam",
+          "înlocuire sticlă",
+          "geam spart",
+          "sticlă pentru fereastră",
+          "vitrare",
+          "schimbare geam termopan"
+        ],
+        "ru": [
+          "стеклопакет",
+          "замена стеклопакета",
+          "вставить стекло",
+          "разбитое стекло",
+          "остекление",
+          "стекло в окно",
+          "замена стекла в двери"
+        ]
       },
       "summary": {
         "ro": "Montarea foilor de sticlă și a pachetelor de geam în rame existente de PVC, aluminiu sau lemn, fără schimbarea ferestrei.",
@@ -132,43 +344,135 @@
         "ru": "Сначала замеряют фальц рамы и толщину старого стекла, затем заказывают подходящее стекло или стеклопакет. Штапики снимают, старое стекло вынимают, фальц очищают. Новое стекло ставят на подкладки, которые распределяют его вес и держат створку в прямом угле. В рамах из ПВХ и алюминия его закрывают штапиками и уплотнителями, в деревянных штапиками и замазкой или силиконом."
       },
       "included": {
-        "ro": ["Măsurarea locașului și a geamului existent", "Scoaterea geamului vechi sau spart", "Curățarea locașului și verificarea garniturilor", "Așezarea geamului nou pe cale", "Fixarea cu baghete și etanșarea", "Verificarea închiderii cercevelei după vitrare"],
-        "ru": ["Замер фальца и старого стекла", "Демонтаж старого или разбитого стекла", "Очистка фальца и проверка уплотнителей", "Установка нового стекла на подкладки", "Крепление штапиками и герметизация", "Проверка закрывания створки после остекления"]
+        "ro": [
+          "Măsurarea locașului și a geamului existent",
+          "Scoaterea geamului vechi sau spart",
+          "Curățarea locașului și verificarea garniturilor",
+          "Așezarea geamului nou pe cale",
+          "Fixarea cu baghete și etanșarea",
+          "Verificarea închiderii cercevelei după vitrare"
+        ],
+        "ru": [
+          "Замер фальца и старого стекла",
+          "Демонтаж старого или разбитого стекла",
+          "Очистка фальца и проверка уплотнителей",
+          "Установка нового стекла на подкладки",
+          "Крепление штапиками и герметизация",
+          "Проверка закрывания створки после остекления"
+        ]
       },
       "materials": {
-        "ro": ["Foi de sticlă sau pachete de geam termoizolant", "Cale de vitrare", "Baghete", "Garnituri de vitrare", "Silicon sau chit pentru rame din lemn"],
-        "ru": ["Листовое стекло или стеклопакеты", "Подкладки под стекло", "Штапики", "Уплотнители остекления", "Силикон или замазка для деревянных рам"]
+        "ro": [
+          "Foi de sticlă sau pachete de geam termoizolant",
+          "Cale de vitrare",
+          "Baghete",
+          "Garnituri de vitrare",
+          "Silicon sau chit pentru rame din lemn"
+        ],
+        "ru": [
+          "Листовое стекло или стеклопакеты",
+          "Подкладки под стекло",
+          "Штапики",
+          "Уплотнители остекления",
+          "Силикон или замазка для деревянных рам"
+        ]
       },
       "steps": {
         "ro": [
-          { "title": "Măsurare", "text": "Se iau dimensiunile locașului și grosimea geamului, ca noul geam să intre în ramă cu jocul necesar." },
-          { "title": "Scoaterea baghetelor", "text": "Baghetele se desprind cu grijă, începând cu cele lungi, și se păstrează în ordine pentru a fi puse la loc." },
-          { "title": "Îndepărtarea geamului vechi", "text": "Geamul se scoate din ramă, iar cioburile și resturile de chit sau garnitură se curăță din locaș." },
-          { "title": "Așezarea geamului nou", "text": "Geamul se pune pe cale și se centrează. La cercevelele mobile calele se dispun astfel încât colțul opus balamalelor să nu se lase." },
-          { "title": "Fixare și etanșare", "text": "Baghetele se bat la loc, iar garniturile sau siliconul închid rostul dintre sticlă și ramă." },
-          { "title": "Verificare", "text": "Se probează deschiderea și închiderea cercevelei și, dacă este nevoie, se corectează poziția calelor." }
+          {
+            "title": "Măsurare",
+            "text": "Se iau dimensiunile locașului și grosimea geamului, ca noul geam să intre în ramă cu jocul necesar."
+          },
+          {
+            "title": "Scoaterea baghetelor",
+            "text": "Baghetele se desprind cu grijă, începând cu cele lungi, și se păstrează în ordine pentru a fi puse la loc."
+          },
+          {
+            "title": "Îndepărtarea geamului vechi",
+            "text": "Geamul se scoate din ramă, iar cioburile și resturile de chit sau garnitură se curăță din locaș."
+          },
+          {
+            "title": "Așezarea geamului nou",
+            "text": "Geamul se pune pe cale și se centrează. La cercevelele mobile calele se dispun astfel încât colțul opus balamalelor să nu se lase."
+          },
+          {
+            "title": "Fixare și etanșare",
+            "text": "Baghetele se bat la loc, iar garniturile sau siliconul închid rostul dintre sticlă și ramă."
+          },
+          {
+            "title": "Verificare",
+            "text": "Se probează deschiderea și închiderea cercevelei și, dacă este nevoie, se corectează poziția calelor."
+          }
         ],
         "ru": [
-          { "title": "Замер", "text": "Снимают размеры фальца и толщину стекла, чтобы новое вошло в раму с нужным зазором." },
-          { "title": "Снятие штапиков", "text": "Штапики аккуратно вынимают, начиная с длинных, и складывают по порядку, чтобы поставить на те же места." },
-          { "title": "Демонтаж старого стекла", "text": "Стекло вынимают из рамы, осколки и остатки замазки или уплотнителя вычищают из фальца." },
-          { "title": "Установка нового стекла", "text": "Стекло ставят на подкладки и центруют. В открывающихся створках подкладки располагают так, чтобы угол напротив петель не провисал." },
-          { "title": "Крепление и герметизация", "text": "Штапики забивают на место, а уплотнители или силикон закрывают зазор между стеклом и рамой." },
-          { "title": "Проверка", "text": "Створку открывают и закрывают и при необходимости поправляют положение подкладок." }
+          {
+            "title": "Замер",
+            "text": "Снимают размеры фальца и толщину стекла, чтобы новое вошло в раму с нужным зазором."
+          },
+          {
+            "title": "Снятие штапиков",
+            "text": "Штапики аккуратно вынимают, начиная с длинных, и складывают по порядку, чтобы поставить на те же места."
+          },
+          {
+            "title": "Демонтаж старого стекла",
+            "text": "Стекло вынимают из рамы, осколки и остатки замазки или уплотнителя вычищают из фальца."
+          },
+          {
+            "title": "Установка нового стекла",
+            "text": "Стекло ставят на подкладки и центруют. В открывающихся створках подкладки располагают так, чтобы угол напротив петель не провисал."
+          },
+          {
+            "title": "Крепление и герметизация",
+            "text": "Штапики забивают на место, а уплотнители или силикон закрывают зазор между стеклом и рамой."
+          },
+          {
+            "title": "Проверка",
+            "text": "Створку открывают и закрывают и при необходимости поправляют положение подкладок."
+          }
         ]
       },
       "benefits": {
-        "ro": ["Geamul stă fix în ramă și nu zdrăngăne.", "Cerceveaua nu se lasă sub greutatea sticlei.", "Apa de ploaie nu ajunge în locașul geamului.", "Fereastra existentă rămâne pe loc, fără lucrări la perete."],
-        "ru": ["Стекло сидит в раме плотно и не дребезжит.", "Створка не провисает под весом стекла.", "Дождевая вода не попадает в фальц.", "Окно остаётся на месте, стену трогать не приходится."]
+        "ro": [
+          "Geamul stă fix în ramă și nu zdrăngăne.",
+          "Cerceveaua nu se lasă sub greutatea sticlei.",
+          "Apa de ploaie nu ajunge în locașul geamului.",
+          "Fereastra existentă rămâne pe loc, fără lucrări la perete."
+        ],
+        "ru": [
+          "Стекло сидит в раме плотно и не дребезжит.",
+          "Створка не провисает под весом стекла.",
+          "Дождевая вода не попадает в фальц.",
+          "Окно остаётся на месте, стену трогать не приходится."
+        ]
       }
     },
     {
       "id": "montare-usi-din-pvc",
-      "slug": { "ro": "montare-usi-din-pvc", "ru": "montazh-dverey-pvh" },
-      "name": { "ro": "Montare uși din PVC", "ru": "Монтаж дверей ПВХ" },
+      "slug": {
+        "ro": "montare-usi-din-pvc",
+        "ru": "montazh-dverey-pvh"
+      },
+      "name": {
+        "ro": "Montare uși din PVC",
+        "ru": "Монтаж дверей ПВХ"
+      },
       "keywords": {
-        "ro": ["ușă termopan", "ușă de balcon", "ușă PVC de intrare", "uși din plastic", "ușă PVC cu geam", "instalare ușă PVC"],
-        "ru": ["пластиковые двери", "балконная дверь", "входная пластиковая дверь", "металлопластиковая дверь", "дверь из пластика", "установка пластиковой двери"]
+        "ro": [
+          "ușă termopan",
+          "ușă de balcon",
+          "ușă PVC de intrare",
+          "uși din plastic",
+          "ușă PVC cu geam",
+          "instalare ușă PVC"
+        ],
+        "ru": [
+          "пластиковые двери",
+          "балконная дверь",
+          "входная пластиковая дверь",
+          "металлопластиковая дверь",
+          "дверь из пластика",
+          "установка пластиковой двери"
+        ]
       },
       "summary": {
         "ro": "Montarea ușilor din PVC de intrare, de balcon sau de terasă, cu fixarea tocului, a pragului și reglarea canatului.",
@@ -183,43 +487,135 @@
         "ru": "Проём замеряют, определяют сторону открывания и уровень чистового пола, от которого зависит положение порога. Коробку выравнивают и крепят к стене, располагая точки крепления рядом с петлями и в зоне замка. Под порогом делают сплошную опору, чтобы профиль не прогибался, когда на него наступают. После заполнения шва навешивают полотно, регулируют петли и подгоняют замок."
       },
       "included": {
-        "ro": ["Măsurarea golului și stabilirea sensului de deschidere", "Demontarea ușii vechi, dacă există", "Fixarea tocului și a pragului", "Etanșarea rostului de montaj", "Reglarea balamalelor și a încuietorii", "Montarea mânerului"],
-        "ru": ["Замер проёма и выбор стороны открывания", "Демонтаж старой двери, если она есть", "Крепление коробки и порога", "Герметизация монтажного шва", "Регулировка петель и замка", "Установка ручки"]
+        "ro": [
+          "Măsurarea golului și stabilirea sensului de deschidere",
+          "Demontarea ușii vechi, dacă există",
+          "Fixarea tocului și a pragului",
+          "Etanșarea rostului de montaj",
+          "Reglarea balamalelor și a încuietorii",
+          "Montarea mânerului"
+        ],
+        "ru": [
+          "Замер проёма и выбор стороны открывания",
+          "Демонтаж старой двери, если она есть",
+          "Крепление коробки и порога",
+          "Герметизация монтажного шва",
+          "Регулировка петель и замка",
+          "Установка ручки"
+        ]
       },
       "materials": {
-        "ro": ["Dibluri de ramă și șuruburi de fixare", "Spumă poliuretanică de montaj", "Benzi de etanșare", "Cale și pene de reglaj", "Etanșant pentru zona pragului"],
-        "ru": ["Рамные дюбели и крепёжные шурупы", "Монтажная полиуретановая пена", "Герметизирующие ленты", "Подкладки и монтажные клинья", "Герметик для зоны порога"]
+        "ro": [
+          "Dibluri de ramă și șuruburi de fixare",
+          "Spumă poliuretanică de montaj",
+          "Benzi de etanșare",
+          "Cale și pene de reglaj",
+          "Etanșant pentru zona pragului"
+        ],
+        "ru": [
+          "Рамные дюбели и крепёжные шурупы",
+          "Монтажная полиуретановая пена",
+          "Герметизирующие ленты",
+          "Подкладки и монтажные клинья",
+          "Герметик для зоны порога"
+        ]
       },
       "steps": {
         "ro": [
-          { "title": "Măsurare și pregătire", "text": "Se măsoară golul, se verifică nivelul pardoselii și se eliberează locul de ușa veche." },
-          { "title": "Așezarea tocului", "text": "Tocul se pune în gol și se aliniază pe verticală pe ambele direcții, ca ușa să nu se deschidă sau să se închidă singură." },
-          { "title": "Fixarea tocului și a pragului", "text": "Tocul se prinde în perete, iar pragul se sprijină pe toată lungimea și se etanșează la bază." },
-          { "title": "Umplerea rostului", "text": "Rostul se umple cu spumă de montaj în timp ce tocul este ținut în poziție, ca spuma să nu îl curbeze." },
-          { "title": "Agățarea și reglarea canatului", "text": "Canatul se pune pe balamale și se reglează pe înălțime, lateral și la presiunea pe garnitură." },
-          { "title": "Proba încuietorii", "text": "Se verifică dacă limba și punctele de închidere intră liber în contraplăci și se montează mânerul." }
+          {
+            "title": "Măsurare și pregătire",
+            "text": "Se măsoară golul, se verifică nivelul pardoselii și se eliberează locul de ușa veche."
+          },
+          {
+            "title": "Așezarea tocului",
+            "text": "Tocul se pune în gol și se aliniază pe verticală pe ambele direcții, ca ușa să nu se deschidă sau să se închidă singură."
+          },
+          {
+            "title": "Fixarea tocului și a pragului",
+            "text": "Tocul se prinde în perete, iar pragul se sprijină pe toată lungimea și se etanșează la bază."
+          },
+          {
+            "title": "Umplerea rostului",
+            "text": "Rostul se umple cu spumă de montaj în timp ce tocul este ținut în poziție, ca spuma să nu îl curbeze."
+          },
+          {
+            "title": "Agățarea și reglarea canatului",
+            "text": "Canatul se pune pe balamale și se reglează pe înălțime, lateral și la presiunea pe garnitură."
+          },
+          {
+            "title": "Proba încuietorii",
+            "text": "Se verifică dacă limba și punctele de închidere intră liber în contraplăci și se montează mânerul."
+          }
         ],
         "ru": [
-          { "title": "Замер и подготовка", "text": "Замеряют проём, проверяют уровень пола и освобождают место от старой двери." },
-          { "title": "Установка коробки", "text": "Коробку ставят в проём и выверяют по вертикали в двух плоскостях, чтобы дверь не открывалась и не закрывалась сама." },
-          { "title": "Крепление коробки и порога", "text": "Коробку крепят к стене, порог опирают по всей длине и герметизируют снизу." },
-          { "title": "Заполнение шва", "text": "Шов запенивают, удерживая коробку в выставленном положении, чтобы пена её не выгнула." },
-          { "title": "Навеска и регулировка полотна", "text": "Полотно вешают на петли и регулируют по высоте, по горизонтали и по прижиму к уплотнителю." },
-          { "title": "Проверка замка", "text": "Проверяют, свободно ли язычок и запорные элементы входят в ответные планки, и ставят ручку." }
+          {
+            "title": "Замер и подготовка",
+            "text": "Замеряют проём, проверяют уровень пола и освобождают место от старой двери."
+          },
+          {
+            "title": "Установка коробки",
+            "text": "Коробку ставят в проём и выверяют по вертикали в двух плоскостях, чтобы дверь не открывалась и не закрывалась сама."
+          },
+          {
+            "title": "Крепление коробки и порога",
+            "text": "Коробку крепят к стене, порог опирают по всей длине и герметизируют снизу."
+          },
+          {
+            "title": "Заполнение шва",
+            "text": "Шов запенивают, удерживая коробку в выставленном положении, чтобы пена её не выгнула."
+          },
+          {
+            "title": "Навеска и регулировка полотна",
+            "text": "Полотно вешают на петли и регулируют по высоте, по горизонтали и по прижиму к уплотнителю."
+          },
+          {
+            "title": "Проверка замка",
+            "text": "Проверяют, свободно ли язычок и запорные элементы входят в ответные планки, и ставят ручку."
+          }
         ]
       },
       "benefits": {
-        "ro": ["Ușa se închide dintr-o singură mișcare, fără a fi împinsă cu umărul.", "Pragul nu se lasă și nu scârțâie la călcare.", "Încuietoarea se rotește ușor în orice anotimp.", "Pe sub ușă și pe lângă toc nu intră apă și curent."],
-        "ru": ["Дверь закрывается одним движением, её не нужно дожимать плечом.", "Порог не проседает и не скрипит под ногой.", "Замок легко проворачивается в любое время года.", "Под дверью и вдоль коробки не проходит вода и не дует."]
+        "ro": [
+          "Ușa se închide dintr-o singură mișcare, fără a fi împinsă cu umărul.",
+          "Pragul nu se lasă și nu scârțâie la călcare.",
+          "Încuietoarea se rotește ușor în orice anotimp.",
+          "Pe sub ușă și pe lângă toc nu intră apă și curent."
+        ],
+        "ru": [
+          "Дверь закрывается одним движением, её не нужно дожимать плечом.",
+          "Порог не проседает и не скрипит под ногой.",
+          "Замок легко проворачивается в любое время года.",
+          "Под дверью и вдоль коробки не проходит вода и не дует."
+        ]
       }
     },
     {
       "id": "montare-usi-din-aluminiu",
-      "slug": { "ro": "montare-usi-din-aluminiu", "ru": "montazh-alyuminievyh-dverey" },
-      "name": { "ro": "Montare uși din aluminiu", "ru": "Монтаж алюминиевых дверей" },
+      "slug": {
+        "ro": "montare-usi-din-aluminiu",
+        "ru": "montazh-alyuminievyh-dverey"
+      },
+      "name": {
+        "ro": "Montare uși din aluminiu",
+        "ru": "Монтаж алюминиевых дверей"
+      },
       "keywords": {
-        "ro": ["ușă aluminiu intrare", "ușă pentru magazin", "ușă din aluminiu cu geam", "ușă de terasă aluminiu", "uși comerciale", "tâmplărie aluminiu uși"],
-        "ru": ["двери из алюминия", "входная алюминиевая дверь", "дверь для магазина", "алюминиевая дверь со стеклом", "офисная дверь", "установка алюминиевой двери"]
+        "ro": [
+          "ușă aluminiu intrare",
+          "ușă pentru magazin",
+          "ușă din aluminiu cu geam",
+          "ușă de terasă aluminiu",
+          "uși comerciale",
+          "tâmplărie aluminiu uși"
+        ],
+        "ru": [
+          "двери из алюминия",
+          "входная алюминиевая дверь",
+          "дверь для магазина",
+          "алюминиевая дверь со стеклом",
+          "офисная дверь",
+          "установка алюминиевой двери"
+        ]
       },
       "summary": {
         "ro": "Montarea ușilor din aluminiu pentru case, scări de bloc și spații comerciale, cu fixare rigidă și reglarea închiderii.",
@@ -234,43 +630,137 @@
         "ru": "Алюминиевую коробку собирают и выставляют в проёме с минимальными отклонениями: жёсткий профиль потом не исправить одной регулировкой. Стойки анкерят в стену или в существующую конструкцию, порог крепят к полу и герметизируют. Полотно навешивают на петли, а если оно остеклённое, стекло обычно вставляют уже после навески, чтобы не переносить весь вес сразу. На дверях с большой проходимостью ставят и настраивают доводчик."
       },
       "included": {
-        "ro": ["Măsurarea golului și verificarea pardoselii", "Ancorarea tocului și fixarea pragului", "Agățarea canatului și vitrarea lui", "Montarea și reglarea amortizorului, dacă este prevăzut", "Etanșarea perimetrului", "Reglarea încuietorii și a mânerelor"],
-        "ru": ["Замер проёма и проверка пола", "Анкеровка коробки и крепление порога", "Навеска полотна и его остекление", "Установка и настройка доводчика, если он предусмотрен", "Герметизация по периметру", "Регулировка замка и ручек"]
+        "ro": [
+          "Măsurarea golului și verificarea pardoselii",
+          "Ancorarea tocului și fixarea pragului",
+          "Agățarea canatului și vitrarea lui",
+          "Montarea și reglarea amortizorului, dacă este prevăzut",
+          "Etanșarea perimetrului",
+          "Reglarea încuietorii și a mânerelor"
+        ],
+        "ru": [
+          "Замер проёма и проверка пола",
+          "Анкеровка коробки и крепление порога",
+          "Навеска полотна и его остекление",
+          "Установка и настройка доводчика, если он предусмотрен",
+          "Герметизация по периметру",
+          "Регулировка замка и ручек"
+        ]
       },
       "materials": {
-        "ro": ["Ancore și dibluri pentru zidărie sau beton", "Spumă de montaj și etanșant", "Cale de vitrare și garnituri", "Benzi de etanșare", "Amortizor de închidere și accesorii de feronerie"],
-        "ru": ["Анкеры и дюбели для кладки или бетона", "Монтажная пена и герметик", "Подкладки под стекло и уплотнители", "Герметизирующие ленты", "Доводчик и элементы фурнитуры"]
+        "ro": [
+          "Ancore și dibluri pentru zidărie sau beton",
+          "Spumă de montaj și etanșant",
+          "Cale de vitrare și garnituri",
+          "Benzi de etanșare",
+          "Amortizor de închidere și accesorii de feronerie"
+        ],
+        "ru": [
+          "Анкеры и дюбели для кладки или бетона",
+          "Монтажная пена и герметик",
+          "Подкладки под стекло и уплотнители",
+          "Герметизирующие ленты",
+          "Доводчик и элементы фурнитуры"
+        ]
       },
       "steps": {
         "ro": [
-          { "title": "Verificarea golului și a pardoselii", "text": "Se măsoară golul și se verifică dacă pardoseala este dreaptă în zona pragului." },
-          { "title": "Alinierea tocului", "text": "Tocul se așază în gol și se aduce la fir cu plumb și în unghi drept, verificând diagonalele." },
-          { "title": "Ancorare", "text": "Montanții se prind în perete, iar pragul se fixează de pardoseală și se etanșează dedesubt." },
-          { "title": "Canat și vitrare", "text": "Canatul se agață pe balamale, apoi geamul se așază pe cale și se închide cu baghete." },
-          { "title": "Etanșarea perimetrului", "text": "Rostul dintre toc și perete se umple și se închide pe ambele fețe." },
-          { "title": "Reglarea închiderii", "text": "Se reglează balamalele, încuietoarea și viteza amortizorului, până când ușa se închide complet, fără să trântească." }
+          {
+            "title": "Verificarea golului și a pardoselii",
+            "text": "Se măsoară golul și se verifică dacă pardoseala este dreaptă în zona pragului."
+          },
+          {
+            "title": "Alinierea tocului",
+            "text": "Tocul se așază în gol și se aduce la fir cu plumb și în unghi drept, verificând diagonalele."
+          },
+          {
+            "title": "Ancorare",
+            "text": "Montanții se prind în perete, iar pragul se fixează de pardoseală și se etanșează dedesubt."
+          },
+          {
+            "title": "Canat și vitrare",
+            "text": "Canatul se agață pe balamale, apoi geamul se așază pe cale și se închide cu baghete."
+          },
+          {
+            "title": "Etanșarea perimetrului",
+            "text": "Rostul dintre toc și perete se umple și se închide pe ambele fețe."
+          },
+          {
+            "title": "Reglarea închiderii",
+            "text": "Se reglează balamalele, încuietoarea și viteza amortizorului, până când ușa se închide complet, fără să trântească."
+          }
         ],
         "ru": [
-          { "title": "Проверка проёма и пола", "text": "Замеряют проём и проверяют, ровный ли пол в зоне порога." },
-          { "title": "Выравнивание коробки", "text": "Коробку ставят в проём, выводят по отвесу и в прямой угол, сверяя диагонали." },
-          { "title": "Анкеровка", "text": "Стойки крепят к стене, порог фиксируют к полу и герметизируют снизу." },
-          { "title": "Полотно и остекление", "text": "Полотно навешивают на петли, затем стекло ставят на подкладки и закрывают штапиками." },
-          { "title": "Герметизация периметра", "text": "Шов между коробкой и стеной заполняют и закрывают с обеих сторон." },
-          { "title": "Настройка закрывания", "text": "Регулируют петли, замок и скорость доводчика, пока дверь не начнёт закрываться до конца и без хлопка." }
+          {
+            "title": "Проверка проёма и пола",
+            "text": "Замеряют проём и проверяют, ровный ли пол в зоне порога."
+          },
+          {
+            "title": "Выравнивание коробки",
+            "text": "Коробку ставят в проём, выводят по отвесу и в прямой угол, сверяя диагонали."
+          },
+          {
+            "title": "Анкеровка",
+            "text": "Стойки крепят к стене, порог фиксируют к полу и герметизируют снизу."
+          },
+          {
+            "title": "Полотно и остекление",
+            "text": "Полотно навешивают на петли, затем стекло ставят на подкладки и закрывают штапиками."
+          },
+          {
+            "title": "Герметизация периметра",
+            "text": "Шов между коробкой и стеной заполняют и закрывают с обеих сторон."
+          },
+          {
+            "title": "Настройка закрывания",
+            "text": "Регулируют петли, замок и скорость доводчика, пока дверь не начнёт закрываться до конца и без хлопка."
+          }
         ]
       },
       "benefits": {
-        "ro": ["Canatul greu se mișcă ușor și nu freacă pragul.", "Ușa se închide singură până la capăt și nu trântește.", "Tocul rămâne nemișcat chiar și la folosire intensă.", "Apa de la intrare nu trece pe sub prag."],
-        "ru": ["Тяжёлое полотно ходит легко и не цепляет порог.", "Дверь сама закрывается до конца и не хлопает.", "Коробка остаётся неподвижной даже при частом использовании.", "Вода у входа не затекает под порог."]
+        "ro": [
+          "Canatul greu se mișcă ușor și nu freacă pragul.",
+          "Ușa se închide singură până la capăt și nu trântește.",
+          "Tocul rămâne nemișcat chiar și la folosire intensă.",
+          "Apa de la intrare nu trece pe sub prag."
+        ],
+        "ru": [
+          "Тяжёлое полотно ходит легко и не цепляет порог.",
+          "Дверь сама закрывается до конца и не хлопает.",
+          "Коробка остаётся неподвижной даже при частом использовании.",
+          "Вода у входа не затекает под порог."
+        ]
       }
     },
     {
       "id": "montare-usi-din-lemn",
-      "slug": { "ro": "montare-usi-din-lemn", "ru": "montazh-derevyannyh-dverey" },
-      "name": { "ro": "Montare uși din lemn", "ru": "Монтаж деревянных дверей" },
+      "slug": {
+        "ro": "montare-usi-din-lemn",
+        "ru": "montazh-derevyannyh-dverey"
+      },
+      "name": {
+        "ro": "Montare uși din lemn",
+        "ru": "Монтаж деревянных дверей"
+      },
       "keywords": {
-        "ro": ["uși de interior", "ușă de cameră", "montaj toc ușă", "uși din lemn masiv", "uși furniruite", "ancadrament ușă", "ușă de baie"],
-        "ru": ["межкомнатные двери", "установка межкомнатных дверей", "дверь из массива", "шпонированные двери", "дверная коробка", "наличники", "доборы"]
+        "ro": [
+          "uși de interior",
+          "ușă de cameră",
+          "montaj toc ușă",
+          "uși din lemn masiv",
+          "uși furniruite",
+          "ancadrament ușă",
+          "ușă de baie"
+        ],
+        "ru": [
+          "межкомнатные двери",
+          "установка межкомнатных дверей",
+          "дверь из массива",
+          "шпонированные двери",
+          "дверная коробка",
+          "наличники",
+          "доборы"
+        ]
       },
       "summary": {
         "ro": "Montarea ușilor din lemn, mai ales a celor de interior: asamblarea tocului, agățarea canatului, feronerie și ancadramente.",
@@ -285,43 +775,137 @@
         "ru": "Детали коробки отрезают по длине и собирают, затем врезают петли и ответную планку замка, если они не подготовлены на производстве. Коробку ставят в проём, выравнивают клиньями и крепят, вставив между стойками распорки, чтобы пена её не сжала. Полотно навешивают и проверяют, одинаков ли зазор по всему контуру. Если стена толще коробки, добавляют доборы, а стык со стеной закрывают наличниками."
       },
       "included": {
-        "ro": ["Măsurarea golului și a grosimii peretelui", "Ajustarea și asamblarea tocului", "Frezarea locașurilor pentru balamale și încuietoare", "Fixarea tocului și agățarea canatului", "Montarea prelungirilor și a ancadramentelor", "Montarea mânerului și a încuietorii"],
-        "ru": ["Замер проёма и толщины стены", "Подгонка и сборка коробки", "Врезка петель и замка", "Крепление коробки и навеска полотна", "Установка доборов и наличников", "Установка ручки и замка"]
+        "ro": [
+          "Măsurarea golului și a grosimii peretelui",
+          "Ajustarea și asamblarea tocului",
+          "Frezarea locașurilor pentru balamale și încuietoare",
+          "Fixarea tocului și agățarea canatului",
+          "Montarea prelungirilor și a ancadramentelor",
+          "Montarea mânerului și a încuietorii"
+        ],
+        "ru": [
+          "Замер проёма и толщины стены",
+          "Подгонка и сборка коробки",
+          "Врезка петель и замка",
+          "Крепление коробки и навеска полотна",
+          "Установка доборов и наличников",
+          "Установка ручки и замка"
+        ]
       },
       "materials": {
-        "ro": ["Spumă de montaj cu expansiune redusă", "Pene de lemn și distanțiere", "Șuruburi și dibluri de fixare", "Prelungiri de toc și ancadramente", "Balamale, broască și mâner"],
-        "ru": ["Монтажная пена с низким расширением", "Деревянные клинья и распорки", "Шурупы и крепёжные дюбели", "Доборы и наличники", "Петли, замок и ручка"]
+        "ro": [
+          "Spumă de montaj cu expansiune redusă",
+          "Pene de lemn și distanțiere",
+          "Șuruburi și dibluri de fixare",
+          "Prelungiri de toc și ancadramente",
+          "Balamale, broască și mâner"
+        ],
+        "ru": [
+          "Монтажная пена с низким расширением",
+          "Деревянные клинья и распорки",
+          "Шурупы и крепёжные дюбели",
+          "Доборы и наличники",
+          "Петли, замок и ручка"
+        ]
       },
       "steps": {
         "ro": [
-          { "title": "Măsurare", "text": "Se măsoară golul, grosimea peretelui și nivelul pardoselii finite, pentru a stabili înălțimea tocului și jocul de sub ușă." },
-          { "title": "Pregătirea tocului", "text": "Montanții și traversa se taie, se îmbină și se pregătesc locașurile pentru balamale și încuietoare." },
-          { "title": "Alinierea în gol", "text": "Tocul se fixează provizoriu cu pene și se verifică verticala, unghiurile și planul cu peretele." },
-          { "title": "Fixare și spumare", "text": "Tocul se prinde în perete, se pun distanțiere și rostul se umple cu spumă în cantitate mică." },
-          { "title": "Agățarea canatului", "text": "Canatul se pune pe balamale, se verifică rosturile și se montează broasca și mânerul." },
-          { "title": "Ancadramente", "text": "După întărirea spumei se taie surplusul, se montează prelungirile și ancadramentele pe ambele fețe ale peretelui." }
+          {
+            "title": "Măsurare",
+            "text": "Se măsoară golul, grosimea peretelui și nivelul pardoselii finite, pentru a stabili înălțimea tocului și jocul de sub ușă."
+          },
+          {
+            "title": "Pregătirea tocului",
+            "text": "Montanții și traversa se taie, se îmbină și se pregătesc locașurile pentru balamale și încuietoare."
+          },
+          {
+            "title": "Alinierea în gol",
+            "text": "Tocul se fixează provizoriu cu pene și se verifică verticala, unghiurile și planul cu peretele."
+          },
+          {
+            "title": "Fixare și spumare",
+            "text": "Tocul se prinde în perete, se pun distanțiere și rostul se umple cu spumă în cantitate mică."
+          },
+          {
+            "title": "Agățarea canatului",
+            "text": "Canatul se pune pe balamale, se verifică rosturile și se montează broasca și mânerul."
+          },
+          {
+            "title": "Ancadramente",
+            "text": "După întărirea spumei se taie surplusul, se montează prelungirile și ancadramentele pe ambele fețe ale peretelui."
+          }
         ],
         "ru": [
-          { "title": "Замер", "text": "Замеряют проём, толщину стены и уровень чистового пола, чтобы определить высоту коробки и зазор под дверью." },
-          { "title": "Подготовка коробки", "text": "Стойки и перекладину отрезают, соединяют и готовят места под петли и замок." },
-          { "title": "Выравнивание в проёме", "text": "Коробку временно фиксируют клиньями и проверяют вертикаль, углы и плоскость относительно стены." },
-          { "title": "Крепление и запенивание", "text": "Коробку крепят к стене, ставят распорки и заполняют шов небольшим количеством пены." },
-          { "title": "Навеска полотна", "text": "Полотно вешают на петли, проверяют зазоры и ставят замок с ручкой." },
-          { "title": "Наличники", "text": "Когда пена затвердеет, излишки срезают и устанавливают доборы и наличники с обеих сторон стены." }
+          {
+            "title": "Замер",
+            "text": "Замеряют проём, толщину стены и уровень чистового пола, чтобы определить высоту коробки и зазор под дверью."
+          },
+          {
+            "title": "Подготовка коробки",
+            "text": "Стойки и перекладину отрезают, соединяют и готовят места под петли и замок."
+          },
+          {
+            "title": "Выравнивание в проёме",
+            "text": "Коробку временно фиксируют клиньями и проверяют вертикаль, углы и плоскость относительно стены."
+          },
+          {
+            "title": "Крепление и запенивание",
+            "text": "Коробку крепят к стене, ставят распорки и заполняют шов небольшим количеством пены."
+          },
+          {
+            "title": "Навеска полотна",
+            "text": "Полотно вешают на петли, проверяют зазоры и ставят замок с ручкой."
+          },
+          {
+            "title": "Наличники",
+            "text": "Когда пена затвердеет, излишки срезают и устанавливают доборы и наличники с обеих сторон стены."
+          }
         ]
       },
       "benefits": {
-        "ro": ["Ușa rămâne în poziția în care o lași și nu pornește singură.", "Rostul dintre canat și toc este egal pe toate laturile.", "Limba broaștei intră în contraplacă fără să forțezi mânerul.", "Îmbinarea cu peretele este acoperită curat, fără spumă la vedere."],
-        "ru": ["Дверь остаётся в том положении, в котором её оставили, и не уходит сама.", "Зазор между полотном и коробкой одинаков со всех сторон.", "Язычок замка входит в ответную планку без нажима на ручку.", "Стык со стеной аккуратно закрыт, пены не видно."]
+        "ro": [
+          "Ușa rămâne în poziția în care o lași și nu pornește singură.",
+          "Rostul dintre canat și toc este egal pe toate laturile.",
+          "Limba broaștei intră în contraplacă fără să forțezi mânerul.",
+          "Îmbinarea cu peretele este acoperită curat, fără spumă la vedere."
+        ],
+        "ru": [
+          "Дверь остаётся в том положении, в котором её оставили, и не уходит сама.",
+          "Зазор между полотном и коробкой одинаков со всех сторон.",
+          "Язычок замка входит в ответную планку без нажима на ручку.",
+          "Стык со стеной аккуратно закрыт, пены не видно."
+        ]
       }
     },
     {
       "id": "montare-pervazuri",
-      "slug": { "ro": "montare-pervazuri", "ru": "montazh-podokonnikov" },
-      "name": { "ro": "Montare pervazuri", "ru": "Монтаж подоконников" },
+      "slug": {
+        "ro": "montare-pervazuri",
+        "ru": "montazh-podokonnikov"
+      },
+      "name": {
+        "ro": "Montare pervazuri",
+        "ru": "Монтаж подоконников"
+      },
       "keywords": {
-        "ro": ["pervaz interior", "pervaz PVC", "pervaz din lemn", "pervaz din piatră", "poliță fereastră", "schimbare pervaz", "pervaz termopan"],
-        "ru": ["подоконник", "пластиковый подоконник", "подоконник из камня", "деревянный подоконник", "замена подоконника", "подоконная доска", "установка подоконника"]
+        "ro": [
+          "pervaz interior",
+          "pervaz PVC",
+          "pervaz din lemn",
+          "pervaz din piatră",
+          "poliță fereastră",
+          "schimbare pervaz",
+          "pervaz termopan"
+        ],
+        "ru": [
+          "подоконник",
+          "пластиковый подоконник",
+          "подоконник из камня",
+          "деревянный подоконник",
+          "замена подоконника",
+          "подоконная доска",
+          "установка подоконника"
+        ]
       },
       "summary": {
         "ro": "Montarea pervazului interior de sub fereastră, din PVC, lemn sau piatră, tăiat pe măsura golului și sprijinit pe toată lungimea.",
@@ -336,43 +920,137 @@
         "ru": "Подоконник отрезают по нужной длине и ширине, а по краям делают вырезы, чтобы он немного заходил в боковые откосы. Задний край заводят под раму окна, в подставочный профиль или вплотную к нему. Плиту кладут на клинья или опоры с очень небольшим уклоном в сторону комнаты, а пустоту под ней заполняют пеной или клеем, в зависимости от материала. Ширину подбирают так, чтобы подоконник не перекрывал полностью радиатор под окном."
       },
       "included": {
-        "ro": ["Măsurarea golului și a adâncimii peretelui", "Demontarea pervazului vechi, dacă există", "Tăierea și decuparea pervazului pe măsură", "Așezarea la nivel și fixarea", "Montarea capacelor laterale la pervazurile din PVC", "Etanșarea îmbinării cu rama și cu pereții"],
-        "ru": ["Замер проёма и глубины стены", "Демонтаж старого подоконника, если он есть", "Подрезка подоконника по размеру", "Выставление по уровню и крепление", "Установка торцевых заглушек на пластиковых подоконниках", "Герметизация стыка с рамой и стенами"]
+        "ro": [
+          "Măsurarea golului și a adâncimii peretelui",
+          "Demontarea pervazului vechi, dacă există",
+          "Tăierea și decuparea pervazului pe măsură",
+          "Așezarea la nivel și fixarea",
+          "Montarea capacelor laterale la pervazurile din PVC",
+          "Etanșarea îmbinării cu rama și cu pereții"
+        ],
+        "ru": [
+          "Замер проёма и глубины стены",
+          "Демонтаж старого подоконника, если он есть",
+          "Подрезка подоконника по размеру",
+          "Выставление по уровню и крепление",
+          "Установка торцевых заглушек на пластиковых подоконниках",
+          "Герметизация стыка с рамой и стенами"
+        ]
       },
       "materials": {
-        "ro": ["Pervaz din PVC, lemn, piatră sau compozit", "Pene și suporturi de sprijin", "Spumă de montaj sau adeziv", "Capace laterale", "Etanșant pentru îmbinări"],
-        "ru": ["Подоконник из ПВХ, дерева, камня или композита", "Клинья и опорные подкладки", "Монтажная пена или клей", "Торцевые заглушки", "Герметик для стыков"]
+        "ro": [
+          "Pervaz din PVC, lemn, piatră sau compozit",
+          "Pene și suporturi de sprijin",
+          "Spumă de montaj sau adeziv",
+          "Capace laterale",
+          "Etanșant pentru îmbinări"
+        ],
+        "ru": [
+          "Подоконник из ПВХ, дерева, камня или композита",
+          "Клинья и опорные подкладки",
+          "Монтажная пена или клей",
+          "Торцевые заглушки",
+          "Герметик для стыков"
+        ]
       },
       "steps": {
         "ro": [
-          { "title": "Măsurare", "text": "Se măsoară lungimea dintre glafuri, adâncimea peretelui și cât trebuie să iasă pervazul în afara lui." },
-          { "title": "Pregătirea suportului", "text": "Locul de sub fereastră se curăță, iar în glafurile laterale se fac locașuri pentru capetele pervazului." },
-          { "title": "Tăiere", "text": "Pervazul se taie la dimensiune și i se decupează colțurile după forma golului." },
-          { "title": "Așezare la nivel", "text": "Placa se introduce sub ramă și se reglează pe pene, verificând cu nivela pe lungime și pe lățime." },
-          { "title": "Fixare", "text": "Spațiul de sub pervaz se umple, iar placa se ține apăsată cu greutăți până se întărește materialul." },
-          { "title": "Finisarea îmbinărilor", "text": "Se pun capacele laterale și se închide rostul dintre pervaz, ramă și pereți." }
+          {
+            "title": "Măsurare",
+            "text": "Se măsoară lungimea dintre glafuri, adâncimea peretelui și cât trebuie să iasă pervazul în afara lui."
+          },
+          {
+            "title": "Pregătirea suportului",
+            "text": "Locul de sub fereastră se curăță, iar în glafurile laterale se fac locașuri pentru capetele pervazului."
+          },
+          {
+            "title": "Tăiere",
+            "text": "Pervazul se taie la dimensiune și i se decupează colțurile după forma golului."
+          },
+          {
+            "title": "Așezare la nivel",
+            "text": "Placa se introduce sub ramă și se reglează pe pene, verificând cu nivela pe lungime și pe lățime."
+          },
+          {
+            "title": "Fixare",
+            "text": "Spațiul de sub pervaz se umple, iar placa se ține apăsată cu greutăți până se întărește materialul."
+          },
+          {
+            "title": "Finisarea îmbinărilor",
+            "text": "Se pun capacele laterale și se închide rostul dintre pervaz, ramă și pereți."
+          }
         ],
         "ru": [
-          { "title": "Замер", "text": "Измеряют длину между откосами, глубину стены и то, насколько подоконник должен выступать за неё." },
-          { "title": "Подготовка основания", "text": "Место под окном очищают, а в боковых откосах делают выемки под края подоконника." },
-          { "title": "Подрезка", "text": "Подоконник отрезают в размер и вырезают углы по форме проёма." },
-          { "title": "Выставление по уровню", "text": "Плиту заводят под раму и регулируют клиньями, проверяя уровнем вдоль и поперёк." },
-          { "title": "Крепление", "text": "Пространство под подоконником заполняют, а плиту прижимают грузом, пока материал не затвердеет." },
-          { "title": "Заделка стыков", "text": "Ставят торцевые заглушки и закрывают шов между подоконником, рамой и стенами." }
+          {
+            "title": "Замер",
+            "text": "Измеряют длину между откосами, глубину стены и то, насколько подоконник должен выступать за неё."
+          },
+          {
+            "title": "Подготовка основания",
+            "text": "Место под окном очищают, а в боковых откосах делают выемки под края подоконника."
+          },
+          {
+            "title": "Подрезка",
+            "text": "Подоконник отрезают в размер и вырезают углы по форме проёма."
+          },
+          {
+            "title": "Выставление по уровню",
+            "text": "Плиту заводят под раму и регулируют клиньями, проверяя уровнем вдоль и поперёк."
+          },
+          {
+            "title": "Крепление",
+            "text": "Пространство под подоконником заполняют, а плиту прижимают грузом, пока материал не затвердеет."
+          },
+          {
+            "title": "Заделка стыков",
+            "text": "Ставят торцевые заглушки и закрывают шов между подоконником, рамой и стенами."
+          }
         ]
       },
       "benefits": {
-        "ro": ["Pervazul nu se îndoaie și nu sună a gol când te sprijini pe el.", "Pe sub fereastră nu mai trage curent.", "Apa vărsată sau condensul nu se adună la ramă.", "Aerul cald de la calorifer urcă liber spre geam."],
-        "ru": ["Подоконник не прогибается и не отзывается пустотой, когда на него опираются.", "Из-под окна больше не дует.", "Пролитая вода и конденсат не собираются у рамы.", "Тёплый воздух от радиатора свободно поднимается к стеклу."]
+        "ro": [
+          "Pervazul nu se îndoaie și nu sună a gol când te sprijini pe el.",
+          "Pe sub fereastră nu mai trage curent.",
+          "Apa vărsată sau condensul nu se adună la ramă.",
+          "Aerul cald de la calorifer urcă liber spre geam."
+        ],
+        "ru": [
+          "Подоконник не прогибается и не отзывается пустотой, когда на него опираются.",
+          "Из-под окна больше не дует.",
+          "Пролитая вода и конденсат не собираются у рамы.",
+          "Тёплый воздух от радиатора свободно поднимается к стеклу."
+        ]
       }
     },
     {
       "id": "montare-plase-anti-insecte",
-      "slug": { "ro": "montare-plase-anti-insecte", "ru": "ustanovka-moskitnyh-setok" },
-      "name": { "ro": "Montare plase anti-insecte", "ru": "Установка москитных сеток" },
+      "slug": {
+        "ro": "montare-plase-anti-insecte",
+        "ru": "ustanovka-moskitnyh-setok"
+      },
+      "name": {
+        "ro": "Montare plase anti-insecte",
+        "ru": "Установка москитных сеток"
+      },
       "keywords": {
-        "ro": ["plasă de țânțari", "plase de muște", "plasă rulou", "plasă plisată", "plasă cu balamale", "plasă pentru ușă de balcon", "plase termopan"],
-        "ru": ["сетка от комаров", "антимоскитная сетка", "сетка на окно", "рулонная сетка", "сетка плиссе", "сетка на балконную дверь", "сетка от мух"]
+        "ro": [
+          "plasă de țânțari",
+          "plase de muște",
+          "plasă rulou",
+          "plasă plisată",
+          "plasă cu balamale",
+          "plasă pentru ușă de balcon",
+          "plase termopan"
+        ],
+        "ru": [
+          "сетка от комаров",
+          "антимоскитная сетка",
+          "сетка на окно",
+          "рулонная сетка",
+          "сетка плиссе",
+          "сетка на балконную дверь",
+          "сетка от мух"
+        ]
       },
       "summary": {
         "ro": "Montarea plaselor anti-insecte la ferestre și uși: fixe, cu balamale, rulou sau plisate, făcute pe măsura fiecărui gol.",
@@ -387,83 +1065,96 @@
         "ru": "Замеряют световой проём рамы и смотрят, где можно закрепить держатели так, чтобы они не мешали закрывать створку. Рамочные сетки вешают на крепления с наружной стороны окна, на зиму их можно снять. На двери ставят распашные сетки, которые открываются как створка, или плиссе, которые сдвигаются вбок. У рулонных сеток короб крепится сверху, по бокам идут направляющие, а полотно опускают только когда оно нужно."
       },
       "included": {
-        "ro": ["Măsurarea fiecărei ferestre și uși", "Alegerea tipului de plasă potrivit deschiderii", "Montarea suporturilor, a balamalelor sau a ghidajelor", "Prinderea plasei și verificarea contactului cu rama", "Reglarea închiderii la plasele de ușă"],
-        "ru": ["Замер каждого окна и двери", "Подбор типа сетки под способ открывания", "Установка креплений, петель или направляющих", "Навеска сетки и проверка прилегания к раме", "Регулировка закрывания у дверных сеток"]
+        "ro": [
+          "Măsurarea fiecărei ferestre și uși",
+          "Alegerea tipului de plasă potrivit deschiderii",
+          "Montarea suporturilor, a balamalelor sau a ghidajelor",
+          "Prinderea plasei și verificarea contactului cu rama",
+          "Reglarea închiderii la plasele de ușă"
+        ],
+        "ru": [
+          "Замер каждого окна и двери",
+          "Подбор типа сетки под способ открывания",
+          "Установка креплений, петель или направляющих",
+          "Навеска сетки и проверка прилегания к раме",
+          "Регулировка закрывания у дверных сеток"
+        ]
       },
       "materials": {
-        "ro": ["Ramă din profil de aluminiu", "Pânză de plasă", "Cleme, suporturi și balamale", "Casetă și ghidaje pentru plasele rulou", "Perii de etanșare și magneți de închidere"],
-        "ru": ["Рамка из алюминиевого профиля", "Сеточное полотно", "Крепления, держатели и петли", "Короб и направляющие для рулонных сеток", "Щёточный уплотнитель и магнитные защёлки"]
+        "ro": [
+          "Ramă din profil de aluminiu",
+          "Pânză de plasă",
+          "Cleme, suporturi și balamale",
+          "Casetă și ghidaje pentru plasele rulou",
+          "Perii de etanșare și magneți de închidere"
+        ],
+        "ru": [
+          "Рамка из алюминиевого профиля",
+          "Сеточное полотно",
+          "Крепления, держатели и петли",
+          "Короб и направляющие для рулонных сеток",
+          "Щёточный уплотнитель и магнитные защёлки"
+        ]
       },
       "steps": {
         "ro": [
-          { "title": "Măsurare", "text": "Se măsoară fiecare gol în parte, pentru că ferestrele aparent identice diferă adesea cu câțiva milimetri." },
-          { "title": "Alegerea sistemului", "text": "Se stabilește tipul plasei și partea pe care se prinde, în funcție de deschidere, de pervaz și de glaful exterior." },
-          { "title": "Montarea elementelor de prindere", "text": "Clemele, balamalele sau ghidajele se fixează pe ramă, în locuri care nu ating garniturile ferestrei." },
-          { "title": "Instalarea plasei", "text": "Plasa se pune pe poziție și se verifică să nu rămână spații libere pe contur." },
-          { "title": "Probă", "text": "Se deschide și se închide plasa de câteva ori, iar proprietarului i se arată cum se scoate și se pune la loc." }
+          {
+            "title": "Măsurare",
+            "text": "Se măsoară fiecare gol în parte, pentru că ferestrele aparent identice diferă adesea cu câțiva milimetri."
+          },
+          {
+            "title": "Alegerea sistemului",
+            "text": "Se stabilește tipul plasei și partea pe care se prinde, în funcție de deschidere, de pervaz și de glaful exterior."
+          },
+          {
+            "title": "Montarea elementelor de prindere",
+            "text": "Clemele, balamalele sau ghidajele se fixează pe ramă, în locuri care nu ating garniturile ferestrei."
+          },
+          {
+            "title": "Instalarea plasei",
+            "text": "Plasa se pune pe poziție și se verifică să nu rămână spații libere pe contur."
+          },
+          {
+            "title": "Probă",
+            "text": "Se deschide și se închide plasa de câteva ori, iar proprietarului i se arată cum se scoate și se pune la loc."
+          }
         ],
         "ru": [
-          { "title": "Замер", "text": "Каждый проём измеряют отдельно, потому что одинаковые на вид окна часто отличаются на несколько миллиметров." },
-          { "title": "Выбор системы", "text": "Определяют тип сетки и сторону крепления с учётом открывания, подоконника и наружного отлива." },
-          { "title": "Установка креплений", "text": "Держатели, петли или направляющие крепят к раме там, где они не задевают уплотнители окна." },
-          { "title": "Установка сетки", "text": "Сетку ставят на место и проверяют, чтобы по контуру не оставалось щелей." },
-          { "title": "Проверка", "text": "Сетку несколько раз открывают и закрывают, а хозяину показывают, как её снимать и ставить обратно." }
+          {
+            "title": "Замер",
+            "text": "Каждый проём измеряют отдельно, потому что одинаковые на вид окна часто отличаются на несколько миллиметров."
+          },
+          {
+            "title": "Выбор системы",
+            "text": "Определяют тип сетки и сторону крепления с учётом открывания, подоконника и наружного отлива."
+          },
+          {
+            "title": "Установка креплений",
+            "text": "Держатели, петли или направляющие крепят к раме там, где они не задевают уплотнители окна."
+          },
+          {
+            "title": "Установка сетки",
+            "text": "Сетку ставят на место и проверяют, чтобы по контуру не оставалось щелей."
+          },
+          {
+            "title": "Проверка",
+            "text": "Сетку несколько раз открывают и закрывают, а хозяину показывают, как её снимать и ставить обратно."
+          }
         ]
       },
       "benefits": {
-        "ro": ["Fereastra poate sta deschisă fără să intre insecte în casă.", "Plasa stă lipită de ramă și nu flutură la vânt.", "Cerceveaua se închide normal, cu plasa montată.", "Plasa se scoate și se pune la loc fără scule."],
-        "ru": ["Окно можно держать открытым, насекомые в дом не залетают.", "Сетка плотно прилегает к раме и не хлопает на ветру.", "Створка закрывается как обычно, сетка ей не мешает.", "Сетку можно снять и поставить обратно без инструмента."]
-      }
-    },
-    {
-      "id": "montare-glafuri",
-      "slug": { "ro": "montare-glafuri", "ru": "montazh-otlivov" },
-      "name": { "ro": "Montare glafuri", "ru": "Монтаж отливов" },
-      "keywords": {
-        "ro": ["glaf exterior", "glaf din tablă", "glaf de aluminiu", "picurător fereastră", "pervaz exterior", "glaf termopan", "schimbare glaf"],
-        "ru": ["отлив на окно", "наружный отлив", "металлический отлив", "наружный подоконник", "слив на окно", "капельник", "замена отлива"]
-      },
-      "summary": {
-        "ro": "Montarea glafului exterior de sub fereastră, cu pantă și picurător, ca apa de ploaie să se scurgă departe de perete.",
-        "ru": "Установка наружного отлива под окном с уклоном и капельником, чтобы дождевая вода стекала в сторону от стены."
-      },
-      "intro": {
-        "ro": "Glaful este elementul de la exterior, de sub fereastră, care preia apa de ploaie scursă pe geam și o duce în afara fațadei. Fără el, apa intră sub ramă și udă peretele de sub fereastră.",
-        "ru": "Отлив стоит снаружи под окном, принимает дождевую воду, стекающую по стеклу, и отводит её от фасада. Без него вода попадает под раму и мочит стену под окном."
-      },
-      "what": {
-        "ro": "Glaful se face de regulă din tablă vopsită sau din aluminiu și se taie după lățimea golului și adâncimea peretelui exterior. Marginea din spate se introduce sub rama ferestrei și se prinde de profilul de sub ea, iar foaia se așază cu pantă spre exterior. Marginea din față, îndoită în jos ca picurător, trebuie să depășească fațada, ca apa să cadă liber și să nu se prelingă pe perete. Capetele se închid cu capace sau se ridică și se etanșează față de glafurile laterale, iar sub tablă se pune spumă sau bandă care atenuează zgomotul ploii.",
-        "ru": "Отлив обычно делают из окрашенной стали или алюминия и подрезают по ширине проёма и глубине наружной части стены. Задний край заводят под раму окна и крепят к профилю под ней, а сам лист укладывают с уклоном наружу. Передний край, отогнутый вниз в виде капельника, должен выступать за фасад, чтобы вода падала свободно и не текла по стене. Торцы закрывают заглушками или отгибают вверх и герметизируют к боковым откосам, а под металл кладут пену или ленту, которая приглушает шум дождя."
-      },
-      "included": {
-        "ro": ["Măsurarea golului la exterior", "Demontarea glafului vechi, dacă există", "Tăierea glafului și pregătirea capetelor", "Fixarea sub ramă, cu pantă spre exterior", "Etanșarea îmbinărilor cu rama și cu pereții laterali", "Umplerea spațiului de sub glaf"],
-        "ru": ["Замер проёма с наружной стороны", "Демонтаж старого отлива, если он есть", "Подрезка отлива и подготовка торцов", "Крепление под рамой с уклоном наружу", "Герметизация стыков с рамой и боковыми откосами", "Заполнение пространства под отливом"]
-      },
-      "materials": {
-        "ro": ["Glaf din tablă vopsită sau din aluminiu", "Capace laterale", "Șuruburi de prindere", "Etanșant pentru exterior", "Spumă de montaj sau bandă fonoabsorbantă"],
-        "ru": ["Отлив из окрашенной стали или алюминия", "Торцевые заглушки", "Крепёжные саморезы", "Герметик для наружных работ", "Монтажная пена или шумопоглощающая лента"]
-      },
-      "steps": {
         "ro": [
-          { "title": "Măsurare", "text": "Se măsoară lățimea golului la exterior și distanța de la ramă până la fața peretelui, la care se adaugă ieșirea picurătorului." },
-          { "title": "Pregătirea suportului", "text": "Zona de sub fereastră se curăță și se nivelează, astfel încât glaful să aibă pantă continuă spre exterior." },
-          { "title": "Tăiere și potrivire", "text": "Glaful se taie la lungime, se pregătesc capetele și se probează pe poziție." },
-          { "title": "Fixare", "text": "Marginea din spate se introduce sub ramă și se prinde cu șuruburi, iar dedesubt se aplică spumă sau bandă." },
-          { "title": "Etanșare", "text": "Îmbinarea cu rama și capetele laterale se închid cu etanșant pentru exterior." },
-          { "title": "Verificarea scurgerii", "text": "Se verifică panta și dacă picurătorul trece de fațadă pe toată lungimea." }
+          "Fereastra poate sta deschisă fără să intre insecte în casă.",
+          "Plasa stă lipită de ramă și nu flutură la vânt.",
+          "Cerceveaua se închide normal, cu plasa montată.",
+          "Plasa se scoate și se pune la loc fără scule."
         ],
         "ru": [
-          { "title": "Замер", "text": "Измеряют ширину проёма снаружи и расстояние от рамы до плоскости стены, к которому добавляют вынос капельника." },
-          { "title": "Подготовка основания", "text": "Место под окном очищают и выравнивают так, чтобы отлив лёг с ровным уклоном наружу." },
-          { "title": "Подрезка и примерка", "text": "Отлив отрезают по длине, готовят торцы и примеряют на месте." },
-          { "title": "Крепление", "text": "Задний край заводят под раму и крепят саморезами, снизу наносят пену или клеят ленту." },
-          { "title": "Герметизация", "text": "Стык с рамой и боковые торцы закрывают герметиком для наружных работ." },
-          { "title": "Проверка стока", "text": "Проверяют уклон и то, выходит ли капельник за фасад по всей длине." }
+          "Окно можно держать открытым, насекомые в дом не залетают.",
+          "Сетка плотно прилегает к раме и не хлопает на ветру.",
+          "Створка закрывается как обычно, сетка ей не мешает.",
+          "Сетку можно снять и поставить обратно без инструмента."
         ]
-      },
-      "benefits": {
-        "ro": ["Apa de ploaie cade departe de perete și nu lasă dâre pe fațadă.", "Peretele de sub fereastră rămâne uscat.", "Apa nu ajunge la spuma din rostul de sub ramă.", "Ploaia se aude mai puțin pe glaf."],
-        "ru": ["Дождевая вода падает в стороне от стены и не оставляет потёков на фасаде.", "Стена под окном остаётся сухой.", "Вода не добирается до пены в шве под рамой.", "Дождь меньше стучит по отливу."]
       }
     }
   ]

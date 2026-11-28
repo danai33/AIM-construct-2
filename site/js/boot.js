@@ -4,7 +4,7 @@
   var d = document.documentElement;
   d.classList.remove('no-js');
   d.classList.add('js');
-  var isHome = /^\/(ro|ru)\/?$/.test(location.pathname);
+  var isHome = d.hasAttribute('data-home');
   var seen = true;
   if (isHome) {
     try {

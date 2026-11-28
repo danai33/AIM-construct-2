@@ -4,8 +4,8 @@
 
 1. Audit: done. There was no previous code to reuse.
 2. Architecture and design: done (this document).
-3. Public site: done. 92 pages, both languages.
-4. Backend (Supabase): next. Needs access to the AIM Construct project.
+3. Public site: done. 90 pages, both languages.
+4. Backend (Supabase): written and tested locally; applied through the GitHub integration. See `supabase.md`.
 5. Admin panel (`/admin`, deployed as a second Cloudflare Pages project on `admin.<domain>`).
 6. Testing and security review.
 7. Deployment.
@@ -39,9 +39,6 @@ Function. Preview renders the same templates in the admin's browser from draft d
 ## Open items for the owner
 
 - Legal name, IDNO, address and email (legal pages show visible placeholders until set).
-- "Glaf": the installation page treats it as the exterior sill and drip edge
-  (RU "отлив"), the finishing page as the reveal around the opening (RU "откосы").
-  Confirm which meaning is intended for "Montare glafuri".
 - No photos yet for the seven woodwork services; a neutral panel is shown.
 - Service texts and Russian trade terms are initial drafts written without
   invented specifications; they should be read by the owner and a native Russian speaker.

@@ -65,8 +65,8 @@
       "image": "fereastra-colt",
       "title": { "ro": "Instalare geamuri și uși", "ru": "Установка окон и дверей" },
       "text": {
-        "ro": "Ferestre și uși din PVC, aluminiu și lemn, puse la nivel, fixate și etanșate. Tot aici intră pervazurile, glafurile și plasele anti-insecte.",
-        "ru": "Окна и двери из ПВХ, алюминия и дерева: выставляем по уровню, крепим и герметизируем. Сюда же входят подоконники, отливы и москитные сетки."
+        "ro": "Ferestre și uși din PVC, aluminiu și lemn, puse la nivel, fixate și etanșate. Tot aici intră pervazurile și plasele anti-insecte.",
+        "ru": "Окна и двери из ПВХ, алюминия и дерева: выставляем по уровню, крепим и герметизируем. Сюда же входят подоконники и москитные сетки."
       },
       "featured": ["montare-ferestre-pvc", "montare-ferestre-din-aluminiu", "montare-usi-din-pvc", "montare-pervazuri"]
     },

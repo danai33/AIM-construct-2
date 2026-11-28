@@ -11,7 +11,11 @@ import { homePage, catalogPage, servicePage, galleryPage, legalPage, notFoundPag
 import { loadContent } from './source.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const dist = path.join(root, 'dist');
+// OUT_DIR lets the preview build live next to the production build.
+const dist = path.join(root, process.env.OUT_DIR || 'dist');
+// PREVIEW_RELATIVE=1 rewrites every root-absolute URL to a relative one, so the site
+// can be opened from any folder or host path (used for previews, never for production).
+const relative = !!process.env.PREVIEW_RELATIVE;
 const warnings = [];
 const warn = (m) => warnings.push(m);
 
@@ -179,6 +183,36 @@ await writeFile(
   Cache-Control: public, max-age=31536000, immutable
 `
 );
+
+if (relative) await relativise();
+
+async function relativise() {
+  const walk = async (dir) => (await Promise.all((await readdir(dir, { withFileTypes: true })).map((d) => (d.isDirectory() ? walk(path.join(dir, d.name)) : [path.join(dir, d.name)])))).flat();
+  const fix = (p) => {
+    const m = p.match(/^([^?#]*)(.*)$/);
+    return (m[1] === '' || m[1].endsWith('/') ? m[1] + 'index.html' : m[1]) + m[2];
+  };
+  for (const file of await walk(dist)) {
+    const rel = path.relative(dist, file);
+    const depth = rel.split(path.sep).length - 1;
+    const up = depth ? '../'.repeat(depth) : './';
+    if (file.endsWith('.html')) {
+      let h = await readFile(file, 'utf8');
+      h = h.replace(/(\s(?:href|src)=")\/(?!\/)([^"]*)"/g, (m, a, p) => `${a}${up}${fix(p)}"`);
+      h = h.replace(/srcset="([^"]+)"/g, (m, v) => `srcset="${v.replace(/(^|,\s*)\//g, `$1${up}`)}"`);
+      h = h.replace('"root":"/"', `"root":"${up}"`);
+      await writeFile(file, h);
+    } else if (rel === path.join('css', 'site.css')) {
+      await writeFile(file, (await readFile(file, 'utf8')).replace(/url\(\/assets\//g, 'url(../assets/'));
+    } else if (/^search-\w+\.json$/.test(rel)) {
+      const j = JSON.parse(await readFile(file, 'utf8'));
+      for (const it of j.items) it.u = fix(it.u);
+      await writeFile(file, JSON.stringify(j));
+    } else if (rel === path.join('js', 'redirect.js')) {
+      await writeFile(file, (await readFile(file, 'utf8')).replace("'/' + lang + '/'", "lang + '/index.html'"));
+    }
+  }
+}
 
 console.log(`Built ${pages.length} pages (+ root, 404) from ${source} into dist/  [assets ${assetV}]`);
 if (warnings.length) console.log('\nTo resolve before launch:\n' + warnings.map((w) => '  - ' + w).join('\n'));

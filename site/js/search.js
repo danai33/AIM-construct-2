@@ -20,7 +20,7 @@
   function load() {
     if (index) return Promise.resolve(index);
     if (!loading) {
-      loading = fetch(AIM.data.searchIndex).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      loading = fetch(AIM.data.root + AIM.data.searchIndex).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
         .then(function (j) { index = j; return j; })
         .catch(function (e) { loading = null; throw e; });
     }
@@ -59,7 +59,7 @@
     active = -1;
     input.removeAttribute('aria-activedescendant');
     list.innerHTML = items.map(function (it, i) {
-      return '<li role="option" id="sr-' + i + '" aria-selected="false"><a href="' + esc(it.u) + '" tabindex="-1"><b>' +
+      return '<li role="option" id="sr-' + i + '" aria-selected="false"><a href="' + esc(AIM.data.root + it.u.slice(1)) + '" tabindex="-1"><b>' +
         (words ? highlight(it.t, words) : esc(it.t)) + '</b><small>' + esc(it.c) + '</small></a></li>';
     }).join('');
   }
