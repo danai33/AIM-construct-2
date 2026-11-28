@@ -22,13 +22,34 @@
     "forest": "#28332A",
     "hero_layout": "glazing"
   },
-  "home_sections": ["services", "about", "gallery", "reviews", "contact"],
+  "home_sections": [
+    "services",
+    "about",
+    "gallery",
+    "reviews",
+    "contact"
+  ],
   "routes": {
-    "ro": { "services": "servicii", "gallery": "lucrari", "privacy": "confidentialitate", "terms": "termeni", "cookies": "cookies" },
-    "ru": { "services": "uslugi", "gallery": "raboty", "privacy": "konfidentsialnost", "terms": "usloviya", "cookies": "cookies" }
+    "ro": {
+      "services": "servicii",
+      "gallery": "lucrari",
+      "privacy": "confidentialitate",
+      "terms": "termeni",
+      "cookies": "cookies"
+    },
+    "ru": {
+      "services": "uslugi",
+      "gallery": "raboty",
+      "privacy": "konfidentsialnost",
+      "terms": "usloviya",
+      "cookies": "cookies"
+    }
   },
   "hero": {
-    "motto": { "ro": "Soluții moderne pentru case mai frumoase", "ru": "Современные решения для красивых домов" },
+    "motto": {
+      "ro": "Soluții moderne pentru case mai frumoase",
+      "ru": "Современные решения для красивых домов"
+    },
     "lead": {
       "ro": "Montăm, înlocuim și reparăm ferestre și uși. Finisajele din jurul lor le facem tot noi.",
       "ru": "Устанавливаем, меняем и ремонтируем окна и двери. Отделку вокруг них тоже делаем сами."
@@ -41,7 +62,10 @@
   },
   "about": {
     "needs_review": true,
-    "title": { "ro": "Despre AIM Construct", "ru": "Об AIM Construct" },
+    "title": {
+      "ro": "Despre AIM Construct",
+      "ru": "Об AIM Construct"
+    },
     "statement": {
       "ro": "De la ramă până la perete, golul se închide curat.",
       "ru": "От рамы до стены проём закрыт аккуратно."
@@ -61,42 +85,67 @@
   },
   "main_services": [
     {
-      "category": "montare",
-      "image": "fereastra-colt",
-      "title": { "ro": "Instalare geamuri și uși", "ru": "Установка окон и дверей" },
-      "text": {
-        "ro": "Ferestre și uși din PVC, aluminiu și lemn, puse la nivel, fixate și etanșate. Tot aici intră pervazurile și plasele anti-insecte.",
-        "ru": "Окна и двери из ПВХ, алюминия и дерева: выставляем по уровню, крепим и герметизируем. Сюда же входят подоконники и москитные сетки."
-      },
-      "featured": ["montare-ferestre-pvc", "montare-ferestre-din-aluminiu", "montare-usi-din-pvc", "montare-pervazuri"]
-    },
-    {
       "category": "inlocuire",
       "image": "fatada-bovindou",
-      "title": { "ro": "Demontare și înlocuire tâmplărie", "ru": "Демонтаж и замена окон и дверей" },
+      "title": {
+        "ro": "Demontare și înlocuire tâmplărie",
+        "ru": "Демонтаж и замена окон и дверей"
+      },
       "text": {
         "ro": "Scoatem tâmplăria veche fără să stricăm golul mai mult decât e nevoie și punem în loc ferestre, uși, geamuri, feronerie sau garnituri noi.",
         "ru": "Снимаем старые конструкции, не разрушая проём больше необходимого, и ставим новые окна, двери, стеклопакеты, фурнитуру или уплотнители."
       },
-      "featured": ["inlocuire-ferestre", "inlocuire-sticla-termopan", "inlocuire-usi", "inlocuire-garnituri"]
+      "featured": [
+        "inlocuire-ferestre",
+        "inlocuire-sticla-termopan",
+        "inlocuire-usi",
+        "inlocuire-garnituri"
+      ]
     },
     {
       "category": "reparatii",
-      "also": ["lemn", "finisaje"],
+      "also": [
+        "lemn",
+        "finisaje"
+      ],
       "image": "usa-fereastra",
-      "title": { "ro": "Lucrări de reparație și renovare", "ru": "Ремонт и отделочные работы" },
+      "title": {
+        "ro": "Lucrări de reparație și renovare",
+        "ru": "Ремонт и отделочные работы"
+      },
       "text": {
         "ro": "Reglaje, balamale, mânere și mecanisme de închidere, apoi lucrările din lemn și finisajele: tencuială, glafuri, izolarea și etanșarea rosturilor.",
         "ru": "Регулировка, петли, ручки и запорные механизмы, а также работы по дереву и отделка: штукатурка, откосы, утепление и герметизация швов."
       },
-      "featured": ["reglare-ferestre", "reparare-usi", "mobilier-la-comanda", "finisare-glafuri"]
+      "featured": [
+        "reglare-ferestre",
+        "reparare-usi",
+        "mobilier-la-comanda",
+        "finisare-glafuri"
+      ]
     }
   ],
   "category_images": {
-    "montare": ["fereastra-colt", "pavilion-vitrat", "usa-fereastra", "fatada-bovindou"],
-    "inlocuire": ["fatada-bovindou", "usa-fereastra", "fereastra-colt"],
-    "reparatii": ["usa-fereastra", "fatada-bovindou", "fereastra-colt"],
+    "montare": [
+      "fereastra-colt",
+      "pavilion-vitrat",
+      "usa-fereastra",
+      "fatada-bovindou"
+    ],
+    "inlocuire": [
+      "fatada-bovindou",
+      "usa-fereastra",
+      "fereastra-colt"
+    ],
+    "reparatii": [
+      "usa-fereastra",
+      "fatada-bovindou",
+      "fereastra-colt"
+    ],
     "lemn": [],
-    "finisaje": ["fereastra-colt", "usa-fereastra"]
+    "finisaje": [
+      "fereastra-colt",
+      "usa-fereastra"
+    ]
   }
 }
