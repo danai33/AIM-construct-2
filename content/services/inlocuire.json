@@ -1,8 +1,14 @@
 {
   "category": {
     "id": "inlocuire",
-    "slug": { "ro": "demontare-si-inlocuire", "ru": "demontazh-i-zamena" },
-    "name": { "ro": "Demontare și înlocuire", "ru": "Демонтаж и замена" },
+    "slug": {
+      "ro": "demontare-si-inlocuire",
+      "ru": "demontazh-i-zamena"
+    },
+    "name": {
+      "ro": "Demontare și înlocuire",
+      "ru": "Демонтаж и замена"
+    },
     "intro": {
       "ro": "Scoatem ferestrele și ușile vechi și punem în loc elemente noi, de la fereastra întreagă până la geam, feronerie sau garnituri. Lucrăm astfel încât golul, pereții și finisajele din jur să fie afectate cât mai puțin.",
       "ru": "Снимаем старые окна и двери и ставим новые, от целого окна до отдельного стекла, фурнитуры или уплотнителя. Работаем так, чтобы проём, стены и отделка вокруг пострадали как можно меньше."
@@ -11,11 +17,33 @@
   "services": [
     {
       "id": "demontare-ferestre-vechi",
-      "slug": { "ro": "demontare-ferestre-vechi", "ru": "demontazh-staryh-okon" },
-      "name": { "ro": "Demontare ferestre vechi", "ru": "Демонтаж старых окон" },
+      "slug": {
+        "ro": "demontare-ferestre-vechi",
+        "ru": "demontazh-staryh-okon"
+      },
+      "name": {
+        "ro": "Demontare ferestre vechi",
+        "ru": "Демонтаж старых окон"
+      },
       "keywords": {
-        "ro": ["scoatere geamuri vechi", "demontare termopan", "demolare ferestre lemn", "scoatere toc fereastră", "demontare pervaz", "eliberare gol fereastră", "geamuri vechi din lemn"],
-        "ru": ["снять старые окна", "демонтаж деревянных рам", "демонтаж пластикового окна", "убрать старую раму", "демонтаж подоконника", "демонтаж термопана", "подготовка проёма"]
+        "ro": [
+          "scoatere geamuri vechi",
+          "demontare termopan",
+          "demolare ferestre lemn",
+          "scoatere toc fereastră",
+          "demontare pervaz",
+          "eliberare gol fereastră",
+          "geamuri vechi din lemn"
+        ],
+        "ru": [
+          "снять старые окна",
+          "демонтаж деревянных рам",
+          "демонтаж пластикового окна",
+          "убрать старую раму",
+          "демонтаж подоконника",
+          "демонтаж термопана",
+          "подготовка проёма"
+        ]
       },
       "summary": {
         "ro": "Scoatem ferestrele vechi din lemn, PVC sau aluminiu și lăsăm golul curat, pregătit pentru lucrarea următoare.",
@@ -26,47 +54,139 @@
         "ru": "Демонтаж выполняется как отдельная работа: когда новое окно ставит другая бригада, когда проём закладывают или меняют его размер. Окно разбираем по частям и не выбиваем из стены больше, чем нужно."
       },
       "what": {
-        "ro": "Mai întâi se scot cercevelele din balamale, apoi geamul fix, ca tocul să rămână ușor și sigur de manevrat. Tocul se desprinde din prinderi sau se taie în câteva locuri și se scoate spre interior, pe bucăți. Dacă este nevoie, se demontează și pervazul interior, glaful exterior și tencuiala slăbită de pe glafuri. Ferestrele vechi din lemn sunt de obicei prinse în cuie și zidite în mortar, iar cele din PVC sunt fixate cu dibluri sau plăcuțe și spumă, așa că se lucrează diferit la fiecare. La final, golul se curăță de spumă veche, mortar desprins și praf.",
-        "ru": "Сначала с петель снимают створки, затем вынимают глухое остекление, чтобы рама стала лёгкой и безопасной в работе. Раму освобождают от креплений или надпиливают в нескольких местах и вынимают внутрь помещения по частям. При необходимости снимают подоконник, наружный отлив и отслоившуюся штукатурку с откосов. Старые деревянные окна обычно прибиты гвоздями и заделаны раствором, а пластиковые держатся на дюбелях или пластинах и на пене, поэтому подход к ним разный. В конце проём очищают от старой пены, осыпавшегося раствора и пыли."
+        "ro": "Îndepărtarea ferestrelor existente, cu pregătirea golului pentru instalarea celor noi.",
+        "ru": "Снятие существующих окон и подготовка проёма к установке новых."
       },
       "included": {
-        "ro": ["Protejarea pardoselii și a mobilei din apropiere", "Scoaterea cercevelelor și a geamurilor", "Demontarea tocului din zidărie", "Demontarea pervazului și a glafului exterior, la cerere", "Curățarea golului de spumă și mortar vechi", "Strângerea resturilor și a cioburilor"],
-        "ru": ["Защита пола и мебели рядом с окном", "Снятие створок и стёкол", "Демонтаж рамы из стены", "Демонтаж подоконника и отлива по запросу", "Очистка проёма от старой пены и раствора", "Сбор мусора и осколков"]
+        "ro": [
+          "Protejarea pardoselii și a mobilei din apropiere",
+          "Scoaterea cercevelelor și a geamurilor",
+          "Demontarea tocului din zidărie",
+          "Demontarea pervazului și a glafului exterior, la cerere",
+          "Curățarea golului de spumă și mortar vechi",
+          "Strângerea resturilor și a cioburilor"
+        ],
+        "ru": [
+          "Защита пола и мебели рядом с окном",
+          "Снятие створок и стёкол",
+          "Демонтаж рамы из стены",
+          "Демонтаж подоконника и отлива по запросу",
+          "Очистка проёма от старой пены и раствора",
+          "Сбор мусора и осколков"
+        ]
       },
       "materials": {
-        "ro": ["Folie de protecție și carton pentru pardoseală", "Bandă adezivă pentru fixarea foliei", "Saci rezistenți pentru moloz și cioburi", "Scule de tăiere și de desfacere a prinderilor"],
-        "ru": ["Защитная плёнка и картон для пола", "Малярная лента для крепления плёнки", "Прочные мешки для строительного мусора и осколков", "Инструмент для резки и снятия креплений"]
+        "ro": [
+          "Folie de protecție și carton pentru pardoseală",
+          "Bandă adezivă pentru fixarea foliei",
+          "Saci rezistenți pentru moloz și cioburi",
+          "Scule de tăiere și de desfacere a prinderilor"
+        ],
+        "ru": [
+          "Защитная плёнка и картон для пола",
+          "Малярная лента для крепления плёнки",
+          "Прочные мешки для строительного мусора и осколков",
+          "Инструмент для резки и снятия креплений"
+        ]
       },
       "steps": {
         "ro": [
-          { "title": "Verificarea ferestrei și a golului", "text": "Ne uităm cum este prinsă fereastra și în ce stare sunt glafurile. Stabilim ce se păstrează: pervazul, glaful exterior, finisajul din jur." },
-          { "title": "Protejarea încăperii", "text": "Acoperim pardoseala și obiectele din apropiere cu folie și carton." },
-          { "title": "Scoaterea cercevelelor și a geamurilor", "text": "Ridicăm cercevelele din balamale și scoatem geamurile fixe. Tocul rămâne gol și ușor." },
-          { "title": "Desprinderea tocului", "text": "Desfacem șuruburile sau plăcuțele de prindere, tăiem spuma și, unde este nevoie, tocul. Îl scoatem pe bucăți, fără să forțăm zidul." },
-          { "title": "Demontarea pervazului și a glafului", "text": "Dacă nu se păstrează, scoatem pervazul interior și glaful exterior și îndepărtăm tencuiala care nu mai ține." },
-          { "title": "Curățarea golului", "text": "Îndepărtăm spuma veche, mortarul desprins și praful. Strângem resturile în saci." }
+          {
+            "title": "Verificarea ferestrei și a golului",
+            "text": "Ne uităm cum este prinsă fereastra și în ce stare sunt glafurile. Stabilim ce se păstrează: pervazul, glaful exterior, finisajul din jur."
+          },
+          {
+            "title": "Protejarea încăperii",
+            "text": "Acoperim pardoseala și obiectele din apropiere cu folie și carton."
+          },
+          {
+            "title": "Scoaterea cercevelelor și a geamurilor",
+            "text": "Ridicăm cercevelele din balamale și scoatem geamurile fixe. Tocul rămâne gol și ușor."
+          },
+          {
+            "title": "Desprinderea tocului",
+            "text": "Desfacem șuruburile sau plăcuțele de prindere, tăiem spuma și, unde este nevoie, tocul. Îl scoatem pe bucăți, fără să forțăm zidul."
+          },
+          {
+            "title": "Demontarea pervazului și a glafului",
+            "text": "Dacă nu se păstrează, scoatem pervazul interior și glaful exterior și îndepărtăm tencuiala care nu mai ține."
+          },
+          {
+            "title": "Curățarea golului",
+            "text": "Îndepărtăm spuma veche, mortarul desprins și praful. Strângem resturile în saci."
+          }
         ],
         "ru": [
-          { "title": "Осмотр окна и проёма", "text": "Смотрим, как закреплено окно и в каком состоянии откосы. Определяем, что нужно сохранить: подоконник, отлив, отделку вокруг." },
-          { "title": "Защита помещения", "text": "Закрываем пол и вещи рядом с окном плёнкой и картоном." },
-          { "title": "Снятие створок и стёкол", "text": "Снимаем створки с петель и вынимаем глухое остекление. Рама остаётся пустой и лёгкой." },
-          { "title": "Освобождение рамы", "text": "Выкручиваем крепёж или отгибаем пластины, прорезаем пену и при необходимости саму раму. Вынимаем её по частям, не расшатывая стену." },
-          { "title": "Демонтаж подоконника и отлива", "text": "Если их не оставляют, снимаем подоконник и наружный отлив и убираем штукатурку, которая уже не держится." },
-          { "title": "Очистка проёма", "text": "Убираем старую пену, осыпавшийся раствор и пыль. Мусор собираем в мешки." }
+          {
+            "title": "Осмотр окна и проёма",
+            "text": "Смотрим, как закреплено окно и в каком состоянии откосы. Определяем, что нужно сохранить: подоконник, отлив, отделку вокруг."
+          },
+          {
+            "title": "Защита помещения",
+            "text": "Закрываем пол и вещи рядом с окном плёнкой и картоном."
+          },
+          {
+            "title": "Снятие створок и стёкол",
+            "text": "Снимаем створки с петель и вынимаем глухое остекление. Рама остаётся пустой и лёгкой."
+          },
+          {
+            "title": "Освобождение рамы",
+            "text": "Выкручиваем крепёж или отгибаем пластины, прорезаем пену и при необходимости саму раму. Вынимаем её по частям, не расшатывая стену."
+          },
+          {
+            "title": "Демонтаж подоконника и отлива",
+            "text": "Если их не оставляют, снимаем подоконник и наружный отлив и убираем штукатурку, которая уже не держится."
+          },
+          {
+            "title": "Очистка проёма",
+            "text": "Убираем старую пену, осыпавшийся раствор и пыль. Мусор собираем в мешки."
+          }
         ]
       },
       "benefits": {
-        "ro": ["Golul rămâne întreg, fără colțuri rupte și fără bucăți de zid scoase inutil.", "Fereastra nouă se poate măsura și monta pe o suprafață curată.", "Cioburile și resturile nu rămân împrăștiate prin încăpere.", "Elementele pe care vreți să le păstrați rămân nedeteriorate."],
-        "ru": ["Проём остаётся целым, без сколотых углов и лишних выбоин.", "Новое окно можно замерять и ставить на чистое основание.", "Осколки и мусор не остаются разбросанными по комнате.", "То, что вы хотите сохранить, остаётся неповреждённым."]
+        "ro": [
+          "Golul rămâne întreg, fără colțuri rupte și fără bucăți de zid scoase inutil.",
+          "Fereastra nouă se poate măsura și monta pe o suprafață curată.",
+          "Cioburile și resturile nu rămân împrăștiate prin încăpere.",
+          "Elementele pe care vreți să le păstrați rămân nedeteriorate."
+        ],
+        "ru": [
+          "Проём остаётся целым, без сколотых углов и лишних выбоин.",
+          "Новое окно можно замерять и ставить на чистое основание.",
+          "Осколки и мусор не остаются разбросанными по комнате.",
+          "То, что вы хотите сохранить, остаётся неповреждённым."
+        ]
       }
     },
     {
       "id": "demontare-usi",
-      "slug": { "ro": "demontare-usi", "ru": "demontazh-dverey" },
-      "name": { "ro": "Demontare uși", "ru": "Демонтаж дверей" },
+      "slug": {
+        "ro": "demontare-usi",
+        "ru": "demontazh-dverey"
+      },
+      "name": {
+        "ro": "Demontare uși",
+        "ru": "Демонтаж дверей"
+      },
       "keywords": {
-        "ro": ["scoatere ușă veche", "demontare toc ușă", "scoatere ușă metalică", "demontare ușă interior", "demontare ușă intrare", "scoatere prag", "eliberare gol ușă"],
-        "ru": ["снять старую дверь", "демонтаж дверной коробки", "демонтаж металлической двери", "демонтаж межкомнатной двери", "демонтаж входной двери", "убрать порог", "снять наличники"]
+        "ro": [
+          "scoatere ușă veche",
+          "demontare toc ușă",
+          "scoatere ușă metalică",
+          "demontare ușă interior",
+          "demontare ușă intrare",
+          "scoatere prag",
+          "eliberare gol ușă"
+        ],
+        "ru": [
+          "снять старую дверь",
+          "демонтаж дверной коробки",
+          "демонтаж металлической двери",
+          "демонтаж межкомнатной двери",
+          "демонтаж входной двери",
+          "убрать порог",
+          "снять наличники"
+        ]
       },
       "summary": {
         "ro": "Demontăm uși de interior și de intrare, cu tot cu toc, ancadramente și prag, fără să stricăm inutil peretele.",
@@ -77,45 +197,131 @@
         "ru": "Старую дверь снимаем перед ремонтом, перед установкой новой двери другим поставщиком или перед изменением проёма. Если дверь ещё пригодится, разбираем её аккуратно и целиком, если нет, вынимаем по частям."
       },
       "what": {
-        "ro": "Lucrarea începe cu scoaterea foii de ușă din balamale și a ancadramentelor de pe ambele fețe ale peretelui. Tocul din lemn sau MDF se desface din șuruburi și spumă ori se taie la mijlocul montanților și se scoate spre interiorul golului. Tocul unei uși metalice este de obicei ancorat în zid cu tije de oțel, care se taie înainte ca tocul să poată fi scos. Pragul se demontează separat, cu atenție la pardoseala de lângă el. Golul rămas se curăță de spumă și de mortarul care nu mai ține.",
-        "ru": "Работа начинается со снятия полотна с петель и наличников с обеих сторон стены. Коробку из дерева или МДФ освобождают от саморезов и пены либо надпиливают стойки посередине и складывают внутрь проёма. Коробка металлической двери обычно держится на стальных штырях в стене, и их срезают, прежде чем вынуть коробку. Порог снимают отдельно, чтобы не повредить пол рядом с ним. Освободившийся проём очищают от пены и раствора, который уже не держится."
+        "ro": "Scoaterea ușilor și a tocurilor vechi, fără deteriorarea inutilă a zonelor învecinate.",
+        "ru": "Снятие старых дверей и коробок без лишних повреждений прилегающих поверхностей."
       },
       "included": {
-        "ro": ["Scoaterea foii de ușă din balamale", "Demontarea ancadramentelor și a elementelor de completare a tocului", "Scoaterea tocului din gol", "Demontarea pragului, la cerere", "Curățarea golului de spumă și mortar", "Strângerea resturilor"],
-        "ru": ["Снятие полотна с петель", "Демонтаж наличников и доборов", "Извлечение коробки из проёма", "Демонтаж порога по запросу", "Очистка проёма от пены и раствора", "Сбор мусора"]
+        "ro": [
+          "Scoaterea foii de ușă din balamale",
+          "Demontarea ancadramentelor și a elementelor de completare a tocului",
+          "Scoaterea tocului din gol",
+          "Demontarea pragului, la cerere",
+          "Curățarea golului de spumă și mortar",
+          "Strângerea resturilor"
+        ],
+        "ru": [
+          "Снятие полотна с петель",
+          "Демонтаж наличников и доборов",
+          "Извлечение коробки из проёма",
+          "Демонтаж порога по запросу",
+          "Очистка проёма от пены и раствора",
+          "Сбор мусора"
+        ]
       },
       "materials": {
-        "ro": ["Folie și carton pentru protejarea pardoselii", "Saci pentru resturi", "Discuri de tăiat metal, pentru ancorele ușilor metalice", "Folie pentru ambalarea ușii care se păstrează"],
-        "ru": ["Плёнка и картон для защиты пола", "Мешки для мусора", "Отрезные круги по металлу для анкеров металлических дверей", "Плёнка для упаковки двери, которую сохраняют"]
+        "ro": [
+          "Folie și carton pentru protejarea pardoselii",
+          "Saci pentru resturi",
+          "Discuri de tăiat metal, pentru ancorele ușilor metalice",
+          "Folie pentru ambalarea ușii care se păstrează"
+        ],
+        "ru": [
+          "Плёнка и картон для защиты пола",
+          "Мешки для мусора",
+          "Отрезные круги по металлу для анкеров металлических дверей",
+          "Плёнка для упаковки двери, которую сохраняют"
+        ]
       },
       "steps": {
         "ro": [
-          { "title": "Verificarea ușii", "text": "Stabilim din ce este făcută ușa, cum este prins tocul și dacă ușa se păstrează sau se aruncă." },
-          { "title": "Scoaterea foii de ușă", "text": "Ridicăm foaia din balamale sau desfacem balamalele. La ușile grele lucrăm în doi." },
-          { "title": "Demontarea ancadramentelor", "text": "Desprindem ancadramentele de pe ambele fețe ale peretelui, ca să ajungem la prinderile tocului." },
-          { "title": "Scoaterea tocului", "text": "Desfacem șuruburile și tăiem spuma. La ușile metalice tăiem ancorele din zid, apoi scoatem tocul întreg." },
-          { "title": "Pragul și curățarea golului", "text": "Dacă se cere, scoatem pragul. Curățăm golul de spumă și mortar desprins și strângem resturile." }
+          {
+            "title": "Verificarea ușii",
+            "text": "Stabilim din ce este făcută ușa, cum este prins tocul și dacă ușa se păstrează sau se aruncă."
+          },
+          {
+            "title": "Scoaterea foii de ușă",
+            "text": "Ridicăm foaia din balamale sau desfacem balamalele. La ușile grele lucrăm în doi."
+          },
+          {
+            "title": "Demontarea ancadramentelor",
+            "text": "Desprindem ancadramentele de pe ambele fețe ale peretelui, ca să ajungem la prinderile tocului."
+          },
+          {
+            "title": "Scoaterea tocului",
+            "text": "Desfacem șuruburile și tăiem spuma. La ușile metalice tăiem ancorele din zid, apoi scoatem tocul întreg."
+          },
+          {
+            "title": "Pragul și curățarea golului",
+            "text": "Dacă se cere, scoatem pragul. Curățăm golul de spumă și mortar desprins și strângem resturile."
+          }
         ],
         "ru": [
-          { "title": "Осмотр двери", "text": "Определяем, из чего сделана дверь, как закреплена коробка и нужно ли дверь сохранить." },
-          { "title": "Снятие полотна", "text": "Снимаем полотно с петель или откручиваем петли. Тяжёлые двери снимаем вдвоём." },
-          { "title": "Снятие наличников", "text": "Снимаем наличники с обеих сторон стены, чтобы добраться до креплений коробки." },
-          { "title": "Извлечение коробки", "text": "Выкручиваем крепёж и прорезаем пену. У металлических дверей срезаем анкеры в стене и вынимаем коробку целиком." },
-          { "title": "Порог и очистка проёма", "text": "По запросу снимаем порог. Очищаем проём от пены и осыпавшегося раствора, собираем мусор." }
+          {
+            "title": "Осмотр двери",
+            "text": "Определяем, из чего сделана дверь, как закреплена коробка и нужно ли дверь сохранить."
+          },
+          {
+            "title": "Снятие полотна",
+            "text": "Снимаем полотно с петель или откручиваем петли. Тяжёлые двери снимаем вдвоём."
+          },
+          {
+            "title": "Снятие наличников",
+            "text": "Снимаем наличники с обеих сторон стены, чтобы добраться до креплений коробки."
+          },
+          {
+            "title": "Извлечение коробки",
+            "text": "Выкручиваем крепёж и прорезаем пену. У металлических дверей срезаем анкеры в стене и вынимаем коробку целиком."
+          },
+          {
+            "title": "Порог и очистка проёма",
+            "text": "По запросу снимаем порог. Очищаем проём от пены и осыпавшегося раствора, собираем мусор."
+          }
         ]
       },
       "benefits": {
-        "ro": ["Muchiile golului rămân drepte, iar reparațiile dinaintea ușii noi sunt minime.", "Pardoseala de lângă prag rămâne întreagă.", "O ușă demontată întreagă poate fi montată în alt loc.", "Golul este liber și curat pentru măsurare sau zidire."],
-        "ru": ["Края проёма остаются ровными, и перед новой дверью почти нечего восстанавливать.", "Пол возле порога остаётся целым.", "Аккуратно снятую дверь можно поставить в другом месте.", "Проём свободен и чист для замера или закладки."]
+        "ro": [
+          "Muchiile golului rămân drepte, iar reparațiile dinaintea ușii noi sunt minime.",
+          "Pardoseala de lângă prag rămâne întreagă.",
+          "O ușă demontată întreagă poate fi montată în alt loc.",
+          "Golul este liber și curat pentru măsurare sau zidire."
+        ],
+        "ru": [
+          "Края проёма остаются ровными, и перед новой дверью почти нечего восстанавливать.",
+          "Пол возле порога остаётся целым.",
+          "Аккуратно снятую дверь можно поставить в другом месте.",
+          "Проём свободен и чист для замера или закладки."
+        ]
       }
     },
     {
       "id": "inlocuire-ferestre",
-      "slug": { "ro": "inlocuire-ferestre", "ru": "zamena-okon" },
-      "name": { "ro": "Înlocuire ferestre", "ru": "Замена окон" },
+      "slug": {
+        "ro": "inlocuire-ferestre",
+        "ru": "zamena-okon"
+      },
+      "name": {
+        "ro": "Înlocuire ferestre",
+        "ru": "Замена окон"
+      },
       "keywords": {
-        "ro": ["schimbare geamuri", "termopan în loc de geamuri vechi", "ferestre noi", "schimbare termopane", "geamuri pvc", "înlocuire geamuri apartament", "schimbare ferestre casă"],
-        "ru": ["поменять окна", "новые окна вместо старых", "пластиковые окна", "термопан", "замена окон в квартире", "замена деревянных окон на пластиковые", "окна ПВХ"]
+        "ro": [
+          "schimbare geamuri",
+          "termopan în loc de geamuri vechi",
+          "ferestre noi",
+          "schimbare termopane",
+          "geamuri pvc",
+          "înlocuire geamuri apartament",
+          "schimbare ferestre casă"
+        ],
+        "ru": [
+          "поменять окна",
+          "новые окна вместо старых",
+          "пластиковые окна",
+          "термопан",
+          "замена окон в квартире",
+          "замена деревянных окон на пластиковые",
+          "окна ПВХ"
+        ]
       },
       "summary": {
         "ro": "Scoatem fereastra veche și montăm una nouă, făcută pe măsura golului, cu etanșare, pervaz și glaf exterior.",
@@ -126,47 +332,143 @@
         "ru": "Замена включает весь путь от замера до нового окна, которое правильно закрывается. Старое окно снимают только тогда, когда новое уже привезено на объект, чтобы проём не оставался открытым."
       },
       "what": {
-        "ro": "Golul se măsoară cu fereastra veche încă montată, ținând cont de ce se ascunde sub tencuială și sub glafuri. Fereastra nouă se comandă pe aceste dimensiuni, cu împărțirea și deschiderile alese de dumneavoastră. În ziua lucrării se demontează fereastra veche, se curăță și se îndreaptă golul, apoi tocul nou se așază la nivel pe cale, se fixează mecanic și se etanșează pe contur. Se montează pervazul interior și glaful exterior, se agață cercevelele și se reglează feroneria. Glafurile se pot reface ulterior, după ce spuma este protejată.",
-        "ru": "Проём замеряют ещё со старым окном, учитывая то, что скрыто под штукатуркой и откосами. Новое окно заказывают по этим размерам, с выбранным вами делением и способом открывания. В день работ старое окно снимают, проём очищают и подравнивают, затем новую раму выставляют по уровню на подкладках, крепят механически и герметизируют по контуру. Ставят подоконник и наружный отлив, навешивают створки и регулируют фурнитуру. Откосы можно отделать позже, когда монтажный шов защищён."
+        "ro": "Demontarea ferestrelor vechi și instalarea unor modele noi, adaptate spațiului și necesităților.",
+        "ru": "Демонтаж старых окон и установка новых, подобранных под помещение и задачи."
       },
       "included": {
-        "ro": ["Măsurarea golului înainte de comandă", "Demontarea ferestrei vechi", "Pregătirea și curățarea golului", "Montarea și fixarea ferestrei noi", "Etanșarea rostului de montaj", "Montarea pervazului și a glafului exterior, reglarea cercevelelor"],
-        "ru": ["Замер проёма перед заказом", "Демонтаж старого окна", "Подготовка и очистка проёма", "Установка и крепление нового окна", "Герметизация монтажного шва", "Установка подоконника и отлива, регулировка створок"]
+        "ro": [
+          "Măsurarea golului înainte de comandă",
+          "Demontarea ferestrei vechi",
+          "Pregătirea și curățarea golului",
+          "Montarea și fixarea ferestrei noi",
+          "Etanșarea rostului de montaj",
+          "Montarea pervazului și a glafului exterior, reglarea cercevelelor"
+        ],
+        "ru": [
+          "Замер проёма перед заказом",
+          "Демонтаж старого окна",
+          "Подготовка и очистка проёма",
+          "Установка и крепление нового окна",
+          "Герметизация монтажного шва",
+          "Установка подоконника и отлива, регулировка створок"
+        ]
       },
       "materials": {
-        "ro": ["Fereastră nouă, executată pe dimensiunile golului", "Dibluri pentru ramă sau plăcuțe de ancorare", "Spumă poliuretanică de montaj", "Benzi de etanșare pentru interior și exterior", "Pervaz interior și glaf exterior"],
-        "ru": ["Новое окно, изготовленное по размерам проёма", "Рамные дюбели или анкерные пластины", "Монтажная полиуретановая пена", "Герметизирующие ленты для внутренней и наружной стороны шва", "Подоконник и наружный отлив"]
+        "ro": [
+          "Fereastră nouă, executată pe dimensiunile golului",
+          "Dibluri pentru ramă sau plăcuțe de ancorare",
+          "Spumă poliuretanică de montaj",
+          "Benzi de etanșare pentru interior și exterior",
+          "Pervaz interior și glaf exterior"
+        ],
+        "ru": [
+          "Новое окно, изготовленное по размерам проёма",
+          "Рамные дюбели или анкерные пластины",
+          "Монтажная полиуретановая пена",
+          "Герметизирующие ленты для внутренней и наружной стороны шва",
+          "Подоконник и наружный отлив"
+        ]
       },
       "steps": {
         "ro": [
-          { "title": "Măsurare și alegerea ferestrei", "text": "Măsurăm golul și stabilim împreună materialul, împărțirea și felul deschiderii." },
-          { "title": "Demontarea ferestrei vechi", "text": "Scoatem cercevelele, tocul, pervazul și glaful vechi. Protejăm pardoseala înainte de lucru." },
-          { "title": "Pregătirea golului", "text": "Curățăm spuma și mortarul vechi și completăm locurile unde zidul s-a desprins." },
-          { "title": "Așezarea și fixarea tocului nou", "text": "Punem tocul pe cale, îl aducem la nivel și la fir cu plumb, apoi îl prindem în zid." },
-          { "title": "Etanșarea rostului", "text": "Umplem rostul dintre toc și zid cu spumă și îl protejăm cu benzi pe interior și pe exterior." },
-          { "title": "Pervaz, glaf și reglaj", "text": "Montăm pervazul interior și glaful exterior, agățăm cercevelele și reglăm închiderea." }
+          {
+            "title": "Măsurare și alegerea ferestrei",
+            "text": "Măsurăm golul și stabilim împreună materialul, împărțirea și felul deschiderii."
+          },
+          {
+            "title": "Demontarea ferestrei vechi",
+            "text": "Scoatem cercevelele, tocul, pervazul și glaful vechi. Protejăm pardoseala înainte de lucru."
+          },
+          {
+            "title": "Pregătirea golului",
+            "text": "Curățăm spuma și mortarul vechi și completăm locurile unde zidul s-a desprins."
+          },
+          {
+            "title": "Așezarea și fixarea tocului nou",
+            "text": "Punem tocul pe cale, îl aducem la nivel și la fir cu plumb, apoi îl prindem în zid."
+          },
+          {
+            "title": "Etanșarea rostului",
+            "text": "Umplem rostul dintre toc și zid cu spumă și îl protejăm cu benzi pe interior și pe exterior."
+          },
+          {
+            "title": "Pervaz, glaf și reglaj",
+            "text": "Montăm pervazul interior și glaful exterior, agățăm cercevelele și reglăm închiderea."
+          }
         ],
         "ru": [
-          { "title": "Замер и выбор окна", "text": "Замеряем проём и вместе определяем материал, деление и способ открывания." },
-          { "title": "Демонтаж старого окна", "text": "Снимаем створки, раму, старый подоконник и отлив. Перед работой закрываем пол." },
-          { "title": "Подготовка проёма", "text": "Убираем старую пену и раствор, заделываем места, где стена осыпалась." },
-          { "title": "Установка и крепление рамы", "text": "Ставим раму на подкладки, выверяем по уровню и отвесу и крепим к стене." },
-          { "title": "Герметизация шва", "text": "Заполняем шов между рамой и стеной пеной и закрываем его лентами изнутри и снаружи." },
-          { "title": "Подоконник, отлив и регулировка", "text": "Ставим подоконник и наружный отлив, навешиваем створки и регулируем прижим." }
+          {
+            "title": "Замер и выбор окна",
+            "text": "Замеряем проём и вместе определяем материал, деление и способ открывания."
+          },
+          {
+            "title": "Демонтаж старого окна",
+            "text": "Снимаем створки, раму, старый подоконник и отлив. Перед работой закрываем пол."
+          },
+          {
+            "title": "Подготовка проёма",
+            "text": "Убираем старую пену и раствор, заделываем места, где стена осыпалась."
+          },
+          {
+            "title": "Установка и крепление рамы",
+            "text": "Ставим раму на подкладки, выверяем по уровню и отвесу и крепим к стене."
+          },
+          {
+            "title": "Герметизация шва",
+            "text": "Заполняем шов между рамой и стеной пеной и закрываем его лентами изнутри и снаружи."
+          },
+          {
+            "title": "Подоконник, отлив и регулировка",
+            "text": "Ставим подоконник и наружный отлив, навешиваем створки и регулируем прижим."
+          }
         ]
       },
       "benefits": {
-        "ro": ["Fereastra nouă se potrivește golului, fără rosturi prea largi de umplut.", "Cercevelele se deschid și se închid ușor, fără să agațe.", "Rostul de montaj nu lasă să treacă aerul și apa.", "Apa de ploaie se scurge pe glaful exterior, nu pe perete."],
-        "ru": ["Новое окно подходит к проёму, без слишком широких швов.", "Створки открываются и закрываются легко и не цепляют раму.", "Монтажный шов не пропускает воздух и воду.", "Дождевая вода стекает по отливу, а не по стене."]
+        "ro": [
+          "Fereastra nouă se potrivește golului, fără rosturi prea largi de umplut.",
+          "Cercevelele se deschid și se închid ușor, fără să agațe.",
+          "Rostul de montaj nu lasă să treacă aerul și apa.",
+          "Apa de ploaie se scurge pe glaful exterior, nu pe perete."
+        ],
+        "ru": [
+          "Новое окно подходит к проёму, без слишком широких швов.",
+          "Створки открываются и закрываются легко и не цепляют раму.",
+          "Монтажный шов не пропускает воздух и воду.",
+          "Дождевая вода стекает по отливу, а не по стене."
+        ]
       }
     },
     {
       "id": "inlocuire-geamuri-sparte-sau-deteriorate",
-      "slug": { "ro": "inlocuire-geamuri-sparte-sau-deteriorate", "ru": "zamena-razbityh-i-povrezhdennyh-stekol" },
-      "name": { "ro": "Înlocuire geamuri sparte sau deteriorate", "ru": "Замена разбитых и повреждённых стёкол" },
+      "slug": {
+        "ro": "inlocuire-geamuri-sparte-sau-deteriorate",
+        "ru": "zamena-razbityh-i-povrezhdennyh-stekol"
+      },
+      "name": {
+        "ro": "Înlocuire geamuri sparte sau deteriorate",
+        "ru": "Замена разбитых и повреждённых стёкол"
+      },
       "keywords": {
-        "ro": ["geam spart", "geam crăpat", "sticlă fisurată", "schimbare sticlă fereastră lemn", "geam ușă interior", "tăiere sticlă la dimensiune", "sticlă mată pentru ușă", "punere geam"],
-        "ru": ["разбитое стекло", "треснуло стекло", "вставить стекло", "стекло в деревянную раму", "стекло в межкомнатную дверь", "резка стекла по размеру", "матовое стекло для двери", "остекление"]
+        "ro": [
+          "geam spart",
+          "geam crăpat",
+          "sticlă fisurată",
+          "schimbare sticlă fereastră lemn",
+          "geam ușă interior",
+          "tăiere sticlă la dimensiune",
+          "sticlă mată pentru ușă",
+          "punere geam"
+        ],
+        "ru": [
+          "разбитое стекло",
+          "треснуло стекло",
+          "вставить стекло",
+          "стекло в деревянную раму",
+          "стекло в межкомнатную дверь",
+          "резка стекла по размеру",
+          "матовое стекло для двери",
+          "остекление"
+        ]
       },
       "summary": {
         "ro": "Înlocuim sticla spartă sau crăpată la ferestre din lemn, uși de interior și alte tâmplării, tăiată pe măsura ramei.",
@@ -177,45 +479,131 @@
         "ru": "Разбитое или треснувшее стекло можно заменить, не меняя окно или дверь целиком. Работаем с обычным листовым стеклом в старых деревянных рамах, с матовым и узорчатым стеклом в межкомнатных дверях и с другим остеклением в доме. Замена стеклопакетов в пластиковых и алюминиевых окнах выполняется как отдельная услуга."
       },
       "what": {
-        "ro": "Cioburile rămase în ramă se scot cu mănuși, după ce geamul crăpat este lipit cu bandă ca să nu cadă. În ramele din lemn sticla este ținută de baghete bătute în cuie sau de chit, care se îndepărtează cu grijă, pentru că lemnul vechi se rupe ușor. Falțul se curăță, se măsoară, iar foaia nouă se taie puțin mai mică decât locașul, ca lemnul să poată lucra fără să o strângă. Sticla se așază pe un strat subțire de etanșant și se fixează cu baghete sau cu chit. La ușile de interior sticla se introduce de obicei printr-un canal din cantul ușii sau se prinde cu baghete decorative.",
-        "ru": "Оставшиеся в раме осколки вынимают в перчатках, предварительно проклеив треснувшее стекло лентой, чтобы оно не выпало. В деревянных рамах стекло держат штапики на гвоздях или замазка, и их снимают осторожно, потому что старое дерево легко скалывается. Фальц очищают и замеряют, а новый лист режут чуть меньше посадочного места, чтобы дерево могло двигаться и не сдавливало стекло. Стекло укладывают на тонкий слой герметика и закрепляют штапиками или замазкой. В межкомнатных дверях стекло обычно заводят через паз в торце полотна или крепят декоративными штапиками."
+        "ro": "Îndepărtarea geamurilor deteriorate și montarea unor geamuri noi, potrivite ramei existente.",
+        "ru": "Удаление повреждённых стёкол и установка новых, подходящих к существующей раме."
       },
       "included": {
-        "ro": ["Scoaterea în siguranță a cioburilor", "Demontarea baghetelor sau a chitului vechi", "Măsurarea locașului și tăierea sticlei la dimensiune", "Montarea și fixarea sticlei noi", "Etanșarea pe contur", "Strângerea cioburilor mărunte"],
-        "ru": ["Безопасное удаление осколков", "Снятие штапиков или старой замазки", "Замер посадочного места и резка стекла по размеру", "Установка и крепление нового стекла", "Герметизация по контуру", "Уборка мелких осколков"]
+        "ro": [
+          "Scoaterea în siguranță a cioburilor",
+          "Demontarea baghetelor sau a chitului vechi",
+          "Măsurarea locașului și tăierea sticlei la dimensiune",
+          "Montarea și fixarea sticlei noi",
+          "Etanșarea pe contur",
+          "Strângerea cioburilor mărunte"
+        ],
+        "ru": [
+          "Безопасное удаление осколков",
+          "Снятие штапиков или старой замазки",
+          "Замер посадочного места и резка стекла по размеру",
+          "Установка и крепление нового стекла",
+          "Герметизация по контуру",
+          "Уборка мелких осколков"
+        ]
       },
       "materials": {
-        "ro": ["Sticlă transparentă tăiată la dimensiune", "Sticlă mată sau ornamentală pentru uși de interior", "Baghete din lemn și cuie subțiri", "Chit pentru geamuri sau silicon"],
-        "ru": ["Прозрачное стекло, нарезанное по размеру", "Матовое или узорчатое стекло для межкомнатных дверей", "Деревянные штапики и тонкие гвозди", "Оконная замазка или силикон"]
+        "ro": [
+          "Sticlă transparentă tăiată la dimensiune",
+          "Sticlă mată sau ornamentală pentru uși de interior",
+          "Baghete din lemn și cuie subțiri",
+          "Chit pentru geamuri sau silicon"
+        ],
+        "ru": [
+          "Прозрачное стекло, нарезанное по размеру",
+          "Матовое или узорчатое стекло для межкомнатных дверей",
+          "Деревянные штапики и тонкие гвозди",
+          "Оконная замазка или силикон"
+        ]
       },
       "steps": {
         "ro": [
-          { "title": "Asigurarea geamului spart", "text": "Lipim bandă peste crăpături și acoperim pardoseala. Scoatem bucățile mari de sticlă." },
-          { "title": "Desfacerea baghetelor sau a chitului", "text": "Scoatem baghetele ori chitul vechi fără să rupem marginea ramei. Baghetele bune le păstrăm." },
-          { "title": "Curățarea și măsurarea locașului", "text": "Curățăm falțul de chit, cuie și cioburi și măsurăm locașul în mai multe puncte." },
-          { "title": "Tăierea sticlei", "text": "Tăiem foaia nouă pe dimensiunile locașului, cu un mic joc pe contur. La uși alegem sticla cât mai apropiată de cea din celelalte ochiuri." },
-          { "title": "Montarea și fixarea", "text": "Așezăm sticla pe etanșant și o fixăm cu baghete sau cu chit. Verificăm să nu se miște și să nu zdrăngăne." }
+          {
+            "title": "Asigurarea geamului spart",
+            "text": "Lipim bandă peste crăpături și acoperim pardoseala. Scoatem bucățile mari de sticlă."
+          },
+          {
+            "title": "Desfacerea baghetelor sau a chitului",
+            "text": "Scoatem baghetele ori chitul vechi fără să rupem marginea ramei. Baghetele bune le păstrăm."
+          },
+          {
+            "title": "Curățarea și măsurarea locașului",
+            "text": "Curățăm falțul de chit, cuie și cioburi și măsurăm locașul în mai multe puncte."
+          },
+          {
+            "title": "Tăierea sticlei",
+            "text": "Tăiem foaia nouă pe dimensiunile locașului, cu un mic joc pe contur. La uși alegem sticla cât mai apropiată de cea din celelalte ochiuri."
+          },
+          {
+            "title": "Montarea și fixarea",
+            "text": "Așezăm sticla pe etanșant și o fixăm cu baghete sau cu chit. Verificăm să nu se miște și să nu zdrăngăne."
+          }
         ],
         "ru": [
-          { "title": "Фиксация разбитого стекла", "text": "Проклеиваем трещины лентой и закрываем пол. Вынимаем крупные осколки." },
-          { "title": "Снятие штапиков или замазки", "text": "Снимаем штапики или старую замазку, не скалывая край рамы. Целые штапики сохраняем." },
-          { "title": "Очистка и замер", "text": "Очищаем фальц от замазки, гвоздей и осколков и замеряем посадочное место в нескольких точках." },
-          { "title": "Резка стекла", "text": "Режем новый лист по размерам места с небольшим зазором по контуру. Для дверей подбираем стекло, максимально похожее на соседние." },
-          { "title": "Установка и крепление", "text": "Укладываем стекло на герметик и закрепляем штапиками или замазкой. Проверяем, что оно не шатается и не дребезжит." }
+          {
+            "title": "Фиксация разбитого стекла",
+            "text": "Проклеиваем трещины лентой и закрываем пол. Вынимаем крупные осколки."
+          },
+          {
+            "title": "Снятие штапиков или замазки",
+            "text": "Снимаем штапики или старую замазку, не скалывая край рамы. Целые штапики сохраняем."
+          },
+          {
+            "title": "Очистка и замер",
+            "text": "Очищаем фальц от замазки, гвоздей и осколков и замеряем посадочное место в нескольких точках."
+          },
+          {
+            "title": "Резка стекла",
+            "text": "Режем новый лист по размерам места с небольшим зазором по контуру. Для дверей подбираем стекло, максимально похожее на соседние."
+          },
+          {
+            "title": "Установка и крепление",
+            "text": "Укладываем стекло на герметик и закрепляем штапиками или замазкой. Проверяем, что оно не шатается и не дребезжит."
+          }
         ]
       },
       "benefits": {
-        "ro": ["Dispare pericolul de tăiere și de cădere a cioburilor.", "Fereastra sau ușa se folosește mai departe, fără să fie schimbată cu totul.", "Sticla stă fix în ramă și nu zdrăngănește la închidere.", "Pe lângă geam nu mai intră aer și apă."],
-        "ru": ["Исчезает риск порезаться или получить выпавший осколок.", "Окно или дверь служит дальше, целиком менять не нужно.", "Стекло плотно сидит в раме и не дребезжит при закрывании.", "Вдоль стекла больше не проходят воздух и вода."]
+        "ro": [
+          "Dispare pericolul de tăiere și de cădere a cioburilor.",
+          "Fereastra sau ușa se folosește mai departe, fără să fie schimbată cu totul.",
+          "Sticla stă fix în ramă și nu zdrăngănește la închidere.",
+          "Pe lângă geam nu mai intră aer și apă."
+        ],
+        "ru": [
+          "Исчезает риск порезаться или получить выпавший осколок.",
+          "Окно или дверь служит дальше, целиком менять не нужно.",
+          "Стекло плотно сидит в раме и не дребезжит при закрывании.",
+          "Вдоль стекла больше не проходят воздух и вода."
+        ]
       }
     },
     {
       "id": "inlocuire-sticla-termopan",
-      "slug": { "ro": "inlocuire-sticla-termopan", "ru": "zamena-steklopaketov" },
-      "name": { "ro": "Înlocuire sticlă termopan", "ru": "Замена стеклопакетов" },
+      "slug": {
+        "ro": "inlocuire-sticla-termopan",
+        "ru": "zamena-steklopaketov"
+      },
+      "name": {
+        "ro": "Înlocuire sticlă termopan",
+        "ru": "Замена стеклопакетов"
+      },
       "keywords": {
-        "ro": ["schimbare pachet de sticlă", "geam termopan aburit", "geam termoizolant", "termopan crăpat", "condens între foi", "pachet sticlă pvc", "vitraj izolant"],
-        "ru": ["стеклопакет", "поменять стеклопакет", "запотел стеклопакет", "треснул стеклопакет", "конденсат между стёклами", "стекло в пластиковое окно", "термопан"]
+        "ro": [
+          "schimbare pachet de sticlă",
+          "geam termopan aburit",
+          "geam termoizolant",
+          "termopan crăpat",
+          "condens între foi",
+          "pachet sticlă pvc",
+          "vitraj izolant"
+        ],
+        "ru": [
+          "стеклопакет",
+          "поменять стеклопакет",
+          "запотел стеклопакет",
+          "треснул стеклопакет",
+          "конденсат между стёклами",
+          "стекло в пластиковое окно",
+          "термопан"
+        ]
       },
       "summary": {
         "ro": "Schimbăm pachetul de sticlă termopan din ferestre și uși din PVC sau aluminiu, păstrând tocul și cerceveaua existente.",
@@ -226,47 +614,139 @@
         "ru": "Если стеклопакет треснул или запотел изнутри, меняют только его, а не всё окно. Рама, створка, фурнитура и откосы остаются нетронутыми. Так же поступают, когда нужен стеклопакет с другими свойствами, например с энергосберегающим стеклом или с лучшей защитой от шума."
       },
       "what": {
-        "ro": "Aburul sau petele dintre foi arată că pachetul și-a pierdut etanșeitatea și nu mai poate fi reparat, doar înlocuit. Pachetul nou se fabrică la comandă, așa că întâi se măsoară exact lățimea, înălțimea și grosimea celui vechi și se notează alcătuirea lui. La montaj se scot baghetele dinspre interior, se ridică pachetul vechi și se curăță locașul. Pachetul nou se așază pe cale de vitraj puse în punctele potrivite, pentru ca greutatea sticlei să fie preluată corect de cercevea. Baghetele se bat la loc, iar la final se verifică dacă cerceveaua nu a coborât și se închide normal.",
-        "ru": "Запотевание или разводы между стёклами означают, что стеклопакет потерял герметичность. Отремонтировать его нельзя, только заменить. Новый стеклопакет изготавливают на заказ, поэтому сначала точно снимают ширину, высоту и толщину старого и записывают его формулу. При монтаже со стороны помещения снимают штапики, вынимают старый стеклопакет и очищают посадочное место. Новый стеклопакет ставят на подкладки в нужных точках, чтобы створка правильно принимала вес стекла. Штапики забивают обратно и в конце проверяют, не провисла ли створка и нормально ли она закрывается."
+        "ro": "Schimbarea pachetelor de sticlă termopan pentru restabilirea izolării și funcționalității ferestrelor.",
+        "ru": "Замена стеклопакетов, чтобы восстановить изоляцию и нормальную работу окон."
       },
       "included": {
-        "ro": ["Măsurarea pachetului existent și notarea alcătuirii lui", "Comandarea pachetului nou pe aceste dimensiuni", "Scoaterea baghetelor și a pachetului vechi", "Așezarea pachetului nou pe cale de vitraj", "Montarea la loc a baghetelor", "Verificarea închiderii cercevelei"],
-        "ru": ["Замер существующего стеклопакета и запись его формулы", "Заказ нового стеклопакета по этим размерам", "Снятие штапиков и старого стеклопакета", "Установка нового стеклопакета на подкладки", "Установка штапиков на место", "Проверка закрывания створки"]
+        "ro": [
+          "Măsurarea pachetului existent și notarea alcătuirii lui",
+          "Comandarea pachetului nou pe aceste dimensiuni",
+          "Scoaterea baghetelor și a pachetului vechi",
+          "Așezarea pachetului nou pe cale de vitraj",
+          "Montarea la loc a baghetelor",
+          "Verificarea închiderii cercevelei"
+        ],
+        "ru": [
+          "Замер существующего стеклопакета и запись его формулы",
+          "Заказ нового стеклопакета по этим размерам",
+          "Снятие штапиков и старого стеклопакета",
+          "Установка нового стеклопакета на подкладки",
+          "Установка штапиков на место",
+          "Проверка закрывания створки"
+        ]
       },
       "materials": {
-        "ro": ["Pachet de sticlă termoizolant, fabricat la comandă", "Cale de vitraj din plastic", "Baghete noi, dacă cele vechi sunt deteriorate", "Garnitură de vitraj, dacă cea veche s-a întărit"],
-        "ru": ["Стеклопакет, изготовленный на заказ", "Пластиковые подкладки под стеклопакет", "Новые штапики, если старые повреждены", "Уплотнитель остекления, если старый затвердел"]
+        "ro": [
+          "Pachet de sticlă termoizolant, fabricat la comandă",
+          "Cale de vitraj din plastic",
+          "Baghete noi, dacă cele vechi sunt deteriorate",
+          "Garnitură de vitraj, dacă cea veche s-a întărit"
+        ],
+        "ru": [
+          "Стеклопакет, изготовленный на заказ",
+          "Пластиковые подкладки под стеклопакет",
+          "Новые штапики, если старые повреждены",
+          "Уплотнитель остекления, если старый затвердел"
+        ]
       },
       "steps": {
         "ro": [
-          { "title": "Măsurare", "text": "Măsurăm pachetul existent și locașul lui și notăm din câte foi este alcătuit. La nevoie scoatem o baghetă pentru o măsurătoare exactă." },
-          { "title": "Comandarea pachetului", "text": "Comandăm pachetul nou cu aceleași dimensiuni și cu tipul de sticlă ales de dumneavoastră." },
-          { "title": "Scoaterea pachetului vechi", "text": "Desprindem baghetele începând cu cele lungi și scoatem pachetul cu ventuze. Sticla crăpată o lipim înainte cu bandă." },
-          { "title": "Pregătirea locașului", "text": "Curățăm locașul de praf și cioburi și verificăm garnitura de vitraj." },
-          { "title": "Așezarea pachetului nou", "text": "Punem calele de vitraj, așezăm pachetul și îl centrăm în ramă." },
-          { "title": "Fixare și verificare", "text": "Batem baghetele la loc și verificăm dacă cerceveaua se închide ușor și apasă uniform pe garnituri." }
+          {
+            "title": "Măsurare",
+            "text": "Măsurăm pachetul existent și locașul lui și notăm din câte foi este alcătuit. La nevoie scoatem o baghetă pentru o măsurătoare exactă."
+          },
+          {
+            "title": "Comandarea pachetului",
+            "text": "Comandăm pachetul nou cu aceleași dimensiuni și cu tipul de sticlă ales de dumneavoastră."
+          },
+          {
+            "title": "Scoaterea pachetului vechi",
+            "text": "Desprindem baghetele începând cu cele lungi și scoatem pachetul cu ventuze. Sticla crăpată o lipim înainte cu bandă."
+          },
+          {
+            "title": "Pregătirea locașului",
+            "text": "Curățăm locașul de praf și cioburi și verificăm garnitura de vitraj."
+          },
+          {
+            "title": "Așezarea pachetului nou",
+            "text": "Punem calele de vitraj, așezăm pachetul și îl centrăm în ramă."
+          },
+          {
+            "title": "Fixare și verificare",
+            "text": "Batem baghetele la loc și verificăm dacă cerceveaua se închide ușor și apasă uniform pe garnituri."
+          }
         ],
         "ru": [
-          { "title": "Замер", "text": "Замеряем существующий стеклопакет и его посадочное место и записываем, из скольких стёкол он состоит. При необходимости снимаем один штапик для точного замера." },
-          { "title": "Заказ стеклопакета", "text": "Заказываем новый стеклопакет тех же размеров, с выбранным вами типом стекла." },
-          { "title": "Снятие старого стеклопакета", "text": "Снимаем штапики, начиная с длинных, и вынимаем стеклопакет на присосках. Треснувшее стекло заранее проклеиваем лентой." },
-          { "title": "Подготовка посадочного места", "text": "Очищаем место от пыли и осколков и проверяем уплотнитель остекления." },
-          { "title": "Установка нового стеклопакета", "text": "Раскладываем подкладки, ставим стеклопакет и центрируем его в раме." },
-          { "title": "Крепление и проверка", "text": "Забиваем штапики на место и проверяем, что створка закрывается легко и равномерно прижимается к уплотнителю." }
+          {
+            "title": "Замер",
+            "text": "Замеряем существующий стеклопакет и его посадочное место и записываем, из скольких стёкол он состоит. При необходимости снимаем один штапик для точного замера."
+          },
+          {
+            "title": "Заказ стеклопакета",
+            "text": "Заказываем новый стеклопакет тех же размеров, с выбранным вами типом стекла."
+          },
+          {
+            "title": "Снятие старого стеклопакета",
+            "text": "Снимаем штапики, начиная с длинных, и вынимаем стеклопакет на присосках. Треснувшее стекло заранее проклеиваем лентой."
+          },
+          {
+            "title": "Подготовка посадочного места",
+            "text": "Очищаем место от пыли и осколков и проверяем уплотнитель остекления."
+          },
+          {
+            "title": "Установка нового стеклопакета",
+            "text": "Раскладываем подкладки, ставим стеклопакет и центрируем его в раме."
+          },
+          {
+            "title": "Крепление и проверка",
+            "text": "Забиваем штапики на место и проверяем, что створка закрывается легко и равномерно прижимается к уплотнителю."
+          }
         ]
       },
       "benefits": {
-        "ro": ["Geamul este din nou limpede, fără abur și pete între foi.", "Fereastra păstrează căldura așa cum trebuie.", "Tocul, glafurile și finisajele din jur rămân cum erau.", "Cerceveaua nu se lasă, pentru că sticla este sprijinită corect."],
-        "ru": ["Стекло снова прозрачное, без запотевания и разводов внутри.", "Окно держит тепло так, как должно.", "Рама, откосы и отделка вокруг остаются как были.", "Створка не провисает, потому что стекло опирается правильно."]
+        "ro": [
+          "Geamul este din nou limpede, fără abur și pete între foi.",
+          "Fereastra păstrează căldura așa cum trebuie.",
+          "Tocul, glafurile și finisajele din jur rămân cum erau.",
+          "Cerceveaua nu se lasă, pentru că sticla este sprijinită corect."
+        ],
+        "ru": [
+          "Стекло снова прозрачное, без запотевания и разводов внутри.",
+          "Окно держит тепло так, как должно.",
+          "Рама, откосы и отделка вокруг остаются как были.",
+          "Створка не провисает, потому что стекло опирается правильно."
+        ]
       }
     },
     {
       "id": "inlocuire-usi",
-      "slug": { "ro": "inlocuire-usi", "ru": "zamena-dverey" },
-      "name": { "ro": "Înlocuire uși", "ru": "Замена дверей" },
+      "slug": {
+        "ro": "inlocuire-usi",
+        "ru": "zamena-dverey"
+      },
+      "name": {
+        "ro": "Înlocuire uși",
+        "ru": "Замена дверей"
+      },
       "keywords": {
-        "ro": ["schimbare ușă", "ușă nouă în loc de cea veche", "schimbare ușă intrare", "schimbare uși interior", "schimbare ușă metalică", "ușă apartament", "montare ușă nouă"],
-        "ru": ["поменять дверь", "новая дверь вместо старой", "замена входной двери", "замена межкомнатных дверей", "замена металлической двери", "дверь в квартиру", "установка новой двери"]
+        "ro": [
+          "schimbare ușă",
+          "ușă nouă în loc de cea veche",
+          "schimbare ușă intrare",
+          "schimbare uși interior",
+          "schimbare ușă metalică",
+          "ușă apartament",
+          "montare ușă nouă"
+        ],
+        "ru": [
+          "поменять дверь",
+          "новая дверь вместо старой",
+          "замена входной двери",
+          "замена межкомнатных дверей",
+          "замена металлической двери",
+          "дверь в квартиру",
+          "установка новой двери"
+        ]
       },
       "summary": {
         "ro": "Scoatem ușa veche și montăm ușa nouă cu toc, ancadramente, mâner și broască, potrivită pe golul existent.",
@@ -277,47 +757,141 @@
         "ru": "Меняем межкомнатные и входные двери: демонтаж старой и установка новой выполняются одной работой. Перед заказом замеряем проём, потому что новая дверь редко совпадает по размерам со старой."
       },
       "what": {
-        "ro": "După demontarea ușii vechi, golul se verifică pe lățime, înălțime și la verticalitate. Dacă este prea mare sau prea mic pentru tocul nou, se completează ori se lărgește înainte de montaj. Tocul se așază la fir cu plumb și la nivel, se fixează în perete, iar spațiul rămas se umple cu spumă. Urmează agățarea foii de ușă, reglarea balamalelor, montarea broaștei și a mânerului, apoi ancadramentele care acoperă rostul. La ușile de intrare se acordă atenție separată ancorării în zid și etanșării pe contur.",
-        "ru": "После демонтажа старой двери проём проверяют по ширине, высоте и вертикали. Если он слишком велик или мал для новой коробки, его сужают или расширяют до монтажа. Коробку выставляют по отвесу и уровню, крепят к стене и заполняют зазор пеной. Затем навешивают полотно, регулируют петли, ставят замок и ручку и закрывают шов наличниками. У входных дверей отдельное внимание уделяют креплению в стену и уплотнению по контуру."
+        "ro": "Îndepărtarea ușilor vechi și montarea unor modele noi, cu ajustarea și fixarea corespunzătoare.",
+        "ru": "Снятие старых дверей и установка новых с подгонкой и надёжным креплением."
       },
       "included": {
-        "ro": ["Măsurarea golului înainte de comandă", "Demontarea ușii și a tocului vechi", "Corectarea golului, dacă este nevoie", "Montarea și fixarea tocului nou", "Agățarea foii de ușă, montarea broaștei și a mânerului", "Montarea ancadramentelor și a pragului"],
-        "ru": ["Замер проёма перед заказом", "Демонтаж старой двери и коробки", "Подгонка проёма при необходимости", "Установка и крепление новой коробки", "Навеска полотна, установка замка и ручки", "Установка наличников и порога"]
+        "ro": [
+          "Măsurarea golului înainte de comandă",
+          "Demontarea ușii și a tocului vechi",
+          "Corectarea golului, dacă este nevoie",
+          "Montarea și fixarea tocului nou",
+          "Agățarea foii de ușă, montarea broaștei și a mânerului",
+          "Montarea ancadramentelor și a pragului"
+        ],
+        "ru": [
+          "Замер проёма перед заказом",
+          "Демонтаж старой двери и коробки",
+          "Подгонка проёма при необходимости",
+          "Установка и крепление новой коробки",
+          "Навеска полотна, установка замка и ручки",
+          "Установка наличников и порога"
+        ]
       },
       "materials": {
-        "ro": ["Ușă nouă cu toc", "Dibluri, șuruburi sau ancore de fixare", "Spumă poliuretanică de montaj", "Ancadramente și elemente de completare a tocului", "Pene de montaj"],
-        "ru": ["Новая дверь с коробкой", "Дюбели, саморезы или анкеры для крепления", "Монтажная полиуретановая пена", "Наличники и доборы", "Монтажные клинья"]
+        "ro": [
+          "Ușă nouă cu toc",
+          "Dibluri, șuruburi sau ancore de fixare",
+          "Spumă poliuretanică de montaj",
+          "Ancadramente și elemente de completare a tocului",
+          "Pene de montaj"
+        ],
+        "ru": [
+          "Новая дверь с коробкой",
+          "Дюбели, саморезы или анкеры для крепления",
+          "Монтажная полиуретановая пена",
+          "Наличники и доборы",
+          "Монтажные клинья"
+        ]
       },
       "steps": {
         "ro": [
-          { "title": "Măsurare", "text": "Măsurăm golul și grosimea peretelui și stabilim sensul de deschidere al ușii." },
-          { "title": "Demontarea ușii vechi", "text": "Scoatem foaia, ancadramentele și tocul vechi și curățăm golul." },
-          { "title": "Pregătirea golului", "text": "Verificăm dimensiunile și verticalitatea. Completăm sau lărgim golul acolo unde tocul nou o cere." },
-          { "title": "Montarea tocului", "text": "Așezăm tocul pe pene, îl aducem la fir cu plumb, îl prindem în perete și umplem rostul cu spumă." },
-          { "title": "Foaia de ușă și feroneria", "text": "Agățăm foaia, reglăm balamalele și montăm broasca și mânerul." },
-          { "title": "Ancadramente și verificare", "text": "Montăm ancadramentele și pragul. Verificăm ca ușa să se închidă fără efort și să stea pe loc în orice poziție." }
+          {
+            "title": "Măsurare",
+            "text": "Măsurăm golul și grosimea peretelui și stabilim sensul de deschidere al ușii."
+          },
+          {
+            "title": "Demontarea ușii vechi",
+            "text": "Scoatem foaia, ancadramentele și tocul vechi și curățăm golul."
+          },
+          {
+            "title": "Pregătirea golului",
+            "text": "Verificăm dimensiunile și verticalitatea. Completăm sau lărgim golul acolo unde tocul nou o cere."
+          },
+          {
+            "title": "Montarea tocului",
+            "text": "Așezăm tocul pe pene, îl aducem la fir cu plumb, îl prindem în perete și umplem rostul cu spumă."
+          },
+          {
+            "title": "Foaia de ușă și feroneria",
+            "text": "Agățăm foaia, reglăm balamalele și montăm broasca și mânerul."
+          },
+          {
+            "title": "Ancadramente și verificare",
+            "text": "Montăm ancadramentele și pragul. Verificăm ca ușa să se închidă fără efort și să stea pe loc în orice poziție."
+          }
         ],
         "ru": [
-          { "title": "Замер", "text": "Замеряем проём и толщину стены и определяем сторону открывания." },
-          { "title": "Демонтаж старой двери", "text": "Снимаем полотно, наличники и старую коробку и очищаем проём." },
-          { "title": "Подготовка проёма", "text": "Проверяем размеры и вертикаль. Сужаем или расширяем проём там, где этого требует новая коробка." },
-          { "title": "Установка коробки", "text": "Ставим коробку на клинья, выверяем по отвесу, крепим к стене и заполняем шов пеной." },
-          { "title": "Полотно и фурнитура", "text": "Навешиваем полотно, регулируем петли и ставим замок и ручку." },
-          { "title": "Наличники и проверка", "text": "Ставим наличники и порог. Проверяем, что дверь закрывается без усилия и не двигается сама в любом положении." }
+          {
+            "title": "Замер",
+            "text": "Замеряем проём и толщину стены и определяем сторону открывания."
+          },
+          {
+            "title": "Демонтаж старой двери",
+            "text": "Снимаем полотно, наличники и старую коробку и очищаем проём."
+          },
+          {
+            "title": "Подготовка проёма",
+            "text": "Проверяем размеры и вертикаль. Сужаем или расширяем проём там, где этого требует новая коробка."
+          },
+          {
+            "title": "Установка коробки",
+            "text": "Ставим коробку на клинья, выверяем по отвесу, крепим к стене и заполняем шов пеной."
+          },
+          {
+            "title": "Полотно и фурнитура",
+            "text": "Навешиваем полотно, регулируем петли и ставим замок и ручку."
+          },
+          {
+            "title": "Наличники и проверка",
+            "text": "Ставим наличники и порог. Проверяем, что дверь закрывается без усилия и не двигается сама в любом положении."
+          }
         ]
       },
       "benefits": {
-        "ro": ["Ușa se închide ușor și nu freacă de toc sau de pardoseală.", "Ușa rămâne în poziția în care o lăsați, nu se deschide și nu se închide singură.", "Broasca intră în locaș fără să fie nevoie să trageți de ușă.", "Rostul dintre toc și perete este acoperit curat de ancadramente."],
-        "ru": ["Дверь закрывается легко и не трётся о коробку или пол.", "Дверь остаётся в том положении, в котором её оставили, и не открывается сама.", "Замок попадает в ответную планку, дверь не нужно подтягивать.", "Шов между коробкой и стеной аккуратно закрыт наличниками."]
+        "ro": [
+          "Ușa se închide ușor și nu freacă de toc sau de pardoseală.",
+          "Ușa rămâne în poziția în care o lăsați, nu se deschide și nu se închide singură.",
+          "Broasca intră în locaș fără să fie nevoie să trageți de ușă.",
+          "Rostul dintre toc și perete este acoperit curat de ancadramente."
+        ],
+        "ru": [
+          "Дверь закрывается легко и не трётся о коробку или пол.",
+          "Дверь остаётся в том положении, в котором её оставили, и не открывается сама.",
+          "Замок попадает в ответную планку, дверь не нужно подтягивать.",
+          "Шов между коробкой и стеной аккуратно закрыт наличниками."
+        ]
       }
     },
     {
       "id": "inlocuire-feronerie",
-      "slug": { "ro": "inlocuire-feronerie", "ru": "zamena-furnitury" },
-      "name": { "ro": "Înlocuire feronerie", "ru": "Замена фурнитуры" },
+      "slug": {
+        "ro": "inlocuire-feronerie",
+        "ru": "zamena-furnitury"
+      },
+      "name": {
+        "ro": "Înlocuire feronerie",
+        "ru": "Замена фурнитуры"
+      },
       "keywords": {
-        "ro": ["schimbare mâner geam", "balamale termopan", "mecanism oscilobatant", "schimbare broască ușă", "butuc ușă", "foarfecă fereastră", "mâner ușă pvc"],
-        "ru": ["поменять ручку на окне", "петли для пластикового окна", "поворотно-откидной механизм", "замена замка в двери", "личинка замка", "ножницы на створку", "ручка для пластиковой двери"]
+        "ro": [
+          "schimbare mâner geam",
+          "balamale termopan",
+          "mecanism oscilobatant",
+          "schimbare broască ușă",
+          "butuc ușă",
+          "foarfecă fereastră",
+          "mâner ușă pvc"
+        ],
+        "ru": [
+          "поменять ручку на окне",
+          "петли для пластикового окна",
+          "поворотно-откидной механизм",
+          "замена замка в двери",
+          "личинка замка",
+          "ножницы на створку",
+          "ручка для пластиковой двери"
+        ]
       },
       "summary": {
         "ro": "Înlocuim mânere, balamale, mecanisme de închidere, broaște și butuci la ferestre și uși, cu piese compatibile cu profilul.",
@@ -328,45 +902,133 @@
         "ru": "Фурнитура изнашивается первой на окне или двери, которыми пользуются каждый день. Когда ручка прокручивается, сломалась петля или заклинил механизм, часто достаточно заменить деталь, без других работ. Простая регулировка уже не помогает, если деталь сломана или изношена."
       },
       "what": {
-        "ro": "Mai întâi se caută cauza reală: piesa defectă sau o cercevea lăsată care forțează mecanismul. Piesele se aleg după tipul profilului, după dimensiunile cercevelei și după canalul în care se montează, pentru că feroneria nu este universală. La ferestre se pot schimba mânerul, balamalele, foarfeca, colțarele de transmisie sau tot mecanismul de pe conturul cercevelei. La uși se înlocuiesc mânerul, broasca, butucul, balamalele și piesele de închidere de pe toc. După montaj, fereastra sau ușa se reglează, iar părțile mobile se ung.",
-        "ru": "Сначала ищут настоящую причину: неисправную деталь или провисшую створку, из-за которой механизм работает с усилием. Детали подбирают по типу профиля, размерам створки и пазу, в который они ставятся, потому что фурнитура не универсальна. На окнах меняют ручку, петли, ножницы, угловые переключатели или всю обвязку по периметру створки. На дверях заменяют ручку, замок, цилиндр, петли и ответные планки на коробке. После установки окно или дверь регулируют, а подвижные части смазывают."
+        "ro": "Schimbarea componentelor mecanice ale ferestrelor și ușilor pentru o funcționare corectă.",
+        "ru": "Замена механических деталей окон и дверей для их правильной работы."
       },
       "included": {
-        "ro": ["Verificarea feroneriei și găsirea piesei defecte", "Alegerea pieselor compatibile cu profilul", "Demontarea pieselor uzate sau rupte", "Montarea pieselor noi", "Reglarea cercevelei sau a foii de ușă", "Ungerea mecanismului"],
-        "ru": ["Проверка фурнитуры и поиск неисправной детали", "Подбор деталей, совместимых с профилем", "Снятие изношенных или сломанных деталей", "Установка новых деталей", "Регулировка створки или дверного полотна", "Смазка механизма"]
+        "ro": [
+          "Verificarea feroneriei și găsirea piesei defecte",
+          "Alegerea pieselor compatibile cu profilul",
+          "Demontarea pieselor uzate sau rupte",
+          "Montarea pieselor noi",
+          "Reglarea cercevelei sau a foii de ușă",
+          "Ungerea mecanismului"
+        ],
+        "ru": [
+          "Проверка фурнитуры и поиск неисправной детали",
+          "Подбор деталей, совместимых с профилем",
+          "Снятие изношенных или сломанных деталей",
+          "Установка новых деталей",
+          "Регулировка створки или дверного полотна",
+          "Смазка механизма"
+        ]
       },
       "materials": {
-        "ro": ["Mânere pentru ferestre și uși", "Balamale și foarfeci", "Mecanisme de închidere și piese de închidere pentru toc", "Broaște și butuci pentru uși", "Lubrifiant pentru feronerie"],
-        "ru": ["Ручки для окон и дверей", "Петли и ножницы", "Запорные механизмы и ответные планки", "Замки и цилиндры для дверей", "Смазка для фурнитуры"]
+        "ro": [
+          "Mânere pentru ferestre și uși",
+          "Balamale și foarfeci",
+          "Mecanisme de închidere și piese de închidere pentru toc",
+          "Broaște și butuci pentru uși",
+          "Lubrifiant pentru feronerie"
+        ],
+        "ru": [
+          "Ручки для окон и дверей",
+          "Петли и ножницы",
+          "Запорные механизмы и ответные планки",
+          "Замки и цилиндры для дверей",
+          "Смазка для фурнитуры"
+        ]
       },
       "steps": {
         "ro": [
-          { "title": "Verificare", "text": "Deschidem și închidem fereastra sau ușa în toate pozițiile și vedem unde se blochează sau are joc." },
-          { "title": "Alegerea pieselor", "text": "Identificăm tipul feroneriei și măsurăm piesele vechi, ca să le potrivim pe cele noi." },
-          { "title": "Demontarea pieselor vechi", "text": "Scoatem cerceveaua sau foaia de ușă dacă este nevoie și demontăm piesele defecte." },
-          { "title": "Montarea pieselor noi", "text": "Fixăm piesele noi în aceleași poziții și verificăm legătura dintre ele pe tot conturul." },
-          { "title": "Reglare și ungere", "text": "Reglăm poziția cercevelei și apăsarea pe garnituri, ungem părțile mobile și probăm de mai multe ori." }
+          {
+            "title": "Verificare",
+            "text": "Deschidem și închidem fereastra sau ușa în toate pozițiile și vedem unde se blochează sau are joc."
+          },
+          {
+            "title": "Alegerea pieselor",
+            "text": "Identificăm tipul feroneriei și măsurăm piesele vechi, ca să le potrivim pe cele noi."
+          },
+          {
+            "title": "Demontarea pieselor vechi",
+            "text": "Scoatem cerceveaua sau foaia de ușă dacă este nevoie și demontăm piesele defecte."
+          },
+          {
+            "title": "Montarea pieselor noi",
+            "text": "Fixăm piesele noi în aceleași poziții și verificăm legătura dintre ele pe tot conturul."
+          },
+          {
+            "title": "Reglare și ungere",
+            "text": "Reglăm poziția cercevelei și apăsarea pe garnituri, ungem părțile mobile și probăm de mai multe ori."
+          }
         ],
         "ru": [
-          { "title": "Проверка", "text": "Открываем и закрываем окно или дверь во всех положениях и смотрим, где механизм заедает или есть люфт." },
-          { "title": "Подбор деталей", "text": "Определяем тип фурнитуры и замеряем старые детали, чтобы подобрать новые." },
-          { "title": "Снятие старых деталей", "text": "При необходимости снимаем створку или полотно и демонтируем неисправные детали." },
-          { "title": "Установка новых деталей", "text": "Ставим новые детали на те же места и проверяем их связь между собой по всему периметру." },
-          { "title": "Регулировка и смазка", "text": "Регулируем положение створки и прижим к уплотнителю, смазываем подвижные части и несколько раз проверяем работу." }
+          {
+            "title": "Проверка",
+            "text": "Открываем и закрываем окно или дверь во всех положениях и смотрим, где механизм заедает или есть люфт."
+          },
+          {
+            "title": "Подбор деталей",
+            "text": "Определяем тип фурнитуры и замеряем старые детали, чтобы подобрать новые."
+          },
+          {
+            "title": "Снятие старых деталей",
+            "text": "При необходимости снимаем створку или полотно и демонтируем неисправные детали."
+          },
+          {
+            "title": "Установка новых деталей",
+            "text": "Ставим новые детали на те же места и проверяем их связь между собой по всему периметру."
+          },
+          {
+            "title": "Регулировка и смазка",
+            "text": "Регулируем положение створки и прижим к уплотнителю, смазываем подвижные части и несколько раз проверяем работу."
+          }
         ]
       },
       "benefits": {
-        "ro": ["Mânerul se rotește ușor și cerceveaua se închide în toate punctele.", "Cerceveaua nu mai cade pe o balama și nu rămâne blocată deschisă.", "Ușa se încuie și se descuie fără să forțați cheia.", "Fereastra sau ușa se folosește mai departe fără să fie înlocuită."],
-        "ru": ["Ручка поворачивается легко, и створка запирается во всех точках.", "Створка больше не повисает на одной петле и не заклинивает в открытом положении.", "Дверь запирается и отпирается без усилия на ключе.", "Окно или дверь служит дальше, менять целиком не нужно."]
+        "ro": [
+          "Mânerul se rotește ușor și cerceveaua se închide în toate punctele.",
+          "Cerceveaua nu mai cade pe o balama și nu rămâne blocată deschisă.",
+          "Ușa se încuie și se descuie fără să forțați cheia.",
+          "Fereastra sau ușa se folosește mai departe fără să fie înlocuită."
+        ],
+        "ru": [
+          "Ручка поворачивается легко, и створка запирается во всех точках.",
+          "Створка больше не повисает на одной петле и не заклинивает в открытом положении.",
+          "Дверь запирается и отпирается без усилия на ключе.",
+          "Окно или дверь служит дальше, менять целиком не нужно."
+        ]
       }
     },
     {
       "id": "inlocuire-garnituri",
-      "slug": { "ro": "inlocuire-garnituri", "ru": "zamena-uplotniteley" },
-      "name": { "ro": "Înlocuire garnituri", "ru": "Замена уплотнителей" },
+      "slug": {
+        "ro": "inlocuire-garnituri",
+        "ru": "zamena-uplotniteley"
+      },
+      "name": {
+        "ro": "Înlocuire garnituri",
+        "ru": "Замена уплотнителей"
+      },
       "keywords": {
-        "ro": ["schimbare cauciuc geam", "garnitură termopan", "chedere ferestre", "trage curent la geam", "cauciuc ușă pvc", "etanșare fereastră", "suflă la geam"],
-        "ru": ["уплотнитель для окон", "резинки на окна", "поменять резинку на окне", "дует из окна", "уплотнитель для пластиковой двери", "сквозняк от окна", "термопан"]
+        "ro": [
+          "schimbare cauciuc geam",
+          "garnitură termopan",
+          "chedere ferestre",
+          "trage curent la geam",
+          "cauciuc ușă pvc",
+          "etanșare fereastră",
+          "suflă la geam"
+        ],
+        "ru": [
+          "уплотнитель для окон",
+          "резинки на окна",
+          "поменять резинку на окне",
+          "дует из окна",
+          "уплотнитель для пластиковой двери",
+          "сквозняк от окна",
+          "термопан"
+        ]
       },
       "summary": {
         "ro": "Schimbăm garniturile întărite sau rupte de la ferestre și uși, ca cerceveaua să se închidă din nou etanș.",
@@ -377,38 +1039,108 @@
         "ru": "Со временем уплотнитель твердеет, сплющивается или трескается и перестаёт заполнять зазор между створкой и рамой. Тогда от окна дует, сильнее слышен шум с улицы, а по краям может появляться конденсат. Уплотнитель меняют, не вынимая окно из стены."
       },
       "what": {
-        "ro": "O fereastră are de obicei două contururi de garnitură, unul pe toc și unul pe cercevea, și se verifică amândouă. Garnitura nouă se alege după forma canalului din profil, pentru că una nepotrivită ori nu stă în canal, ori îngreunează închiderea. Garnitura veche se trage afară, canalul se curăță de praf și de resturi, iar cea nouă se presează în canal fără să fie întinsă. Capetele se îmbină în partea de sus a conturului, unde apa nu stă. La final se verifică închiderea și, dacă este nevoie, se reglează apăsarea cercevelei pe garnitură.",
-        "ru": "У окна обычно два контура уплотнения, на раме и на створке, и проверяют оба. Новый уплотнитель подбирают по форме паза в профиле: неподходящий либо не держится в пазу, либо мешает закрыванию. Старый уплотнитель вытягивают, паз очищают от пыли и остатков, а новый вдавливают в паз, не растягивая. Концы стыкуют в верхней части контура, где не задерживается вода. В конце проверяют закрывание и при необходимости регулируют прижим створки."
+        "ro": "Schimbarea garniturilor uzate pentru îmbunătățirea etanșării și reducerea pierderilor de căldură.",
+        "ru": "Замена изношенных уплотнителей, чтобы улучшить герметичность и сократить потери тепла."
       },
       "included": {
-        "ro": ["Verificarea garniturilor de pe toc și de pe cercevea", "Alegerea garniturii potrivite pentru profil", "Scoaterea garniturilor vechi", "Curățarea canalelor", "Montarea garniturilor noi pe tot conturul", "Verificarea și reglarea închiderii"],
-        "ru": ["Проверка уплотнителя на раме и на створке", "Подбор уплотнителя под профиль", "Снятие старого уплотнителя", "Очистка пазов", "Установка нового уплотнителя по всему контуру", "Проверка и регулировка прижима"]
+        "ro": [
+          "Verificarea garniturilor de pe toc și de pe cercevea",
+          "Alegerea garniturii potrivite pentru profil",
+          "Scoaterea garniturilor vechi",
+          "Curățarea canalelor",
+          "Montarea garniturilor noi pe tot conturul",
+          "Verificarea și reglarea închiderii"
+        ],
+        "ru": [
+          "Проверка уплотнителя на раме и на створке",
+          "Подбор уплотнителя под профиль",
+          "Снятие старого уплотнителя",
+          "Очистка пазов",
+          "Установка нового уплотнителя по всему контуру",
+          "Проверка и регулировка прижима"
+        ]
       },
       "materials": {
-        "ro": ["Garnitură de cauciuc potrivită cu canalul profilului", "Adeziv pentru îmbinarea capetelor", "Soluție de curățat pentru canale", "Lubrifiant pentru îngrijirea garniturilor"],
-        "ru": ["Резиновый уплотнитель, подходящий к пазу профиля", "Клей для стыковки концов", "Чистящее средство для пазов", "Смазка для ухода за уплотнителем"]
+        "ro": [
+          "Garnitură de cauciuc potrivită cu canalul profilului",
+          "Adeziv pentru îmbinarea capetelor",
+          "Soluție de curățat pentru canale",
+          "Lubrifiant pentru îngrijirea garniturilor"
+        ],
+        "ru": [
+          "Резиновый уплотнитель, подходящий к пазу профиля",
+          "Клей для стыковки концов",
+          "Чистящее средство для пазов",
+          "Смазка для ухода за уплотнителем"
+        ]
       },
       "steps": {
         "ro": [
-          { "title": "Verificare", "text": "Căutăm locurile pe unde trece aerul și vedem dacă de vină este garnitura sau reglajul cercevelei." },
-          { "title": "Alegerea garniturii", "text": "Scoatem o bucată scurtă din garnitura veche și alegem una cu aceeași formă a piciorului și a părții de etanșare." },
-          { "title": "Scoaterea garniturii vechi", "text": "Tragem garnitura din canal pe tot conturul. La nevoie scoatem cerceveaua din balamale pentru acces." },
-          { "title": "Curățarea canalului", "text": "Îndepărtăm praful și resturile de cauciuc, ca garnitura nouă să intre până la capăt." },
-          { "title": "Montarea garniturii noi", "text": "Presăm garnitura în canal dintr-o singură bucată, fără să o întindem, și îmbinăm capetele sus." },
-          { "title": "Proba de închidere", "text": "Închidem fereastra, verificăm apăsarea pe tot conturul și reglăm feroneria dacă mânerul merge prea greu sau prea ușor." }
+          {
+            "title": "Verificare",
+            "text": "Căutăm locurile pe unde trece aerul și vedem dacă de vină este garnitura sau reglajul cercevelei."
+          },
+          {
+            "title": "Alegerea garniturii",
+            "text": "Scoatem o bucată scurtă din garnitura veche și alegem una cu aceeași formă a piciorului și a părții de etanșare."
+          },
+          {
+            "title": "Scoaterea garniturii vechi",
+            "text": "Tragem garnitura din canal pe tot conturul. La nevoie scoatem cerceveaua din balamale pentru acces."
+          },
+          {
+            "title": "Curățarea canalului",
+            "text": "Îndepărtăm praful și resturile de cauciuc, ca garnitura nouă să intre până la capăt."
+          },
+          {
+            "title": "Montarea garniturii noi",
+            "text": "Presăm garnitura în canal dintr-o singură bucată, fără să o întindem, și îmbinăm capetele sus."
+          },
+          {
+            "title": "Proba de închidere",
+            "text": "Închidem fereastra, verificăm apăsarea pe tot conturul și reglăm feroneria dacă mânerul merge prea greu sau prea ușor."
+          }
         ],
         "ru": [
-          { "title": "Проверка", "text": "Ищем места, где проходит воздух, и определяем, виноват уплотнитель или регулировка створки." },
-          { "title": "Подбор уплотнителя", "text": "Вынимаем короткий кусок старого уплотнителя и подбираем новый с такой же формой ножки и рабочей части." },
-          { "title": "Снятие старого уплотнителя", "text": "Вытягиваем уплотнитель из паза по всему контуру. При необходимости снимаем створку с петель." },
-          { "title": "Очистка паза", "text": "Убираем пыль и остатки резины, чтобы новый уплотнитель сел до конца." },
-          { "title": "Установка нового уплотнителя", "text": "Вдавливаем уплотнитель в паз одним куском, не растягивая, и стыкуем концы вверху." },
-          { "title": "Проверка закрывания", "text": "Закрываем окно, проверяем прижим по всему контуру и регулируем фурнитуру, если ручка идёт слишком туго или слишком легко." }
+          {
+            "title": "Проверка",
+            "text": "Ищем места, где проходит воздух, и определяем, виноват уплотнитель или регулировка створки."
+          },
+          {
+            "title": "Подбор уплотнителя",
+            "text": "Вынимаем короткий кусок старого уплотнителя и подбираем новый с такой же формой ножки и рабочей части."
+          },
+          {
+            "title": "Снятие старого уплотнителя",
+            "text": "Вытягиваем уплотнитель из паза по всему контуру. При необходимости снимаем створку с петель."
+          },
+          {
+            "title": "Очистка паза",
+            "text": "Убираем пыль и остатки резины, чтобы новый уплотнитель сел до конца."
+          },
+          {
+            "title": "Установка нового уплотнителя",
+            "text": "Вдавливаем уплотнитель в паз одним куском, не растягивая, и стыкуем концы вверху."
+          },
+          {
+            "title": "Проверка закрывания",
+            "text": "Закрываем окно, проверяем прижим по всему контуру и регулируем фурнитуру, если ручка идёт слишком туго или слишком легко."
+          }
         ]
       },
       "benefits": {
-        "ro": ["Pe lângă fereastră nu se mai simte curent.", "Zgomotul și praful de afară pătrund mai puțin în încăpere.", "Cerceveaua se închide moale și apasă uniform pe tot conturul.", "Pe marginile ferestrei se adună mai puțin condens."],
-        "ru": ["От окна больше не дует.", "Шум и пыль с улицы меньше проникают в комнату.", "Створка закрывается мягко и равномерно прижимается по всему контуру.", "По краям окна собирается меньше конденсата."]
+        "ro": [
+          "Pe lângă fereastră nu se mai simte curent.",
+          "Zgomotul și praful de afară pătrund mai puțin în încăpere.",
+          "Cerceveaua se închide moale și apasă uniform pe tot conturul.",
+          "Pe marginile ferestrei se adună mai puțin condens."
+        ],
+        "ru": [
+          "От окна больше не дует.",
+          "Шум и пыль с улицы меньше проникают в комнату.",
+          "Створка закрывается мягко и равномерно прижимается по всему контуру.",
+          "По краям окна собирается меньше конденсата."
+        ]
       }
     }
   ]

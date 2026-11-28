@@ -55,3 +55,5 @@
 @media (prefers-reduced-motion:reduce){.field::after{animation:none;-webkit-mask-position:50% 0;mask-position:50% 0}}
 @media (prefers-contrast:more){.field::before,.field::after{display:none}}
 @media (max-width:699px){.field::after{opacity:.34}}
+/* The home page keeps plain graphite; the grain is for inner pages. */
+.page-home .field::before,.page-home .field::after{display:none}

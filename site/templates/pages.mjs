@@ -29,7 +29,7 @@ function hero(ctx) {
   const t = ui[lang];
   const u = urls(site);
   const h = site.hero;
-  return `<section class="hero field" aria-labelledby="hero-title">
+  return `<section class="hero" aria-labelledby="hero-title">
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <h1 id="hero-title" class="hero-title">${e(site.brand)}</h1>
@@ -90,7 +90,7 @@ function servicesSection(ctx) {
 function aboutSection(ctx) {
   const { site, lang } = ctx;
   const a = site.about;
-  return `<section class="section about field" id="despre" aria-labelledby="about-title">
+  return `<section class="section about" id="despre" aria-labelledby="about-title">
   <div class="wrap about-grid">
     <div>
       <h2 id="about-title" class="display">${e(a.title[lang])}</h2>
@@ -282,7 +282,9 @@ export function servicePage(ctx, s) {
   const u = urls(site);
   const other = lang === 'ro' ? 'ru' : 'ro';
   const cat = catalog.byId[s.category];
-  const related = cat.items.filter((x) => x.id !== s.id);
+  // Up to five neighbours, starting with the ones that follow this service in the category.
+  const at = cat.items.findIndex((x) => x.id === s.id);
+  const related = [...cat.items.slice(at + 1), ...cat.items.slice(0, at)].slice(0, 5);
   const crumbs = [[t.home, u.home(lang)], [t.catalog_title, u.catalog(lang)], [cat.name[lang], u.category(lang, cat)], [s.name[lang]]];
   const list = (arr) => `<ul class="ticks">${arr.map((x) => `<li>${e(x)}</li>`).join('')}</ul>`;
   const figure = s.image
@@ -307,25 +309,9 @@ export function servicePage(ctx, s) {
       <h2 id="s-what">${e(t.service_what)}</h2>
       <p>${e(s.what[lang])}</p>
     </section>
-    <div class="service-cols">
-      <section class="service-block" aria-labelledby="s-inc">
-        <h2 id="s-inc">${e(t.service_included)}</h2>
-        ${list(s.included[lang])}
-      </section>
-      <section class="service-block" aria-labelledby="s-mat">
-        <h2 id="s-mat">${e(t.service_materials)}</h2>
-        ${list(s.materials[lang])}
-      </section>
-    </div>
-    <section class="service-block" aria-labelledby="s-steps">
-      <h2 id="s-steps">${e(t.service_steps)}</h2>
-      <ol class="steps">${s.steps[lang]
-        .map((st) => `<li><h3>${e(st.title)}</h3><p>${e(st.text)}</p></li>`)
-        .join('')}</ol>
-    </section>
-    <section class="service-block service-benefits" aria-labelledby="s-ben">
-      <h2 id="s-ben">${e(t.service_benefits)}</h2>
-      <ul class="benefits">${s.benefits[lang].map((x) => `<li>${e(x)}</li>`).join('')}</ul>
+    <section class="service-block" aria-labelledby="s-inc">
+      <h2 id="s-inc">${e(t.service_included)}</h2>
+      ${list(s.included[lang])}
     </section>
   </div>
 </article>
